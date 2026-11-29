@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:26:09.615Z",
+  "generatedAt": "2026-11-29T13:35:29.123Z",
   "files": {
     "audit": "source-audit-2026-11-29.json",
     "candidates": "official-page-candidates-2026-11-29.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 53,
-    "auditFailed": 3,
-    "fallbackSources": 4,
+    "auditOk": 48,
+    "auditFailed": 8,
+    "fallbackSources": 3,
     "monitorSources": 53,
-    "candidateOk": 47,
-    "candidateFailed": 6,
-    "discoveredLinks": 614,
-    "dateSignals": 264,
-    "draftCandidates": 73,
-    "skippedCandidates": 594,
+    "candidateOk": 42,
+    "candidateFailed": 11,
+    "discoveredLinks": 526,
+    "dateSignals": 226,
+    "draftCandidates": 51,
+    "skippedCandidates": 528,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -53,6 +53,26 @@
       "error": "blocked by robots.txt"
     },
     {
+      "sourceName": "Hyundai Department Store",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Hyundai Department Store Events",
+      "status": 404,
+      "error": ""
+    },
+    {
+      "sourceName": "Shinsegae Duty Free",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Shinsegae Duty Free English Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Galleria Department Store",
       "status": "ERR",
       "error": "fetch failed"
@@ -61,13 +81,14 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -87,38 +108,42 @@
     {
       "key": "Weverse Shop BTS Notices",
       "count": 2
+    },
+    {
+      "key": "Korea Grand Sale / Visit Korea Committee",
+      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 49
+      "count": 30
     },
     {
       "key": "kpop",
-      "count": 10
+      "count": 7
     },
     {
       "key": "department-store",
       "count": 6
     },
     {
+      "key": "shopping",
+      "count": 4
+    },
+    {
       "key": "beauty",
       "count": 3
     },
     {
-      "key": "shopping",
-      "count": 3
-    },
-    {
-      "key": "duty-free",
+      "key": "travel-benefits",
       "count": 1
     }
   ],
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 559
+      "count": 490
     },
     {
       "key": "listing page is not a specific event",
@@ -126,11 +151,11 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 6
+      "count": 11
     },
     {
       "key": "curation root is not a specific event",
-      "count": 5
+      "count": 4
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -142,14 +167,6 @@
     }
   ],
   "highSignalCandidates": [
-    {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 6,
-      "score": 147
-    },
     {
       "sourceName": "NOL World Seoul Pop-ups",
       "url": "https://world.nol.com/en/regions/seoul/festas",
@@ -205,6 +222,14 @@
       "dates": 18,
       "keywords": 1,
       "score": 129
+    },
+    {
+      "sourceName": "Shinsegae Group Newsroom",
+      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
+      "links": 23,
+      "dates": 5,
+      "keywords": 7,
+      "score": 122
     }
   ]
 }

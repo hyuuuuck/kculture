@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T08:44:52.333Z",
+  "generatedAt": "2026-12-01T02:39:27.276Z",
   "files": {
-    "audit": "source-audit-2026-11-30.json",
-    "candidates": "official-page-candidates-2026-11-30.json",
-    "drafts": "draft-events-2026-11-30.json",
-    "reviewReport": "review-report-2026-11-30.md",
-    "reviewBoard": "review-board-2026-11-30.html",
-    "publicData": "public-data-import-2026-11-30.json",
+    "audit": "source-audit-2026-12-01.json",
+    "candidates": "official-page-candidates-2026-12-01.json",
+    "drafts": "draft-events-2026-12-01.json",
+    "reviewReport": "review-report-2026-12-01.md",
+    "reviewBoard": "review-board-2026-12-01.html",
+    "publicData": "public-data-import-2026-12-01.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 53,
     "auditFailed": 3,
-    "fallbackSources": 5,
+    "fallbackSources": 4,
     "monitorSources": 53,
     "candidateOk": 47,
     "candidateFailed": 6,
-    "discoveredLinks": 600,
-    "dateSignals": 250,
-    "draftCandidates": 67,
-    "skippedCandidates": 586,
+    "discoveredLinks": 607,
+    "dateSignals": 251,
+    "draftCandidates": 62,
+    "skippedCandidates": 598,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -69,16 +69,16 @@
       "count": 21
     },
     {
-      "key": "NOL World Ticket",
-      "count": 16
-    },
-    {
       "key": "Visit Seoul",
       "count": 16
     },
     {
+      "key": "NOL World Ticket",
+      "count": 15
+    },
+    {
       "key": "NOL World Seoul Pop-ups",
-      "count": 8
+      "count": 5
     },
     {
       "key": "Hyundai Department Store",
@@ -92,11 +92,11 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 48
+      "count": 45
     },
     {
       "key": "kpop",
-      "count": 8
+      "count": 7
     },
     {
       "key": "beauty",
@@ -108,7 +108,7 @@
     },
     {
       "key": "shopping",
-      "count": 3
+      "count": 2
     },
     {
       "key": "duty-free",
@@ -118,7 +118,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 552
+      "count": 565
     },
     {
       "key": "listing page is not a specific event",
@@ -130,7 +130,7 @@
     },
     {
       "key": "curation root is not a specific event",
-      "count": 5
+      "count": 4
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -143,28 +143,20 @@
   ],
   "highSignalCandidates": [
     {
+      "sourceName": "NOL World Ticket",
+      "url": "https://world.nol.com/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 8,
+      "score": 141
+    },
+    {
       "sourceName": "Visit Seoul",
       "url": "https://english.visitseoul.net/",
       "links": 24,
       "dates": 18,
       "keywords": 5,
       "score": 141
-    },
-    {
-      "sourceName": "NOL World Seoul Pop-ups",
-      "url": "https://world.nol.com/en/regions/seoul/festas",
-      "links": 24,
-      "dates": 18,
-      "keywords": 8,
-      "score": 140
-    },
-    {
-      "sourceName": "NOL World Ticket",
-      "url": "https://world.nol.com/",
-      "links": 24,
-      "dates": 18,
-      "keywords": 7,
-      "score": 140
     },
     {
       "sourceName": "Melon Ticket",
@@ -188,6 +180,14 @@
       "links": 24,
       "dates": 18,
       "keywords": 3,
+      "score": 137
+    },
+    {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 23,
+      "dates": 18,
+      "keywords": 8,
       "score": 137
     },
     {

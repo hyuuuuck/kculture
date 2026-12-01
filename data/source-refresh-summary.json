@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-01T02:39:27.276Z",
+  "generatedAt": "2026-12-01T22:53:01.394Z",
   "files": {
-    "audit": "source-audit-2026-12-01.json",
-    "candidates": "official-page-candidates-2026-12-01.json",
-    "drafts": "draft-events-2026-12-01.json",
-    "reviewReport": "review-report-2026-12-01.md",
-    "reviewBoard": "review-board-2026-12-01.html",
-    "publicData": "public-data-import-2026-12-01.json",
+    "audit": "source-audit-2026-12-02.json",
+    "candidates": "official-page-candidates-2026-12-02.json",
+    "drafts": "draft-events-2026-12-02.json",
+    "reviewReport": "review-report-2026-12-02.md",
+    "reviewBoard": "review-board-2026-12-02.html",
+    "publicData": "public-data-import-2026-12-02.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 53,
-    "auditFailed": 3,
-    "fallbackSources": 4,
+    "auditOk": 52,
+    "auditFailed": 4,
+    "fallbackSources": 5,
     "monitorSources": 53,
-    "candidateOk": 47,
-    "candidateFailed": 6,
-    "discoveredLinks": 607,
-    "dateSignals": 251,
-    "draftCandidates": 62,
-    "skippedCandidates": 598,
+    "candidateOk": 45,
+    "candidateFailed": 8,
+    "discoveredLinks": 554,
+    "dateSignals": 246,
+    "draftCandidates": 59,
+    "skippedCandidates": 548,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -53,20 +53,25 @@
       "error": "blocked by robots.txt"
     },
     {
+      "sourceName": "Shinsegae Department Store Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Galleria Department Store",
       "status": "ERR",
       "error": "fetch failed"
     },
     {
       "sourceName": "AK Plaza Events",
-      "status": 400,
-      "error": ""
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
     {
       "key": "Melon Ticket",
-      "count": 21
+      "count": 20
     },
     {
       "key": "Visit Seoul",
@@ -74,7 +79,7 @@
     },
     {
       "key": "NOL World Ticket",
-      "count": 15
+      "count": 14
     },
     {
       "key": "NOL World Seoul Pop-ups",
@@ -92,11 +97,11 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 45
+      "count": 44
     },
     {
       "key": "kpop",
-      "count": 7
+      "count": 6
     },
     {
       "key": "beauty",
@@ -107,18 +112,18 @@
       "count": 3
     },
     {
-      "key": "shopping",
-      "count": 2
+      "key": "duty-free",
+      "count": 1
     },
     {
-      "key": "duty-free",
+      "key": "shopping",
       "count": 1
     }
   ],
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 565
+      "count": 514
     },
     {
       "key": "listing page is not a specific event",
@@ -126,7 +131,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 6
+      "count": 8
     },
     {
       "key": "curation root is not a specific event",
@@ -159,14 +164,6 @@
       "score": 141
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 139
-    },
-    {
       "sourceName": "Seoul Grand Park",
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
@@ -189,6 +186,14 @@
       "dates": 18,
       "keywords": 8,
       "score": 137
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 136
     },
     {
       "sourceName": "SMTOWN andSTORE Notices",

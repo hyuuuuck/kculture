@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-01T22:53:01.394Z",
+  "generatedAt": "2026-12-02T21:45:13.913Z",
   "files": {
-    "audit": "source-audit-2026-12-02.json",
-    "candidates": "official-page-candidates-2026-12-02.json",
-    "drafts": "draft-events-2026-12-02.json",
-    "reviewReport": "review-report-2026-12-02.md",
-    "reviewBoard": "review-board-2026-12-02.html",
-    "publicData": "public-data-import-2026-12-02.json",
+    "audit": "source-audit-2026-12-03.json",
+    "candidates": "official-page-candidates-2026-12-03.json",
+    "drafts": "draft-events-2026-12-03.json",
+    "reviewReport": "review-report-2026-12-03.md",
+    "reviewBoard": "review-board-2026-12-03.html",
+    "publicData": "public-data-import-2026-12-03.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 52,
-    "auditFailed": 4,
+    "auditOk": 51,
+    "auditFailed": 5,
     "fallbackSources": 5,
     "monitorSources": 53,
-    "candidateOk": 45,
-    "candidateFailed": 8,
-    "discoveredLinks": 554,
-    "dateSignals": 246,
-    "draftCandidates": 59,
-    "skippedCandidates": 548,
+    "candidateOk": 44,
+    "candidateFailed": 9,
+    "discoveredLinks": 542,
+    "dateSignals": 230,
+    "draftCandidates": 41,
+    "skippedCandidates": 554,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -66,16 +66,17 @@
       "sourceName": "AK Plaza Events",
       "status": "ERR",
       "error": "fetch failed"
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
     {
-      "key": "Melon Ticket",
-      "count": 20
-    },
-    {
       "key": "Visit Seoul",
-      "count": 16
+      "count": 17
     },
     {
       "key": "NOL World Ticket",
@@ -83,7 +84,7 @@
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 5
+      "count": 6
     },
     {
       "key": "Hyundai Department Store",
@@ -92,16 +93,24 @@
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
+    },
+    {
+      "key": "Korea Policy Briefing",
+      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 44
+      "count": 26
     },
     {
       "key": "kpop",
-      "count": 6
+      "count": 4
+    },
+    {
+      "key": "shopping",
+      "count": 4
     },
     {
       "key": "beauty",
@@ -109,21 +118,17 @@
     },
     {
       "key": "department-store",
-      "count": 3
+      "count": 2
     },
     {
       "key": "duty-free",
-      "count": 1
-    },
-    {
-      "key": "shopping",
       "count": 1
     }
   ],
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 514
+      "count": 519
     },
     {
       "key": "listing page is not a specific event",
@@ -131,11 +136,11 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 8
+      "count": 9
     },
     {
       "key": "curation root is not a specific event",
-      "count": 4
+      "count": 3
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -164,6 +169,14 @@
       "score": 141
     },
     {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 24,
+      "dates": 18,
+      "keywords": 8,
+      "score": 140
+    },
+    {
       "sourceName": "Seoul Grand Park",
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
@@ -180,22 +193,6 @@
       "score": 137
     },
     {
-      "sourceName": "NOL World Seoul Pop-ups",
-      "url": "https://world.nol.com/en/regions/seoul/festas",
-      "links": 23,
-      "dates": 18,
-      "keywords": 8,
-      "score": 137
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 136
-    },
-    {
       "sourceName": "SMTOWN andSTORE Notices",
       "url": "https://www.smtownandstore.com/board/index.html",
       "links": 24,
@@ -210,6 +207,14 @@
       "dates": 18,
       "keywords": 1,
       "score": 129
+    },
+    {
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
+      "links": 23,
+      "dates": 9,
+      "keywords": 3,
+      "score": 111
     }
   ]
 }

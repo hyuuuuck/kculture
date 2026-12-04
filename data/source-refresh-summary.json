@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T13:56:46.314Z",
+  "generatedAt": "2026-12-04T23:22:34.315Z",
   "files": {
-    "audit": "source-audit-2026-12-04.json",
-    "candidates": "official-page-candidates-2026-12-04.json",
-    "drafts": "draft-events-2026-12-04.json",
-    "reviewReport": "review-report-2026-12-04.md",
-    "reviewBoard": "review-board-2026-12-04.html",
-    "publicData": "public-data-import-2026-12-04.json",
+    "audit": "source-audit-2026-12-05.json",
+    "candidates": "official-page-candidates-2026-12-05.json",
+    "drafts": "draft-events-2026-12-05.json",
+    "reviewReport": "review-report-2026-12-05.md",
+    "reviewBoard": "review-board-2026-12-05.html",
+    "publicData": "public-data-import-2026-12-05.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 51,
     "auditFailed": 5,
-    "fallbackSources": 4,
+    "fallbackSources": 5,
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 539,
-    "dateSignals": 233,
+    "discoveredLinks": 545,
+    "dateSignals": 234,
     "draftCandidates": 41,
-    "skippedCandidates": 551,
+    "skippedCandidates": 557,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -128,7 +128,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 515
+      "count": 522
     },
     {
       "key": "listing page is not a specific event",
@@ -147,8 +147,8 @@
       "count": 3
     },
     {
-      "key": "mojibake text detected",
-      "count": 2
+      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
+      "count": 1
     }
   ],
   "highSignalCandidates": [
@@ -212,9 +212,9 @@
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
       "links": 24,
-      "dates": 8,
+      "dates": 9,
       "keywords": 3,
-      "score": 112
+      "score": 114
     }
   ]
 }

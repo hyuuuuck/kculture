@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T21:45:13.913Z",
+  "generatedAt": "2026-12-04T01:15:16.880Z",
   "files": {
-    "audit": "source-audit-2026-12-03.json",
-    "candidates": "official-page-candidates-2026-12-03.json",
-    "drafts": "draft-events-2026-12-03.json",
-    "reviewReport": "review-report-2026-12-03.md",
-    "reviewBoard": "review-board-2026-12-03.html",
-    "publicData": "public-data-import-2026-12-03.json",
+    "audit": "source-audit-2026-12-04.json",
+    "candidates": "official-page-candidates-2026-12-04.json",
+    "drafts": "draft-events-2026-12-04.json",
+    "reviewReport": "review-report-2026-12-04.md",
+    "reviewBoard": "review-board-2026-12-04.html",
+    "publicData": "public-data-import-2026-12-04.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 51,
     "auditFailed": 5,
-    "fallbackSources": 5,
+    "fallbackSources": 4,
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 542,
-    "dateSignals": 230,
-    "draftCandidates": 41,
-    "skippedCandidates": 554,
+    "discoveredLinks": 537,
+    "dateSignals": 228,
+    "draftCandidates": 42,
+    "skippedCandidates": 548,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -64,8 +64,8 @@
     },
     {
       "sourceName": "AK Plaza Events",
-      "status": "ERR",
-      "error": "fetch failed"
+      "status": 400,
+      "error": ""
     },
     {
       "sourceName": "Melon Ticket",
@@ -76,7 +76,7 @@
   "topDraftSources": [
     {
       "key": "Visit Seoul",
-      "count": 17
+      "count": 16
     },
     {
       "key": "NOL World Ticket",
@@ -87,22 +87,30 @@
       "count": 6
     },
     {
+      "key": "Shinsegae Group Newsroom",
+      "count": 2
+    },
+    {
       "key": "Hyundai Department Store",
       "count": 1
     },
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
-    },
-    {
-      "key": "Korea Policy Briefing",
-      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 26
+      "count": 24
+    },
+    {
+      "key": "beauty",
+      "count": 4
+    },
+    {
+      "key": "department-store",
+      "count": 4
     },
     {
       "key": "kpop",
@@ -113,14 +121,6 @@
       "count": 4
     },
     {
-      "key": "beauty",
-      "count": 3
-    },
-    {
-      "key": "department-store",
-      "count": 2
-    },
-    {
       "key": "duty-free",
       "count": 1
     }
@@ -128,23 +128,23 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 519
+      "count": 514
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 15
     },
     {
       "key": "source fetch did not succeed",
       "count": 9
     },
     {
-      "key": "curation root is not a specific event",
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 3
     },
     {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 2
+      "key": "curation root is not a specific event",
+      "count": 3
     },
     {
       "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
@@ -212,9 +212,9 @@
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
       "links": 23,
-      "dates": 9,
+      "dates": 8,
       "keywords": 3,
-      "score": 111
+      "score": 109
     }
   ]
 }

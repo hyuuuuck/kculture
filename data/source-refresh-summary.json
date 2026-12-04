@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:15:16.880Z",
+  "generatedAt": "2026-12-04T13:56:46.314Z",
   "files": {
     "audit": "source-audit-2026-12-04.json",
     "candidates": "official-page-candidates-2026-12-04.json",
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 537,
-    "dateSignals": 228,
-    "draftCandidates": 42,
-    "skippedCandidates": 548,
+    "discoveredLinks": 539,
+    "dateSignals": 233,
+    "draftCandidates": 41,
+    "skippedCandidates": 551,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -105,20 +105,20 @@
       "count": 24
     },
     {
+      "key": "department-store",
+      "count": 5
+    },
+    {
       "key": "beauty",
       "count": 4
     },
     {
-      "key": "department-store",
-      "count": 4
-    },
-    {
       "key": "kpop",
-      "count": 4
+      "count": 3
     },
     {
       "key": "shopping",
-      "count": 4
+      "count": 3
     },
     {
       "key": "duty-free",
@@ -128,7 +128,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 514
+      "count": 515
     },
     {
       "key": "listing page is not a specific event",
@@ -147,8 +147,8 @@
       "count": 3
     },
     {
-      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
-      "count": 1
+      "key": "mojibake text detected",
+      "count": 2
     }
   ],
   "highSignalCandidates": [
@@ -211,10 +211,10 @@
     {
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
-      "links": 23,
+      "links": 24,
       "dates": 8,
       "keywords": 3,
-      "score": 109
+      "score": 112
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:22:34.315Z",
+  "generatedAt": "2026-12-05T08:04:56.162Z",
   "files": {
     "audit": "source-audit-2026-12-05.json",
     "candidates": "official-page-candidates-2026-12-05.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 51,
-    "auditFailed": 5,
-    "fallbackSources": 5,
+    "auditOk": 52,
+    "auditFailed": 4,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 44,
-    "candidateFailed": 9,
-    "discoveredLinks": 545,
-    "dateSignals": 234,
-    "draftCandidates": 41,
-    "skippedCandidates": 557,
+    "candidateOk": 45,
+    "candidateFailed": 8,
+    "discoveredLinks": 555,
+    "dateSignals": 250,
+    "draftCandidates": 62,
+    "skippedCandidates": 546,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -66,14 +66,13 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": 423,
-      "error": ""
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
     {
       "key": "Visit Seoul",
       "count": 16
@@ -93,28 +92,24 @@
     {
       "key": "Hyundai Department Store",
       "count": 1
-    },
-    {
-      "key": "Korea Grand Sale / Visit Korea Committee",
-      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 24
+      "count": 43
     },
     {
       "key": "department-store",
       "count": 5
     },
     {
-      "key": "beauty",
-      "count": 4
+      "key": "kpop",
+      "count": 5
     },
     {
-      "key": "kpop",
-      "count": 3
+      "key": "beauty",
+      "count": 4
     },
     {
       "key": "shopping",
@@ -128,7 +123,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 522
+      "count": 511
     },
     {
       "key": "listing page is not a specific event",
@@ -136,14 +131,14 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 9
-    },
-    {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 3
+      "count": 8
     },
     {
       "key": "curation root is not a specific event",
+      "count": 4
+    },
+    {
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 3
     },
     {
@@ -201,20 +196,20 @@
       "score": 136
     },
     {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 135
+    },
+    {
       "sourceName": "YES24 Ticket English",
       "url": "https://ticket.yes24.com/english",
       "links": 24,
       "dates": 18,
       "keywords": 1,
       "score": 129
-    },
-    {
-      "sourceName": "YG SELECT Notices",
-      "url": "https://www.ygselect.com/board/index.html",
-      "links": 24,
-      "dates": 9,
-      "keywords": 3,
-      "score": 114
     }
   ]
 }

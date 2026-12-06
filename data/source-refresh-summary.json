@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T13:44:16.556Z",
+  "generatedAt": "2026-12-06T22:51:41.476Z",
   "files": {
-    "audit": "source-audit-2026-12-06.json",
-    "candidates": "official-page-candidates-2026-12-06.json",
-    "drafts": "draft-events-2026-12-06.json",
-    "reviewReport": "review-report-2026-12-06.md",
-    "reviewBoard": "review-board-2026-12-06.html",
-    "publicData": "public-data-import-2026-12-06.json",
+    "audit": "source-audit-2026-12-07.json",
+    "candidates": "official-page-candidates-2026-12-07.json",
+    "drafts": "draft-events-2026-12-07.json",
+    "reviewReport": "review-report-2026-12-07.md",
+    "reviewBoard": "review-board-2026-12-07.html",
+    "publicData": "public-data-import-2026-12-07.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -123,7 +123,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 517
+      "count": 518
     },
     {
       "key": "listing page is not a specific event",
@@ -172,6 +172,14 @@
       "score": 140
     },
     {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 4,
+      "score": 138
+    },
+    {
       "sourceName": "Seoul Grand Park",
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
@@ -194,14 +202,6 @@
       "dates": 18,
       "keywords": 3,
       "score": 136
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 135
     },
     {
       "sourceName": "YES24 Ticket English",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:51:41.476Z",
+  "generatedAt": "2026-12-07T08:37:01.818Z",
   "files": {
     "audit": "source-audit-2026-12-07.json",
     "candidates": "official-page-candidates-2026-12-07.json",
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 52,
     "auditFailed": 4,
-    "fallbackSources": 4,
+    "fallbackSources": 5,
     "monitorSources": 53,
-    "candidateOk": 45,
-    "candidateFailed": 8,
-    "discoveredLinks": 560,
-    "dateSignals": 252,
-    "draftCandidates": 61,
-    "skippedCandidates": 552,
+    "candidateOk": 44,
+    "candidateFailed": 9,
+    "discoveredLinks": 523,
+    "dateSignals": 236,
+    "draftCandidates": 40,
+    "skippedCandidates": 536,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -43,6 +43,11 @@
       "error": "fetch failed"
     },
     {
+      "sourceName": "CJ Olive Young Newsroom",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
       "sourceName": "Lotte Duty Free",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
@@ -58,58 +63,58 @@
       "error": "fetch failed"
     },
     {
-      "sourceName": "Galleria Department Store",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
       "sourceName": "AK Plaza Events",
       "status": 400,
+      "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": 423,
       "error": ""
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 16
     },
     {
       "key": "NOL World Ticket",
-      "count": 13
+      "count": 14
     },
     {
       "key": "NOL World Seoul Pop-ups",
       "count": 6
     },
     {
-      "key": "Shinsegae Group Newsroom",
-      "count": 2
+      "key": "Hyundai Department Store",
+      "count": 1
     },
     {
-      "key": "Hyundai Department Store",
+      "key": "Korea Grand Sale / Visit Korea Committee",
+      "count": 1
+    },
+    {
+      "key": "Shinsegae Duty Free",
       "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 42
-    },
-    {
-      "key": "department-store",
-      "count": 5
-    },
-    {
-      "key": "kpop",
-      "count": 5
+      "count": 24
     },
     {
       "key": "beauty",
       "count": 4
+    },
+    {
+      "key": "department-store",
+      "count": 4
+    },
+    {
+      "key": "kpop",
+      "count": 3
     },
     {
       "key": "shopping",
@@ -123,27 +128,27 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 518
+      "count": 499
     },
     {
       "key": "listing page is not a specific event",
-      "count": 15
+      "count": 16
     },
     {
       "key": "source fetch did not succeed",
-      "count": 8
-    },
-    {
-      "key": "curation root is not a specific event",
-      "count": 4
+      "count": 9
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 3
     },
     {
-      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
-      "count": 1
+      "key": "curation root is not a specific event",
+      "count": 3
+    },
+    {
+      "key": "mojibake text detected",
+      "count": 2
     }
   ],
   "highSignalCandidates": [
@@ -170,14 +175,6 @@
       "dates": 18,
       "keywords": 8,
       "score": 140
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 4,
-      "score": 138
     },
     {
       "sourceName": "Seoul Grand Park",
@@ -210,6 +207,14 @@
       "dates": 18,
       "keywords": 1,
       "score": 129
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "url": "https://www.daegu.go.kr/cts/index.do",
+      "links": 24,
+      "dates": 11,
+      "keywords": 6,
+      "score": 122
     }
   ]
 }

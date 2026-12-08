@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T02:20:24.892Z",
+  "generatedAt": "2026-12-08T15:42:10.869Z",
   "files": {
-    "audit": "source-audit-2026-12-08.json",
-    "candidates": "official-page-candidates-2026-12-08.json",
-    "drafts": "draft-events-2026-12-08.json",
-    "reviewReport": "review-report-2026-12-08.md",
-    "reviewBoard": "review-board-2026-12-08.html",
-    "publicData": "public-data-import-2026-12-08.json",
+    "audit": "source-audit-2026-12-09.json",
+    "candidates": "official-page-candidates-2026-12-09.json",
+    "drafts": "draft-events-2026-12-09.json",
+    "reviewReport": "review-report-2026-12-09.md",
+    "reviewBoard": "review-board-2026-12-09.html",
+    "publicData": "public-data-import-2026-12-09.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 52,
     "auditFailed": 4,
-    "fallbackSources": 5,
+    "fallbackSources": 4,
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 527,
-    "dateSignals": 220,
-    "draftCandidates": 43,
-    "skippedCandidates": 537,
+    "discoveredLinks": 545,
+    "dateSignals": 210,
+    "draftCandidates": 42,
+    "skippedCandidates": 556,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -84,7 +84,7 @@
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 6
+      "count": 7
     },
     {
       "key": "Weverse Shop BTS Notices",
@@ -113,12 +113,12 @@
       "count": 4
     },
     {
-      "key": "department-store",
+      "key": "shopping",
       "count": 4
     },
     {
-      "key": "shopping",
-      "count": 4
+      "key": "department-store",
+      "count": 3
     },
     {
       "key": "duty-free",
@@ -128,11 +128,11 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 501
+      "count": 521
     },
     {
       "key": "listing page is not a specific event",
-      "count": 15
+      "count": 16
     },
     {
       "key": "source fetch did not succeed",
@@ -209,12 +209,12 @@
       "score": 129
     },
     {
-      "sourceName": "Shinsegae Group Newsroom",
-      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
-      "links": 21,
-      "dates": 2,
-      "keywords": 7,
-      "score": 110
+      "sourceName": "Korea Sale FESTA",
+      "url": "https://www.motir.go.kr/search/search.do?kwd=%EC%BD%94%EB%A6%AC%EC%95%84%EC%84%B8%EC%9D%BC%ED%8E%98%EC%8A%A4%ED%83%80",
+      "links": 24,
+      "dates": 7,
+      "keywords": 8,
+      "score": 125
     }
   ]
 }

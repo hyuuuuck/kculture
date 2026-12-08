@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T08:37:01.818Z",
+  "generatedAt": "2026-12-08T02:20:24.892Z",
   "files": {
-    "audit": "source-audit-2026-12-07.json",
-    "candidates": "official-page-candidates-2026-12-07.json",
-    "drafts": "draft-events-2026-12-07.json",
-    "reviewReport": "review-report-2026-12-07.md",
-    "reviewBoard": "review-board-2026-12-07.html",
-    "publicData": "public-data-import-2026-12-07.json",
+    "audit": "source-audit-2026-12-08.json",
+    "candidates": "official-page-candidates-2026-12-08.json",
+    "drafts": "draft-events-2026-12-08.json",
+    "reviewReport": "review-report-2026-12-08.md",
+    "reviewBoard": "review-board-2026-12-08.html",
+    "publicData": "public-data-import-2026-12-08.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 523,
-    "dateSignals": 236,
-    "draftCandidates": 40,
-    "skippedCandidates": 536,
+    "discoveredLinks": 527,
+    "dateSignals": 220,
+    "draftCandidates": 43,
+    "skippedCandidates": 537,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -87,15 +87,15 @@
       "count": 6
     },
     {
+      "key": "Weverse Shop BTS Notices",
+      "count": 2
+    },
+    {
       "key": "Hyundai Department Store",
       "count": 1
     },
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
-      "count": 1
-    },
-    {
-      "key": "Shinsegae Duty Free",
       "count": 1
     }
   ],
@@ -103,6 +103,10 @@
     {
       "key": "festival",
       "count": 24
+    },
+    {
+      "key": "kpop",
+      "count": 5
     },
     {
       "key": "beauty",
@@ -113,12 +117,8 @@
       "count": 4
     },
     {
-      "key": "kpop",
-      "count": 3
-    },
-    {
       "key": "shopping",
-      "count": 3
+      "count": 4
     },
     {
       "key": "duty-free",
@@ -128,11 +128,11 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 499
+      "count": 501
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 15
     },
     {
       "key": "source fetch did not succeed",
@@ -147,8 +147,8 @@
       "count": 3
     },
     {
-      "key": "mojibake text detected",
-      "count": 2
+      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
+      "count": 1
     }
   ],
   "highSignalCandidates": [
@@ -209,12 +209,12 @@
       "score": 129
     },
     {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "url": "https://www.daegu.go.kr/cts/index.do",
-      "links": 24,
-      "dates": 11,
-      "keywords": 6,
-      "score": 122
+      "sourceName": "Shinsegae Group Newsroom",
+      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
+      "links": 21,
+      "dates": 2,
+      "keywords": 7,
+      "score": 110
     }
   ]
 }

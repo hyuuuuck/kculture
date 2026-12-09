@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-09T01:58:48.588Z",
+  "generatedAt": "2026-12-09T18:04:55.714Z",
   "files": {
-    "audit": "source-audit-2026-12-09.json",
-    "candidates": "official-page-candidates-2026-12-09.json",
-    "drafts": "draft-events-2026-12-09.json",
-    "reviewReport": "review-report-2026-12-09.md",
-    "reviewBoard": "review-board-2026-12-09.html",
-    "publicData": "public-data-import-2026-12-09.json",
+    "audit": "source-audit-2026-12-10.json",
+    "candidates": "official-page-candidates-2026-12-10.json",
+    "drafts": "draft-events-2026-12-10.json",
+    "reviewReport": "review-report-2026-12-10.md",
+    "reviewBoard": "review-board-2026-12-10.html",
+    "publicData": "public-data-import-2026-12-10.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 52,
-    "auditFailed": 4,
+    "auditOk": 51,
+    "auditFailed": 5,
     "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 44,
-    "candidateFailed": 9,
-    "discoveredLinks": 545,
-    "dateSignals": 236,
-    "draftCandidates": 65,
-    "skippedCandidates": 533,
+    "candidateOk": 43,
+    "candidateFailed": 10,
+    "discoveredLinks": 522,
+    "dateSignals": 218,
+    "draftCandidates": 44,
+    "skippedCandidates": 531,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -71,13 +71,14 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 16
@@ -97,27 +98,31 @@
     {
       "key": "Weverse Shop BTS Notices",
       "count": 2
+    },
+    {
+      "key": "Hyundai Department Store",
+      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 42
-    },
-    {
-      "key": "kpop",
-      "count": 8
+      "count": 23
     },
     {
       "key": "department-store",
       "count": 5
     },
     {
-      "key": "beauty",
-      "count": 4
+      "key": "kpop",
+      "count": 5
     },
     {
       "key": "shopping",
+      "count": 5
+    },
+    {
+      "key": "beauty",
       "count": 4
     },
     {
@@ -128,7 +133,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 497
+      "count": 496
     },
     {
       "key": "listing page is not a specific event",
@@ -136,14 +141,14 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 9
-    },
-    {
-      "key": "curation root is not a specific event",
-      "count": 4
+      "count": 10
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 3
+    },
+    {
+      "key": "curation root is not a specific event",
       "count": 3
     },
     {
@@ -152,14 +157,6 @@
     }
   ],
   "highSignalCandidates": [
-    {
-      "sourceName": "NOL World Ticket",
-      "url": "https://world.nol.com/",
-      "links": 24,
-      "dates": 18,
-      "keywords": 8,
-      "score": 141
-    },
     {
       "sourceName": "Visit Seoul",
       "url": "https://english.visitseoul.net/",
@@ -177,12 +174,12 @@
       "score": 140
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
+      "sourceName": "NOL World Ticket",
+      "url": "https://world.nol.com/",
       "links": 24,
       "dates": 18,
-      "keywords": 4,
-      "score": 138
+      "keywords": 7,
+      "score": 140
     },
     {
       "sourceName": "Seoul Grand Park",
@@ -215,6 +212,14 @@
       "dates": 18,
       "keywords": 2,
       "score": 130
+    },
+    {
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
+      "links": 23,
+      "dates": 8,
+      "keywords": 3,
+      "score": 109
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:04:55.714Z",
+  "generatedAt": "2026-12-10T08:55:38.335Z",
   "files": {
     "audit": "source-audit-2026-12-10.json",
     "candidates": "official-page-candidates-2026-12-10.json",
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 51,
     "auditFailed": 5,
-    "fallbackSources": 4,
+    "fallbackSources": 5,
     "monitorSources": 53,
     "candidateOk": 43,
     "candidateFailed": 10,
-    "discoveredLinks": 522,
+    "discoveredLinks": 498,
     "dateSignals": 218,
-    "draftCandidates": 44,
-    "skippedCandidates": 531,
+    "draftCandidates": 45,
+    "skippedCandidates": 506,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -110,15 +110,15 @@
       "count": 23
     },
     {
+      "key": "shopping",
+      "count": 6
+    },
+    {
       "key": "department-store",
       "count": 5
     },
     {
       "key": "kpop",
-      "count": 5
-    },
-    {
-      "key": "shopping",
       "count": 5
     },
     {
@@ -133,7 +133,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 496
+      "count": 470
     },
     {
       "key": "listing page is not a specific event",
@@ -217,9 +217,9 @@
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
       "links": 23,
-      "dates": 8,
+      "dates": 9,
       "keywords": 3,
-      "score": 109
+      "score": 111
     }
   ]
 }

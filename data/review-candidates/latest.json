@@ -1,0 +1,1970 @@
+{
+  "generatedAt": "2026-12-11T06:00:43.024Z",
+  "policy": "Review candidates are not public content. Open the official source, verify facts, rewrite in original words, then publish through publish:reviewed.",
+  "files": {
+    "summary": "source-refresh-summary-2026-12-11.json",
+    "drafts": "draft-events-2026-12-11.json",
+    "issue": "source-refresh-issue.md"
+  },
+  "counts": {
+    "auditedSources": 56,
+    "auditOk": 52,
+    "auditFailed": 4,
+    "fallbackSources": 4,
+    "monitorSources": 53,
+    "candidateOk": 44,
+    "candidateFailed": 9,
+    "discoveredLinks": 506,
+    "dateSignals": 219,
+    "draftCandidates": 66,
+    "skippedCandidates": 493,
+    "publicDataPassed": 0,
+    "publicDataFailed": 0,
+    "publicDataSkipped": 5,
+    "tourApiRows": 0,
+    "kmaObservationRecords": 0,
+    "seoulEventRows": 0,
+    "seoulPotentialMatches": 0
+  },
+  "failedSources": [
+    {
+      "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Dongdaemun Design Plaza",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "CJ Olive Young Newsroom",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Lotte Duty Free",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Lotte Duty Free Online Sale",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Shinsegae Department Store Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Galleria Department Store",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "AK Plaza Events",
+      "status": 400,
+      "error": ""
+    }
+  ],
+  "highSignalCandidates": [
+    {
+      "sourceName": "Visit Seoul",
+      "url": "https://english.visitseoul.net/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 141
+    },
+    {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 24,
+      "dates": 18,
+      "keywords": 8,
+      "score": 140
+    },
+    {
+      "sourceName": "NOL World Ticket",
+      "url": "https://world.nol.com/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 7,
+      "score": 140
+    },
+    {
+      "sourceName": "Seoul Grand Park",
+      "url": "https://grandpark.seoul.go.kr/main.do",
+      "links": 24,
+      "dates": 18,
+      "keywords": 4,
+      "score": 138
+    },
+    {
+      "sourceName": "COEX Event Calendar",
+      "url": "https://www.coex.co.kr/en/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 3,
+      "score": 136
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 4,
+      "score": 133
+    },
+    {
+      "sourceName": "YES24 Ticket English",
+      "url": "https://ticket.yes24.com/english",
+      "links": 24,
+      "dates": 18,
+      "keywords": 2,
+      "score": 130
+    },
+    {
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
+      "links": 23,
+      "dates": 10,
+      "keywords": 3,
+      "score": 113
+    }
+  ],
+  "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
+    {
+      "key": "Visit Seoul",
+      "count": 16
+    },
+    {
+      "key": "NOL World Ticket",
+      "count": 13
+    },
+    {
+      "key": "NOL World Seoul Pop-ups",
+      "count": 9
+    },
+    {
+      "key": "Weverse Shop BTS Notices",
+      "count": 2
+    },
+    {
+      "key": "Hyundai Department Store",
+      "count": 1
+    }
+  ],
+  "topDraftCategories": [
+    {
+      "key": "festival",
+      "count": 41
+    },
+    {
+      "key": "shopping",
+      "count": 9
+    },
+    {
+      "key": "kpop",
+      "count": 6
+    },
+    {
+      "key": "beauty",
+      "count": 4
+    },
+    {
+      "key": "department-store",
+      "count": 4
+    },
+    {
+      "key": "duty-free",
+      "count": 1
+    }
+  ],
+  "topSkippedReasons": [
+    {
+      "key": "no current or upcoming date range",
+      "count": 456
+    },
+    {
+      "key": "listing page is not a specific event",
+      "count": 16
+    },
+    {
+      "key": "source fetch did not succeed",
+      "count": 9
+    },
+    {
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 3
+    },
+    {
+      "key": "curation root is not a specific event",
+      "count": 3
+    },
+    {
+      "key": "duplicate draft source URL",
+      "count": 2
+    }
+  ],
+  "drafts": [
+    {
+      "slug": "nol-world-seoul-pop-ups-longtake-pop-up-store-olive-young-beauty-mansion-2026-10",
+      "category": "beauty",
+      "priority": 97,
+      "startDate": "2026-10-01",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a1a97d-d09c-7dd6-9d35-a8adb9d0e3f4",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu · 10.01 – 12.31 Likes ( 47 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, olive young, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu · 10.01 – 12.31 Likes ( 47 )",
+        "checkedAt": "2026-12-11T05:59:49.405Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-01",
+            "raw": "10.01 – 12.31"
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "10.01 – 12.31"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu · 10.01 – 12.31 Likes ( 47 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam · 11.19 – 1.03 Likes ( 102 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "ight_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu · 11.10 – 1.04 Likes ( 15 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu · 10.01 – 12.31 Likes ( 47 )",
+        "linkScore": 24,
+        "linkReason": "2 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-1159x-future-beauty-lab-2026-11-16-2026-12-20-b-the-b-downto-2026-11",
+      "category": "beauty",
+      "priority": 96,
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-20",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/1159X-FUTURE-BEAUTY-LAB/ENPwlsimm",
+      "title": {
+        "en": "Visit Seoul: 1159X FUTURE BEAUTY LAB 2026.11.16 ~ 2026.12.20 B the B DOWNTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "1159X FUTURE BEAUTY LAB 2026.11.16 ~ 2026.12.20 B the B DOWNTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul A special chance to experience the future of beauty firsthand: 1159X",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-12",
+            "raw": "2026.11.12 "
+          },
+          {
+            "date": "2026-11-16",
+            "raw": "2026.11.16 "
+          },
+          {
+            "date": "2026-12-20",
+            "raw": "2026.12.20 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          }
+        ],
+        "snippets": [
+          "2026.11.12 ~ 2026.12.31 ARTCUBE 2R2 Gallery An exhibition showing how familiar, ready-made images are transformed into new meanings and experiences through the intervention of the artists 1159X FUTURE BEAUTY LAB 2026.11.16 ~ 2026.12.20 B the B DOWNTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul A special chance to experience the future of beauty firsthand: 1159X FUTURE BEAUTY LAB. A new K-beauty experience where technology meets beauty at DDP B the B 2026 Dil",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "1159X FUTURE BEAUTY LAB 2026.11.16 ~ 2026.12.20 B the B DOWNTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul A special chance to experience the future of beauty firsthand: 1159X ",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "weverse-shop-bts-notices-bts-official-merch-and-pop-up-notice-list-2026-12",
+      "category": "kpop",
+      "priority": 94,
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "city": "Nationwide",
+      "venue": "Weverse Shop BTS Notices",
+      "sourceName": "Weverse Shop BTS Notices",
+      "sourceUrl": "https://shop.weverse.io/en/shop/USD/artists/2/notices",
+      "title": {
+        "en": "Weverse Shop BTS Notices: BTS official merch and pop-up notice list"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Weverse Shop BTS Notices. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: event, sale, weverse, 할인."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "source-page",
+        "pageTitle": "BTS | Notices",
+        "checkedAt": "2026-12-11T05:59:51.828Z",
+        "keywordHits": [
+          "event",
+          "sale",
+          "weverse",
+          "할인"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-15",
+            "raw": "Dec 15, 2026"
+          }
+        ],
+        "snippets": [
+          "ervation Guide (+MSA) N BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy (Dec 15, 2026) N Weverse Shop Weverse Shop X Eximbay December Instant Discount Promotion Event N BTS ・US [Weverse US] 2nd Round of Pre-order BTS ANTHOLOGY: THE PIANO SCORE Weverse Shop Weverse"
+        ],
+        "queueId": "kpop-weverse-bts-notices",
+        "queueLabel": "BTS official merch and pop-up notice list",
+        "artistOrBrand": "BTS",
+        "reviewNotes": "Use the list page only for discovery. Publish an individual official notice URL after confirming dates, venue, stock, reservation flow, and foreign visitor rules."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "weverse-shop-bts-notices-bts-notice-of-amendments-to-the-weverse-members-2026-12",
+      "category": "kpop",
+      "priority": 94,
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "city": "Nationwide",
+      "venue": "Weverse Shop BTS Notices",
+      "sourceName": "Weverse Shop BTS Notices",
+      "sourceUrl": "https://shop.weverse.io/en/shop/USD/artists/2/notices/15324",
+      "title": {
+        "en": "Weverse Shop BTS Notices: BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Weverse Shop BTS Notices. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: event, sale, weverse, 할인."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy (Dec 15, 2026) N",
+        "checkedAt": "2026-12-11T05:59:51.828Z",
+        "keywordHits": [
+          "event",
+          "sale",
+          "weverse",
+          "할인"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-15",
+            "raw": "Dec 15, 2026"
+          }
+        ],
+        "snippets": [
+          "e548-4 kcCyOG\">[Weverse Global] BTS WORLD TOUR &#x27;ARIRANG&#x27; IN KUALA LUMPUR Official Merch Pickup Reservation Guide (+MSA) N BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy (Dec 15, 2026) N Weverse Shop Weverse Shop X Eximbay December Instant Discount Promotion Event <span class=\"wvcds_1mna2pk0 wvcds_1mna2pk1 wvcds_1m",
+          "ervation Guide (+MSA) N BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy (Dec 15, 2026) N Weverse Shop Weverse Shop X Eximbay December Instant Discount Promotion Event N BTS ・US [Weverse US] 2nd Round of Pre-order BTS ANTHOLOGY: THE PIANO SCORE Weverse Shop Weverse"
+        ],
+        "discoveredFrom": "https://shop.weverse.io/en/shop/USD/artists/2/notices",
+        "linkText": "BTS Notice of Amendments to the Weverse Membership Service Terms of Use and Changes to the Refund Policy (Dec 15, 2026) N",
+        "linkScore": 24,
+        "linkReason": "2 keyword hits; 1 date signals; year signal",
+        "queueId": "kpop-weverse-bts-notices",
+        "queueLabel": "BTS official merch and pop-up notice list",
+        "artistOrBrand": "BTS",
+        "reviewNotes": "Use the list page only for discovery. Publish an individual official notice URL after confirming dates, venue, stock, reservation flow, and foreign visitor rules."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-most-of-beauty-enduring-time-what-remains-2026-11-05-2026-12-2026-11",
+      "category": "beauty",
+      "priority": 93,
+      "startDate": "2026-11-05",
+      "endDate": "2026-12-12",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Most-of-Beauty/ENPlixex1",
+      "title": {
+        "en": "Visit Seoul: Most of Beauty: Enduring Time, What Remains 2026.11.05 ~ 2026.12.12 Samseyoung Gallery A solo exhibition..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Most of Beauty: Enduring Time, What Remains 2026.11.05 ~ 2026.12.12 Samseyoung Gallery A solo exhibition by Yoon Ju Dong that brings together the artist’s long-standing reflections",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-05",
+            "raw": "2026.11.05 "
+          },
+          {
+            "date": "2026-12-12",
+            "raw": "2026.12.12 "
+          }
+        ],
+        "snippets": [
+          "tal media area, Samseong Station Exit 5 The 2026 Gangnam Eyes Media Winter Festa, featuring spectacular large-scale media art performances, an opening celebration by ambassador CHUU, busking, brand events, a silent disco and more Most of Beauty: Enduring Time, What Remains 2026.11.05 ~ 2026.12.12 Samseyoung Gallery A solo exhibition by Yoon Ju Dong that brings together the artist’s long-standing reflections on beauty under a single theme I",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Most of Beauty: Enduring Time, What Remains 2026.11.05 ~ 2026.12.12 Samseyoung Gallery A solo exhibition by Yoon Ju Dong that brings together the artist’s long-standing reflections",
+        "linkScore": 23,
+        "linkReason": "1 keyword hits; 2 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2026-boyfriend-fan-concert-in-seoul-encore-dec-31-2026--2026-12",
+      "category": "kpop",
+      "priority": 93,
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26016723",
+      "title": {
+        "en": "NOL World Ticket: 2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center",
+        "checkedAt": "2026-12-11T05:59:51.979Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-31",
+            "raw": "Dec 31, 2026"
+          },
+          {
+            "date": "2027-01-10",
+            "raw": "Jan 10, 2027"
+          }
+        ],
+        "snippets": [
+          "Jan 10, 2027 KINTEX 2 Exhibition Hall 9 2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "ncheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christmas Market 12.11 – 1.10 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 11.19 – 1.03 Merry Christmas at Hyundai Department Store Open 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 The Hyundai Seoul Christma"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center",
+        "linkScore": 19,
+        "linkReason": "2 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-shinsegae-department-store-gangnam-branch-2026-10",
+      "category": "department-store",
+      "priority": 92,
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-28",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a18a16-ce57-7468-a987-17cbb2aca2c0",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: 𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential department store page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, olive young, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam · 10.30 – 12.28 Likes ( 87 )",
+        "checkedAt": "2026-12-11T05:59:49.405Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-30",
+            "raw": "10.30 – 12.28"
+          },
+          {
+            "date": "2026-12-28",
+            "raw": "10.30 – 12.28"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> 𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam · 10.30 – 12.28 Likes ( 87 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam · 11.19 – 1.03 Likes ( 102 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "ight_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu · 11.10 – 1.04 Likes ( 15 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam · 10.30 – 12.28 Likes ( 87 )",
+        "linkScore": 15,
+        "linkReason": "1 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-christmas-in-myeongdong-lotte-department-store-m-2026-10",
+      "category": "department-store",
+      "priority": 92,
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a18a05-fa78-7256-8413-c30226033bf4",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong · 10.30 – 12.31 Likes ( 101 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential department store page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, olive young, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong · 10.30 – 12.31 Likes ( 101 )",
+        "checkedAt": "2026-12-11T05:59:49.405Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-30",
+            "raw": "10.30 – 12.31"
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "10.30 – 12.31"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong · 10.30 – 12.31 Likes ( 101 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam · 11.19 – 1.03 Likes ( 102 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "ight_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu · 11.10 – 1.04 Likes ( 15 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong · 10.30 – 12.31 Likes ( 101 )",
+        "linkScore": 15,
+        "linkReason": "1 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-nexz-2nd-fan-meeting-merry-merry-nex2y-12-19-12-20-2026-12",
+      "category": "kpop",
+      "priority": 92,
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a1d236-8540-761c-98a7-3036e8f3f312",
+      "title": {
+        "en": "NOL World Ticket: NEXZ 2ND FAN MEETING MERRY MERRY NEX2Y! 12.19 – 12.20"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "NEXZ 2ND FAN MEETING MERRY MERRY NEX2Y! 12.19 – 12.20",
+        "checkedAt": "2026-12-11T05:59:51.979Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-18",
+            "raw": "12.18 – 12.20"
+          },
+          {
+            "date": "2026-12-19",
+            "raw": "12.19 – 12.20"
+          },
+          {
+            "date": "2026-12-20",
+            "raw": "12.19 – 12.20"
+          }
+        ],
+        "snippets": [
+          "mt_4px\">The Present 12.18 – 12.20 NEXZ 2ND FAN MEETING MERRY MERRY NEX2Y! 12.19 – 12.20 <div class=\"pos_relative ov_hidden before:content_\"&",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "ncheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christmas Market 12.11 – 1.10 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 11.19 – 1.03 Merry Christmas at Hyundai Department Store Open 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 The Hyundai Seoul Christma"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "NEXZ 2ND FAN MEETING MERRY MERRY NEX2Y! 12.19 – 12.20",
+        "linkScore": 14,
+        "linkReason": "3 date signals",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-full-of-colors-regions-shaping-k-2026-06-04-2026-12-31-1st-f-2026-06",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-06-04",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Full-of-Colors/ENPij99b4",
+      "title": {
+        "en": "Visit Seoul: Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-06-04",
+            "raw": "2026.06.04 "
+          },
+          {
+            "date": "2026-07-23",
+            "raw": "2026.07.23 "
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "2026.12.27 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          }
+        ],
+        "snippets": [
+          "KAWS: FRIENDS AND NEIGHBORS 2026.07.23 ~ 2026.12.27 Space K Seoul The first solo museum exhibition in Korea by Brooklyn-based artist KAWS (Brian Donnelly, b. 1974) Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and unique regional cultural resources leading to today's K-content through regional content exhibitions and media art. You, As Yo",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-equinox-autumnal-equinox-vernal-equinox-2026-09-22-2027-03-0-2026-09",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-09-22",
+      "endDate": "2027-03-07",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/EQUINOX/ENPq79in8",
+      "title": {
+        "en": "Visit Seoul: Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work o",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-09-22",
+            "raw": "2026.09.22 "
+          },
+          {
+            "date": "2026-10-21",
+            "raw": "2026.10.21 "
+          },
+          {
+            "date": "2027-02-21",
+            "raw": "2027.02.21 "
+          },
+          {
+            "date": "2027-03-07",
+            "raw": "2027.03.07 "
+          }
+        ],
+        "snippets": [
+          "> 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media artist and filmmaker Lynn Hershman Leeson Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work of Chang Eungbok, who has broadened the horizons of Korean craft culture by moving freely between design and craft <",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work o",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-beauty-in-layers-2026-10-01-2027-02-09-b-the-b-uptown-ddp-ma-2026-10",
+      "category": "beauty",
+      "priority": 91,
+      "startDate": "2026-10-01",
+      "endDate": "2027-02-09",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/BEAUTY-IN-LAYERS/ENPk8e0mk",
+      "title": {
+        "en": "Visit Seoul: BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-01",
+            "raw": "2026.10.01 "
+          },
+          {
+            "date": "2027-02-09",
+            "raw": "2027.02.09 "
+          }
+        ],
+        "snippets": [
+          "Seoul Plaza, Deoksugung Palace and Jeongdong-gil area A downtown Christmas festival that opens with the lighting of a giant Christmas tree at Seoul Plaza and continues with a street festival along Jeongdong-gil BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the deep hues of autumn and the cozy warmth of winter — an immersive exhibition at DDP B the B where you can discover new way Seoul",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the",
+        "linkScore": 19,
+        "linkReason": "1 keyword hits; 2 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-lynn-hershman-leeson-first-person-plural-2026-10-21-2027-02--2026-10",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-10-21",
+      "endDate": "2027-02-21",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/First-Person-Plural/ENPay5o6v",
+      "title": {
+        "en": "Visit Seoul: Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media art",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-21",
+            "raw": "2026.10.21 "
+          },
+          {
+            "date": "2026-12-11",
+            "raw": "2026.12.11 "
+          },
+          {
+            "date": "2027-01-31",
+            "raw": "2027.01.31 "
+          },
+          {
+            "date": "2027-02-21",
+            "raw": "2027.02.21 "
+          }
+        ],
+        "snippets": [
+          "2026.12.11 ~ 2027.01.31 Cheonggyecheon Stream (Cheonggye Plaza – Samilgyo Bridge) Light installations centered on traditional hanji lanterns and media art, plus hands-on programs Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media artist and filmmaker Lynn Hershman Leeson Equinox: Autumnal",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media art",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-seoul-asean-hall-permanent-exhibition-gyeotda-modern-heritag-2026-11",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Modern-Heritage-Canvas/ENPyoz69m",
+      "title": {
+        "en": "Visit Seoul: Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts,",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-09-05",
+            "raw": "2026.09.05 "
+          },
+          {
+            "date": "2026-11-13",
+            "raw": "2026.11.13 "
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "2026.12.27 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          }
+        ],
+        "snippets": [
+          "Jeong A: OUSSSMOS 2026.09.05 ~ 2026.12.27 Leeum Museum of Art Koo Jeong A: OUSSSMOS, a fresh look at more than 30 years of the artist's work from the perspective of today Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts, and heritage of the 11 ASEAN Member States and Korea through digital interactive experiences Seong",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts, ",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-insa-historic-sites-museum-special-exhibition-2026-11-17-202-2026-11",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-11-17",
+      "endDate": "2027-03-28",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Gathering-THE-Fragments/ENP77po3t",
+      "title": {
+        "en": "Visit Seoul: Insa Historic Sites Museum Special Exhibition 2026.11.17 ~ 2027.03.28 Special Exhibition Hall, Insa..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Insa Historic Sites Museum Special Exhibition 2026.11.17 ~ 2027.03.28 Special Exhibition Hall, Insa Historic Sites Museum An exhibition that sheds light on the historical value of",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-05",
+            "raw": "2026.11.05 "
+          },
+          {
+            "date": "2026-11-17",
+            "raw": "2026.11.17 "
+          },
+          {
+            "date": "2026-12-12",
+            "raw": "2026.12.12 "
+          },
+          {
+            "date": "2027-03-28",
+            "raw": "2027.03.28 "
+          }
+        ],
+        "snippets": [
+          "ins 2026.11.05 ~ 2026.12.12 Samseyoung Gallery A solo exhibition by Yoon Ju Dong that brings together the artist’s long-standing reflections on beauty under a single theme Insa Historic Sites Museum Special Exhibition 2026.11.17 ~ 2027.03.28 Special Exhibition Hall, Insa Historic Sites Museum An exhibition that sheds light on the historical value of urban sites discovered in downtown Seoul and shows daily life from the Joseon dynasty to the modern era through artifacts excavated from the I Ko",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Insa Historic Sites Museum Special Exhibition 2026.11.17 ~ 2027.03.28 Special Exhibition Hall, Insa Historic Sites Museum An exhibition that sheds light on the historical value of ",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2026-day6-special-concert-the-present-12-18-12-20-2026-12",
+      "category": "kpop",
+      "priority": 91,
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a1d207-1d4c-7c98-9bdc-56fefdf89f9a",
+      "title": {
+        "en": "NOL World Ticket: 2026 DAY6 Special Concert The Present 12.18 – 12.20"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 DAY6 Special Concert The Present 12.18 – 12.20",
+        "checkedAt": "2026-12-11T05:59:51.979Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-18",
+            "raw": "12.18 – 12.20"
+          },
+          {
+            "date": "2026-12-20",
+            "raw": "12.18 – 12.20"
+          }
+        ],
+        "snippets": [
+          "cketlink Live Arena 12.18 – 12.20 2026 DAY6 Special Concert The Present 12.18 – 12.20 <div class=\"pos_relative ov_hidden before:content_\"&",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "ncheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christmas Market 12.11 – 1.10 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 11.19 – 1.03 Merry Christmas at Hyundai Department Store Open 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 The Hyundai Seoul Christma"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2026 DAY6 Special Concert The Present 12.18 – 12.20",
+        "linkScore": 15,
+        "linkReason": "2 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2026-romantic-hangang-christmas-market-12-24-12-27-2026-12",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-27",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a1a913-f375-7d54-b3e4-8667dd0645d2",
+      "title": {
+        "en": "NOL World Ticket: 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27",
+        "checkedAt": "2026-12-11T05:59:51.979Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-01-31",
+            "raw": "11.13 – 1.31"
+          },
+          {
+            "date": "2026-11-13",
+            "raw": "11.13 – 1.31"
+          },
+          {
+            "date": "2026-12-24",
+            "raw": "12.24 – 12.27"
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "12.24 – 12.27"
+          }
+        ],
+        "snippets": [
+          "y_var(--item-details-container-block-padding) px_12px bg-c_opacity.black.20 bkdp_blur(50px)\"> 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 <a href=\"/en/content/festas/01a18a10-e6ea-7897-9476-7504ba47b849\" class=\"largeDown:--item-aspect-ratio_3_/_4 largeDown:--item-width_150px large:--item-aspect-ratio_4_/_5 large:--item-width_184px [[data-region-home]_&]:xlarge:--item-aspect-ratio_13_/_15 [[data-region-home]_&]:xlarge:--item-width_234px largeDown:--item-det",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "ncheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christmas Market 12.11 – 1.10 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 11.19 – 1.03 Merry Christmas at Hyundai Department Store Open 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 The Hyundai Seoul Christma"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-2026-jinsol-fan-meeting-lee-member-2026-12-20-2026-12-20-h-2026-12",
+      "category": "kpop",
+      "priority": 90,
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "city": "Nationwide",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214346",
+      "title": {
+        "en": "Melon Ticket: 2026 JINSOL FAN MEETING 〈LEE - Member〉 2026.12.20 - 2026.12.20 H-스테이지"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 JINSOL FAN MEETING 〈LEE - Member〉 2026.12.20 - 2026.12.20 H-스테이지",
+        "checkedAt": "2026-12-11T05:59:54.004Z",
+        "keywordHits": [
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-20",
+            "raw": "2026.12.20 "
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "2026.12.27 "
+          }
+        ],
+        "snippets": [
+          "2026 오지은 연말 콘서트 〈겨울의 빛〉 2026.12.27 - 2026.12.27 KT&G 상상마당 라이브홀 2026 JINSOL FAN MEETING 〈LEE - Member〉 2026.12.20 - 2026.12.20 H-스테이지",
+          "- 순위유지 티보 에렘: 어느 마법 같은 하루 2026.12.11 - 2027.05.16 그라운드시소 한남 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 The Mission: K 2027.01.13 - 2027.01.17 세종문화회관 대극장 2026 히어로 락 페스티벌 - 인천 (일반티켓) 2026.12.18 - 2026.12.20 송도컨벤시아 2027 에픽하이 콘서트 2027.01.22",
+          "어느 마법 같은 하루 2026.12.11 - 2027.05.16 그라운드시소 한남 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 The Mission: K 2027.01.13 - 2027.01.17 세종문화회관 대극장 2026 히어로 락 페스티벌 - 인천 (일반티켓) 2026.12.18 - 2026.12.20 송도컨벤시아 2027 에픽하이 콘서트 2027.01.22 - 2027.01.24"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "2026 JINSOL FAN MEETING 〈LEE - Member〉 2026.12.20 - 2026.12.20 H-스테이지",
+        "linkScore": 19,
+        "linkReason": "2 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-somatic-ground-small-studio-semi-2026-04-02-2027-05-30-loung-2026-04",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-04-02",
+      "endDate": "2027-05-30",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Somatic-Ground/ENPgmiqls",
+      "title": {
+        "en": "Visit Seoul: Somatic Ground - Small Studio Semi 2026.04.02 ~ 2027.05.30 Lounge 1, 1st Floor, Seoul Museum of Art..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Somatic Ground - Small Studio Semi 2026.04.02 ~ 2027.05.30 Lounge 1, 1st Floor, Seoul Museum of Art Buk-Seoul Museum of Art A solo exhibition by Somokjang Semi, reinterpreting trad",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-03-27",
+            "raw": "2026.03.27 "
+          },
+          {
+            "date": "2026-04-02",
+            "raw": "2026.04.02 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          },
+          {
+            "date": "2027-05-30",
+            "raw": "2027.05.30 "
+          }
+        ],
+        "snippets": [
+          "2026.03.27 ~ 2026.12.31 Children's Museum, 1st Floor, Seoul Museum of History An interactive historical playground where children can embark on a time expedition to Hanyang, Seoul during the Joseon Dynasty. Somatic Ground - Small Studio Semi 2026.04.02 ~ 2027.05.30 Lounge 1, 1st Floor, Seoul Museum of Art Buk-Seoul Museum of Art A solo exhibition by Somokjang Semi, reinterpreting traditional somokjang (woodworking) techniques in a modern way. <s",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Somatic Ground - Small Studio Semi 2026.04.02 ~ 2027.05.30 Lounge 1, 1st Floor, Seoul Museum of Art Buk-Seoul Museum of Art A solo exhibition by Somokjang Semi, reinterpreting trad",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-3rd-poem-es-devlin-come-home-again-2026-08-20-2027-01-17-fut-2026-08",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-08-20",
+      "endDate": "2027-01-17",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/EsDevlin-ComeHomeAgain/ENPczx5lv",
+      "title": {
+        "en": "Visit Seoul: 3rd Poem: Es Devlin, Come Home Again 2026.08.20 ~ 2027.01.17 FUTURA SEOUL An exhibition on the theme of..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "3rd Poem: Es Devlin, Come Home Again 2026.08.20 ~ 2027.01.17 FUTURA SEOUL An exhibition on the theme of presence, 3rd Poem: Es Devlin, Come Home Again, where people who left books",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-08-20",
+            "raw": "2026.08.20 "
+          },
+          {
+            "date": "2026-12-20",
+            "raw": "2026.12.20 "
+          },
+          {
+            "date": "2027-01-17",
+            "raw": "2027.01.17 "
+          }
+        ],
+        "snippets": [
+          "2026.12.20 Seoul Museum of Photography, 1F Lobby An exhibition by artist Kim Young-kyung, whose works use lasers to detect the surfaces of objects and offer a new photographic view of familiar objects and spaces 3rd Poem: Es Devlin, Come Home Again 2026.08.20 ~ 2027.01.17 FUTURA SEOUL An exhibition on the theme of presence, 3rd Poem: Es Devlin, Come Home Again, where people who left books behind, others reflected in mirrors, light and nature, and lives beyond the human reflect and 2026 Gw",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "3rd Poem: Es Devlin, Come Home Again 2026.08.20 ~ 2027.01.17 FUTURA SEOUL An exhibition on the theme of presence, 3rd Poem: Es Devlin, Come Home Again, where people who left books ",
+        "linkScore": 22,
+        "linkReason": "3 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-machine-vision-a-tactile-way-of-seeing-2026-10-28-2026-12-20-2026-10",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-10-28",
+      "endDate": "2026-12-20",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Machine-Vision/ENP7flq4g",
+      "title": {
+        "en": "Visit Seoul: Machine Vision: A Tactile Way of Seeing 2026.10.28 ~ 2026.12.20 Seoul Museum of Photography, 1F Lobby An..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Machine Vision: A Tactile Way of Seeing 2026.10.28 ~ 2026.12.20 Seoul Museum of Photography, 1F Lobby An exhibition by artist Kim Young-kyung, whose works use lasers to detect the",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-28",
+            "raw": "2026.10.28 "
+          },
+          {
+            "date": "2026-12-11",
+            "raw": "2026.12.11 "
+          },
+          {
+            "date": "2026-12-20",
+            "raw": "2026.12.20 "
+          }
+        ],
+        "snippets": [
+          "2026.12.11 ~ 2026.12.11 Sejong Center for the Performing Arts, Grand Theater A special Korean traditional music performance where diverse musical personalities meet an orchestra of traditional Korean instruments Machine Vision: A Tactile Way of Seeing 2026.10.28 ~ 2026.12.20 Seoul Museum of Photography, 1F Lobby An exhibition by artist Kim Young-kyung, whose works use lasers to detect the surfaces of objects and offer a new photographic view of familiar objects and spaces 3r",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Machine Vision: A Tactile Way of Seeing 2026.10.28 ~ 2026.12.20 Seoul Museum of Photography, 1F Lobby An exhibition by artist Kim Young-kyung, whose works use lasers to detect the ",
+        "linkScore": 22,
+        "linkReason": "3 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-the-dance-of-karma-weaving-a-new-we-2026-11-06-2026-12-12-ar-2026-11",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-12",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/The-Dance-of-Karma/ENPpul9yj",
+      "title": {
+        "en": "Visit Seoul: The Dance of Karma : Weaving a New We 2026.11.06 ~ 2026.12.12 Art Center Nabi An exhibition that explores,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "The Dance of Karma : Weaving a New We 2026.11.06 ~ 2026.12.12 Art Center Nabi An exhibition that explores, through the Buddhist lens of karma and collective karma, the traces human",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-01-03",
+            "raw": "2026.01.03 "
+          },
+          {
+            "date": "2026-11-06",
+            "raw": "2026.11.06 "
+          },
+          {
+            "date": "2026-12-12",
+            "raw": "2026.12.12 "
+          },
+          {
+            "date": "2026-12-26",
+            "raw": "2026.12.26 "
+          }
+        ],
+        "snippets": [
+          "ng> 2026.01.03 ~ 2026.12.26 Umyeondang Hall, National Gugak Center Everything about refined Korean traditional performing arts! The National Gugak Center's 'Saturday Gugak Concert' The Dance of Karma : Weaving a New We 2026.11.06 ~ 2026.12.12 Art Center Nabi An exhibition that explores, through the Buddhist lens of karma and collective karma, the traces humans and non-humans leave on one another and how those traces build up over time to form new relation GIORGIO M",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "The Dance of Karma : Weaving a New We 2026.11.06 ~ 2026.12.12 Art Center Nabi An exhibition that explores, through the Buddhist lens of karma and collective karma, the traces human",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-seong-taejin-meme-jin-hwanmin-group-exhibition-familiar-unfa-2026-11",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-11-12",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/FAMILIAR-UNFAMILIAR/ENP0kiboy",
+      "title": {
+        "en": "Visit Seoul: Seong TaeJin, MeMe, Jin HwanMin Group Exhibition 《FAMILIAR, UNFAMILIAR》 2026.11.12 ~ 2026.12.31 ARTCUBE..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, sale, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Seong TaeJin, MeMe, Jin HwanMin Group Exhibition 《FAMILIAR, UNFAMILIAR》 2026.11.12 ~ 2026.12.31 ARTCUBE 2R2 Gallery An exhibition showing how familiar, ready-made images are transf",
+        "checkedAt": "2026-12-11T05:59:42.588Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "sale",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-12",
+            "raw": "2026.11.12 "
+          },
+          {
+            "date": "2026-11-13",
+            "raw": "2026.11.13 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          }
+        ],
+        "snippets": [
+          "te\"> 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts, and heritage of the 11 ASEAN Member States and Korea through digital interactive experiences Seong TaeJin, MeMe, Jin HwanMin Group Exhibition 《FAMILIAR, UNFAMILIAR》 2026.11.12 ~ 2026.12.31 ARTCUBE 2R2 Gallery An exhibition showing how familiar, ready-made images are transformed into new meanings and experiences through the intervention of the artists",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD24 INNOVATO",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Seong TaeJin, MeMe, Jin HwanMin Group Exhibition 《FAMILIAR, UNFAMILIAR》 2026.11.12 ~ 2026.12.31 ARTCUBE 2R2 Gallery An exhibition showing how familiar, ready-made images are transf",
+        "linkScore": 22,
+        "linkReason": "3 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-hybe-2027-season-s-greetings-pop-up-holiday-hous-2026-12",
+      "category": "shopping",
+      "priority": 89,
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-13",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a22ef6-23f9-7d78-86e0-0ddb22bf70e9",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: HYBE 2027 Season’s Greetings POP-UP 🎄✨ Holiday House 12.03 – 12.13 Likes ( 12 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential shopping page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, olive young, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "HYBE 2027 Season’s Greetings POP-UP 🎄✨ Holiday House 12.03 – 12.13 Likes ( 12 )",
+        "checkedAt": "2026-12-11T05:59:49.405Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-03",
+            "raw": "12.03 – 12.13"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": "12.03 – 12.13"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> HYBE 2027 Season’s Greetings POP-UP 🎄✨ Holiday House 12.03 – 12.13 Likes ( 12 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam · 11.19 – 1.03 Likes ( 102 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "ight_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu · 11.10 – 1.04 Likes ( 15 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "HYBE 2027 Season’s Greetings POP-UP 🎄✨ Holiday House 12.03 – 12.13 Likes ( 12 )",
+        "linkScore": 19,
+        "linkReason": "1 keyword hits; 2 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2026-lee-seung-yoon-concert-0-dec-11-2026-dec-13-2026-k-2026-12",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "city": "Goyang",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26015138",
+      "title": {
+        "en": "NOL World Ticket: 2026 LEE SEUNG YOON CONCERT［0］ Dec 11, 2026 - Dec 13, 2026 Kintex 2 Exhibition Hall 10"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 LEE SEUNG YOON CONCERT［0］ Dec 11, 2026 - Dec 13, 2026 Kintex 2 Exhibition Hall 10",
+        "checkedAt": "2026-12-11T05:59:51.979Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-11",
+            "raw": "Dec 11, 2026"
+          },
+          {
+            "date": "2026-12-13",
+            "raw": "Dec 13, 2026"
+          },
+          {
+            "date": "2026-12-25",
+            "raw": "Dec 25, 2026"
+          }
+        ],
+        "snippets": [
+          "Time=\"2026-12-25\">Dec 25, 2026 BEXCO Auditorium 2026 LEE SEUNG YOON CONCERT［0］ Dec 11, 2026 - Dec 13, 2026 Kintex 2 Exhibition Hall 10 <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "ncheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christmas Market 12.11 – 1.10 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 11.19 – 1.03 Merry Christmas at Hyundai Department Store Open 2026 Starfield Library & Christmas 11.13 – 1.31 2026 Romantic Hangang Christmas Market 🎄 12.24 – 12.27 The Hyundai Seoul Christma"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2026 LEE SEUNG YOON CONCERT［0］ Dec 11, 2026 - Dec 13, 2026 Kintex 2 Exhibition Hall 10",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    }
+  ]
+}

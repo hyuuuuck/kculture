@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:53:46.778Z",
-  "generatedDate": "2026-12-10",
+  "generatedAt": "2026-12-11T05:58:47.376Z",
+  "generatedDate": "2026-12-11",
   "source": {
     "name": "KMA 1-hour Village Forecast RSS",
     "owner": "Korea Meteorological Administration",
@@ -36,62 +36,31 @@
       "ko": "서울특별시 중구 명동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 서울특별시 중구 명동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/1114055000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 4,
-            "maxTempC": 5,
-            "maxPopPct": 30,
-            "avgHumidityPct": 90,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 90,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
+            "minTempC": 3,
+            "maxTempC": 7,
+            "maxPopPct": 20,
+            "avgHumidityPct": 78.3,
+            "minHumidityPct": 70,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 4,
-                "maxTempC": 5,
-                "rainLikely": false
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 2,
-            "maxTempC": 7,
-            "maxPopPct": 60,
-            "avgHumidityPct": 81.5,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 95,
-            "rainLikely": true,
-            "periods": {
-              "am": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
-                "maxPopPct": 60,
-                "minTempC": 3,
-                "maxTempC": 5,
-                "rainLikely": true
-              },
-              "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
-                "minTempC": 2,
+                "minTempC": 3,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -103,9 +72,9 @@
             "weatherEn": "Clear",
             "weatherKo": "맑음",
             "minTempC": -1,
-            "maxTempC": 7,
+            "maxTempC": 6,
             "maxPopPct": 30,
-            "avgHumidityPct": 74.6,
+            "avgHumidityPct": 73.3,
             "minHumidityPct": 50,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -115,7 +84,7 @@
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
                 "minTempC": -1,
-                "maxTempC": 2,
+                "maxTempC": 3,
                 "rainLikely": false
               },
               "pm": {
@@ -123,7 +92,7 @@
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
                 "minTempC": 1,
-                "maxTempC": 7,
+                "maxTempC": 6,
                 "rainLikely": false
               }
             }
@@ -153,7 +122,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               }
@@ -167,7 +136,7 @@
             "minTempC": 3,
             "maxTempC": 7,
             "maxPopPct": 30,
-            "avgHumidityPct": 71,
+            "avgHumidityPct": 70.4,
             "minHumidityPct": 55,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -191,16 +160,16 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -1,
         "maxTempC": 8,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 50,
-        "maxHumidityPct": 95,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "maxHumidityPct": 90,
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Busan": {
@@ -210,63 +179,32 @@
       "ko": "부산광역시 해운대구 중제1동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 부산광역시 해운대구 중제1동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/2635053000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 9,
-            "maxTempC": 10,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "구름 많음",
+            "minTempC": 7,
+            "maxTempC": 12,
             "maxPopPct": 30,
-            "avgHumidityPct": 85.8,
-            "minHumidityPct": 80,
-            "maxHumidityPct": 90,
+            "avgHumidityPct": 65,
+            "minHumidityPct": 55,
+            "maxHumidityPct": 70,
             "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 9,
-                "maxTempC": 10,
-                "rainLikely": false
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 7,
-            "maxTempC": 13,
-            "maxPopPct": 30,
-            "avgHumidityPct": 70.6,
-            "minHumidityPct": 55,
-            "maxHumidityPct": 85,
-            "rainLikely": false,
-            "periods": {
-              "am": {
                 "weatherEn": "Clear",
-                "weatherKo": "맑음",
+                "weatherKo": "구름 많음",
                 "maxPopPct": 30,
                 "minTempC": 7,
-                "maxTempC": 10,
-                "rainLikely": false
-              },
-              "pm": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
-                "maxPopPct": 30,
-                "minTempC": 7,
-                "maxTempC": 13,
+                "maxTempC": 12,
                 "rainLikely": false
               }
             }
@@ -276,10 +214,10 @@
             "hourCount": 24,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
-            "minTempC": 4,
+            "minTempC": 5,
             "maxTempC": 12,
             "maxPopPct": 0,
-            "avgHumidityPct": 60.2,
+            "avgHumidityPct": 62.1,
             "minHumidityPct": 45,
             "maxHumidityPct": 75,
             "rainLikely": false,
@@ -288,7 +226,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
-                "minTempC": 4,
+                "minTempC": 5,
                 "maxTempC": 9,
                 "rainLikely": false
               },
@@ -310,9 +248,9 @@
             "minTempC": 8,
             "maxTempC": 13,
             "maxPopPct": 60,
-            "avgHumidityPct": 74,
-            "minHumidityPct": 60,
-            "maxHumidityPct": 85,
+            "avgHumidityPct": 76.3,
+            "minHumidityPct": 65,
+            "maxHumidityPct": 90,
             "rainLikely": true,
             "periods": {
               "am": {
@@ -341,7 +279,7 @@
             "minTempC": 8,
             "maxTempC": 12,
             "maxPopPct": 60,
-            "avgHumidityPct": 81.3,
+            "avgHumidityPct": 81,
             "minHumidityPct": 75,
             "maxHumidityPct": 85,
             "rainLikely": true,
@@ -350,7 +288,7 @@
                 "weatherEn": "Rain",
                 "weatherKo": "비",
                 "maxPopPct": 60,
-                "minTempC": 8,
+                "minTempC": 9,
                 "maxTempC": 12,
                 "rainLikely": true
               },
@@ -365,15 +303,15 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
-        "minTempC": 4,
+        "minTempC": 5,
         "maxTempC": 13,
         "maxPopPct": 60,
         "minHumidityPct": 45,
         "maxHumidityPct": 90,
         "rainLikely": true,
-        "weatherEn": "Cloudy",
+        "weatherEn": "Clear",
         "weatherKo": "흐림"
       }
     },
@@ -384,62 +322,31 @@
       "ko": "인천광역시 연수구 송도2동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 인천광역시 연수구 송도2동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/2818583000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 5,
-            "maxTempC": 6,
-            "maxPopPct": 60,
-            "avgHumidityPct": 89.2,
-            "minHumidityPct": 85,
-            "maxHumidityPct": 90,
-            "rainLikely": true,
-            "periods": {
-              "am": null,
-              "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 5,
-                "maxTempC": 6,
-                "rainLikely": true
-              }
-            }
-          },
-          {
             "date": "2026-12-11",
-            "hourCount": 24,
+            "hourCount": 9,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
-            "minTempC": 2,
+            "minTempC": 3,
             "maxTempC": 7,
-            "maxPopPct": 60,
-            "avgHumidityPct": 79.6,
+            "maxPopPct": 20,
+            "avgHumidityPct": 76.1,
             "minHumidityPct": 70,
-            "maxHumidityPct": 90,
-            "rainLikely": true,
+            "maxHumidityPct": 80,
+            "rainLikely": false,
             "periods": {
-              "am": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
-                "maxPopPct": 60,
-                "minTempC": 4,
-                "maxTempC": 6,
-                "rainLikely": true
-              },
+              "am": null,
               "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
-                "minTempC": 2,
+                "minTempC": 3,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -453,7 +360,7 @@
             "minTempC": -1,
             "maxTempC": 6,
             "maxPopPct": 30,
-            "avgHumidityPct": 73.3,
+            "avgHumidityPct": 72.7,
             "minHumidityPct": 60,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -481,10 +388,10 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": 0,
+            "minTempC": 1,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 72.9,
+            "avgHumidityPct": 73.1,
             "minHumidityPct": 60,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -493,7 +400,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 0,
+                "minTempC": 1,
                 "maxTempC": 4,
                 "rainLikely": false
               },
@@ -501,7 +408,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               }
@@ -515,9 +422,9 @@
             "minTempC": 3,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 75,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 90,
+            "avgHumidityPct": 73.8,
+            "minHumidityPct": 60,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
               "am": {
@@ -525,30 +432,30 @@
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
                 "minTempC": 3,
-                "maxTempC": 6,
+                "maxTempC": 7,
                 "rainLikely": false
               },
               "pm": {
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               }
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -1,
         "maxTempC": 8,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 60,
-        "maxHumidityPct": 90,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "maxHumidityPct": 85,
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Goyang": {
@@ -558,62 +465,31 @@
       "ko": "경기도 고양시 주교동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 경기도 고양시덕양구 주교동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4128151000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 4,
-            "maxTempC": 5,
-            "maxPopPct": 60,
-            "avgHumidityPct": 89.2,
-            "minHumidityPct": 85,
-            "maxHumidityPct": 90,
-            "rainLikely": true,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
+            "minTempC": 2,
+            "maxTempC": 7,
+            "maxPopPct": 0,
+            "avgHumidityPct": 77.2,
+            "minHumidityPct": 65,
+            "maxHumidityPct": 85,
+            "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 4,
-                "maxTempC": 5,
-                "rainLikely": true
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 1,
-            "maxTempC": 7,
-            "maxPopPct": 30,
-            "avgHumidityPct": 80.4,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 90,
-            "rainLikely": false,
-            "periods": {
-              "am": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "구름 많음",
-                "maxPopPct": 30,
-                "minTempC": 3,
-                "maxTempC": 5,
-                "rainLikely": false
-              },
-              "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
-                "maxPopPct": 20,
-                "minTempC": 1,
+                "maxPopPct": 0,
+                "minTempC": 2,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -627,7 +503,7 @@
             "minTempC": -3,
             "maxTempC": 6,
             "maxPopPct": 30,
-            "avgHumidityPct": 74.4,
+            "avgHumidityPct": 73.8,
             "minHumidityPct": 50,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -644,7 +520,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 30,
-                "minTempC": 1,
+                "minTempC": 0,
                 "maxTempC": 6,
                 "rainLikely": false
               }
@@ -655,10 +531,10 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": -1,
+            "minTempC": 0,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 70.4,
+            "avgHumidityPct": 70.6,
             "minHumidityPct": 50,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -667,7 +543,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": -1,
+                "minTempC": 0,
                 "maxTempC": 4,
                 "rainLikely": false
               },
@@ -675,7 +551,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               }
@@ -686,10 +562,10 @@
             "hourCount": 24,
             "weatherEn": "Mostly Cloudy",
             "weatherKo": "구름 많음",
-            "minTempC": 2,
+            "minTempC": 3,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 70.6,
+            "avgHumidityPct": 69.2,
             "minHumidityPct": 55,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -698,29 +574,29 @@
                 "weatherEn": "Mostly Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 2,
-                "maxTempC": 6,
+                "minTempC": 3,
+                "maxTempC": 7,
                 "rainLikely": false
               },
               "pm": {
                 "weatherEn": "Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 2,
+                "minTempC": 3,
                 "maxTempC": 8,
                 "rainLikely": false
               }
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -3,
         "maxTempC": 8,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 50,
         "maxHumidityPct": 90,
-        "rainLikely": true,
+        "rainLikely": false,
         "weatherEn": "Clear",
         "weatherKo": "맑음"
       }
@@ -732,62 +608,31 @@
       "ko": "경기도 과천시 갈현동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 경기도 과천시 갈현동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4129052000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 5,
-            "maxTempC": 6,
-            "maxPopPct": 60,
-            "avgHumidityPct": 92.5,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 95,
-            "rainLikely": true,
-            "periods": {
-              "am": null,
-              "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 5,
-                "maxTempC": 6,
-                "rainLikely": true
-              }
-            }
-          },
-          {
             "date": "2026-12-11",
-            "hourCount": 24,
+            "hourCount": 9,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
-            "minTempC": 2,
+            "minTempC": 3,
             "maxTempC": 7,
-            "maxPopPct": 30,
-            "avgHumidityPct": 83.3,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 95,
+            "maxPopPct": 20,
+            "avgHumidityPct": 81.7,
+            "minHumidityPct": 70,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
-              "am": {
-                "weatherEn": "Mostly Cloudy",
-                "weatherKo": "구름 많음",
-                "maxPopPct": 30,
-                "minTempC": 3,
-                "maxTempC": 6,
-                "rainLikely": false
-              },
+              "am": null,
               "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
-                "minTempC": 2,
+                "minTempC": 3,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -798,10 +643,10 @@
             "hourCount": 24,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
-            "minTempC": -1,
+            "minTempC": 0,
             "maxTempC": 7,
             "maxPopPct": 30,
-            "avgHumidityPct": 74.8,
+            "avgHumidityPct": 74.4,
             "minHumidityPct": 50,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -810,7 +655,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
-                "minTempC": -1,
+                "minTempC": 0,
                 "maxTempC": 3,
                 "rainLikely": false
               },
@@ -818,7 +663,7 @@
                 "weatherEn": "Mostly Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 1,
+                "minTempC": 2,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -832,9 +677,9 @@
             "minTempC": 1,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 72.3,
+            "avgHumidityPct": 73.5,
             "minHumidityPct": 55,
-            "maxHumidityPct": 80,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
               "am": {
@@ -849,7 +694,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 4,
+                "minTempC": 5,
                 "maxTempC": 8,
                 "rainLikely": false
               }
@@ -863,7 +708,7 @@
             "minTempC": 3,
             "maxTempC": 7,
             "maxPopPct": 30,
-            "avgHumidityPct": 72.3,
+            "avgHumidityPct": 71.5,
             "minHumidityPct": 55,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -872,7 +717,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 7,
                 "rainLikely": false
               },
@@ -887,16 +732,16 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
-        "minTempC": -1,
+        "minTempC": 0,
         "maxTempC": 8,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 50,
-        "maxHumidityPct": 95,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "maxHumidityPct": 90,
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Boryeong": {
@@ -906,60 +751,29 @@
       "ko": "충청남도 보령시 대천1동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 충청남도 보령시 대천1동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4418051500",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "비",
-            "minTempC": 8,
-            "maxTempC": 8,
-            "maxPopPct": 60,
-            "avgHumidityPct": 83.3,
-            "minHumidityPct": 80,
-            "maxHumidityPct": 85,
-            "rainLikely": true,
-            "periods": {
-              "am": null,
-              "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "비",
-                "maxPopPct": 60,
-                "minTempC": 8,
-                "maxTempC": 8,
-                "rainLikely": true
-              }
-            }
-          },
-          {
             "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
             "minTempC": 4,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 76,
+            "avgHumidityPct": 78.3,
             "minHumidityPct": 70,
-            "maxHumidityPct": 85,
+            "maxHumidityPct": 80,
             "rainLikely": false,
             "periods": {
-              "am": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 6,
-                "maxTempC": 8,
-                "rainLikely": false
-              },
+              "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
+                "weatherEn": "Clear",
+                "weatherKo": "맑음",
                 "maxPopPct": 30,
                 "minTempC": 4,
                 "maxTempC": 8,
@@ -972,10 +786,10 @@
             "hourCount": 24,
             "weatherEn": "Mostly Cloudy",
             "weatherKo": "구름 많음",
-            "minTempC": 1,
+            "minTempC": 2,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 67.7,
+            "avgHumidityPct": 67.3,
             "minHumidityPct": 55,
             "maxHumidityPct": 80,
             "rainLikely": false,
@@ -984,7 +798,7 @@
                 "weatherEn": "Mostly Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 1,
+                "minTempC": 2,
                 "maxTempC": 5,
                 "rainLikely": false
               },
@@ -1004,9 +818,9 @@
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
             "minTempC": 2,
-            "maxTempC": 8,
+            "maxTempC": 9,
             "maxPopPct": 30,
-            "avgHumidityPct": 65.8,
+            "avgHumidityPct": 66.3,
             "minHumidityPct": 55,
             "maxHumidityPct": 80,
             "rainLikely": false,
@@ -1023,8 +837,8 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 4,
-                "maxTempC": 8,
+                "minTempC": 5,
+                "maxTempC": 9,
                 "rainLikely": false
               }
             }
@@ -1034,19 +848,19 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": 3,
+            "minTempC": 4,
             "maxTempC": 12,
             "maxPopPct": 30,
-            "avgHumidityPct": 73.3,
+            "avgHumidityPct": 75.8,
             "minHumidityPct": 60,
-            "maxHumidityPct": 85,
+            "maxHumidityPct": 90,
             "rainLikely": false,
             "periods": {
               "am": {
                 "weatherEn": "Mostly Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               },
@@ -1054,21 +868,21 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 4,
+                "minTempC": 5,
                 "maxTempC": 12,
                 "rainLikely": false
               }
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
-        "minTempC": 1,
+        "minTempC": 2,
         "maxTempC": 12,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 55,
-        "maxHumidityPct": 85,
-        "rainLikely": true,
+        "maxHumidityPct": 90,
+        "rainLikely": false,
         "weatherEn": "Cloudy",
         "weatherKo": "흐림"
       }
@@ -1080,63 +894,32 @@
       "ko": "대구광역시 달서구 성당동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 대구광역시 달서구 성당동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/2729051500",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 6,
-            "maxTempC": 7,
-            "maxPopPct": 30,
-            "avgHumidityPct": 90,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 90,
-            "rainLikely": false,
-            "periods": {
-              "am": null,
-              "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 6,
-                "maxTempC": 7,
-                "rainLikely": false
-              }
-            }
-          },
-          {
             "date": "2026-12-11",
-            "hourCount": 24,
+            "hourCount": 9,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
             "minTempC": 3,
-            "maxTempC": 11,
-            "maxPopPct": 30,
-            "avgHumidityPct": 78.1,
+            "maxTempC": 10,
+            "maxPopPct": 20,
+            "avgHumidityPct": 73.9,
             "minHumidityPct": 60,
-            "maxHumidityPct": 90,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
-              "am": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 4,
-                "maxTempC": 8,
-                "rainLikely": false
-              },
+              "am": null,
               "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
                 "minTempC": 3,
-                "maxTempC": 11,
+                "maxTempC": 10,
                 "rainLikely": false
               }
             }
@@ -1146,10 +929,10 @@
             "hourCount": 24,
             "weatherEn": "Clear",
             "weatherKo": "맑음",
-            "minTempC": 1,
+            "minTempC": 2,
             "maxTempC": 10,
             "maxPopPct": 0,
-            "avgHumidityPct": 66.9,
+            "avgHumidityPct": 67.9,
             "minHumidityPct": 40,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -1158,7 +941,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
-                "minTempC": 1,
+                "minTempC": 2,
                 "maxTempC": 6,
                 "rainLikely": false
               },
@@ -1177,11 +960,11 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": 1,
+            "minTempC": 2,
             "maxTempC": 10,
             "maxPopPct": 60,
-            "avgHumidityPct": 76.9,
-            "minHumidityPct": 60,
+            "avgHumidityPct": 78.1,
+            "minHumidityPct": 65,
             "maxHumidityPct": 90,
             "rainLikely": true,
             "periods": {
@@ -1189,7 +972,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 30,
-                "minTempC": 1,
+                "minTempC": 2,
                 "maxTempC": 7,
                 "rainLikely": false
               },
@@ -1197,7 +980,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 60,
-                "minTempC": 5,
+                "minTempC": 6,
                 "maxTempC": 10,
                 "rainLikely": true
               }
@@ -1211,8 +994,8 @@
             "minTempC": 4,
             "maxTempC": 9,
             "maxPopPct": 60,
-            "avgHumidityPct": 82.3,
-            "minHumidityPct": 75,
+            "avgHumidityPct": 80.8,
+            "minHumidityPct": 70,
             "maxHumidityPct": 90,
             "rainLikely": true,
             "periods": {
@@ -1220,7 +1003,7 @@
                 "weatherEn": "Rain",
                 "weatherKo": "비",
                 "maxPopPct": 60,
-                "minTempC": 4,
+                "minTempC": 5,
                 "maxTempC": 8,
                 "rainLikely": true
               },
@@ -1235,16 +1018,16 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
-        "minTempC": 1,
-        "maxTempC": 11,
+        "minTempC": 2,
+        "maxTempC": 10,
         "maxPopPct": 60,
         "minHumidityPct": 40,
         "maxHumidityPct": 90,
         "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Jinju": {
@@ -1254,60 +1037,29 @@
       "ko": "경상남도 진주시 천전동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 경상남도 진주시 천전동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4817051500",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 7,
-            "maxTempC": 7,
-            "maxPopPct": 30,
-            "avgHumidityPct": 90.8,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 95,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Mostly Cloudy",
+            "weatherKo": "구름 많음",
+            "minTempC": 5,
+            "maxTempC": 12,
+            "maxPopPct": 20,
+            "avgHumidityPct": 72.2,
+            "minHumidityPct": 55,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 7,
-                "maxTempC": 7,
-                "rainLikely": false
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 1,
-            "maxTempC": 12,
-            "maxPopPct": 20,
-            "avgHumidityPct": 77.5,
-            "minHumidityPct": 55,
-            "maxHumidityPct": 95,
-            "rainLikely": false,
-            "periods": {
-              "am": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
-                "maxPopPct": 20,
-                "minTempC": 1,
-                "maxTempC": 9,
-                "rainLikely": false
-              },
-              "pm": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
+                "weatherEn": "Mostly Cloudy",
+                "weatherKo": "구름 많음",
                 "maxPopPct": 20,
                 "minTempC": 5,
                 "maxTempC": 12,
@@ -1323,8 +1075,8 @@
             "minTempC": 0,
             "maxTempC": 11,
             "maxPopPct": 0,
-            "avgHumidityPct": 64.6,
-            "minHumidityPct": 40,
+            "avgHumidityPct": 65,
+            "minHumidityPct": 35,
             "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
@@ -1333,14 +1085,14 @@
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
                 "minTempC": 0,
-                "maxTempC": 7,
+                "maxTempC": 6,
                 "rainLikely": false
               },
               "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
-                "minTempC": 4,
+                "minTempC": 3,
                 "maxTempC": 11,
                 "rainLikely": false
               }
@@ -1352,10 +1104,10 @@
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
             "minTempC": 2,
-            "maxTempC": 11,
+            "maxTempC": 10,
             "maxPopPct": 60,
-            "avgHumidityPct": 69.8,
-            "minHumidityPct": 55,
+            "avgHumidityPct": 74.4,
+            "minHumidityPct": 65,
             "maxHumidityPct": 90,
             "rainLikely": true,
             "periods": {
@@ -1364,15 +1116,15 @@
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
                 "minTempC": 2,
-                "maxTempC": 8,
+                "maxTempC": 7,
                 "rainLikely": false
               },
               "pm": {
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 60,
-                "minTempC": 7,
-                "maxTempC": 11,
+                "minTempC": 6,
+                "maxTempC": 10,
                 "rainLikely": true
               }
             }
@@ -1382,10 +1134,10 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": 4,
+            "minTempC": 5,
             "maxTempC": 11,
             "maxPopPct": 60,
-            "avgHumidityPct": 80.8,
+            "avgHumidityPct": 80,
             "minHumidityPct": 70,
             "maxHumidityPct": 90,
             "rainLikely": true,
@@ -1394,8 +1146,8 @@
                 "weatherEn": "Rain",
                 "weatherKo": "비",
                 "maxPopPct": 60,
-                "minTempC": 4,
-                "maxTempC": 9,
+                "minTempC": 5,
+                "maxTempC": 10,
                 "rainLikely": true
               },
               "pm": {
@@ -1409,13 +1161,13 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": 0,
         "maxTempC": 12,
         "maxPopPct": 60,
-        "minHumidityPct": 40,
-        "maxHumidityPct": 95,
+        "minHumidityPct": 35,
+        "maxHumidityPct": 90,
         "rainLikely": true,
         "weatherEn": "Cloudy",
         "weatherKo": "흐림"
@@ -1428,61 +1180,30 @@
       "ko": "경상북도 안동시 중구동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 경상북도 안동시 중구동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4717051000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 4,
-            "maxTempC": 6,
-            "maxPopPct": 60,
-            "avgHumidityPct": 93.3,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 95,
-            "rainLikely": true,
-            "periods": {
-              "am": null,
-              "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 4,
-                "maxTempC": 6,
-                "rainLikely": true
-              }
-            }
-          },
-          {
             "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Mostly Cloudy",
-            "weatherKo": "구름 많음",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
             "minTempC": 1,
             "maxTempC": 9,
-            "maxPopPct": 30,
-            "avgHumidityPct": 82.5,
+            "maxPopPct": 20,
+            "avgHumidityPct": 80.6,
             "minHumidityPct": 60,
             "maxHumidityPct": 95,
             "rainLikely": false,
             "periods": {
-              "am": {
-                "weatherEn": "Mostly Cloudy",
-                "weatherKo": "구름 많음",
-                "maxPopPct": 30,
-                "minTempC": 2,
-                "maxTempC": 7,
-                "rainLikely": false
-              },
+              "am": null,
               "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
-                "maxPopPct": 30,
+                "maxPopPct": 20,
                 "minTempC": 1,
                 "maxTempC": 9,
                 "rainLikely": false
@@ -1495,9 +1216,9 @@
             "weatherEn": "Clear",
             "weatherKo": "맑음",
             "minTempC": -2,
-            "maxTempC": 9,
+            "maxTempC": 8,
             "maxPopPct": 20,
-            "avgHumidityPct": 78.3,
+            "avgHumidityPct": 76.5,
             "minHumidityPct": 50,
             "maxHumidityPct": 95,
             "rainLikely": false,
@@ -1515,7 +1236,7 @@
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
                 "minTempC": 0,
-                "maxTempC": 9,
+                "maxTempC": 8,
                 "rainLikely": false
               }
             }
@@ -1526,10 +1247,10 @@
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
             "minTempC": 0,
-            "maxTempC": 9,
+            "maxTempC": 10,
             "maxPopPct": 30,
-            "avgHumidityPct": 84.8,
-            "minHumidityPct": 75,
+            "avgHumidityPct": 80.8,
+            "minHumidityPct": 65,
             "maxHumidityPct": 90,
             "rainLikely": false,
             "periods": {
@@ -1545,8 +1266,8 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
-                "maxTempC": 9,
+                "minTempC": 4,
+                "maxTempC": 10,
                 "rainLikely": false
               }
             }
@@ -1556,43 +1277,43 @@
             "hourCount": 24,
             "weatherEn": "Cloudy",
             "weatherKo": "흐림",
-            "minTempC": 2,
-            "maxTempC": 9,
+            "minTempC": 1,
+            "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 80.6,
-            "minHumidityPct": 70,
-            "maxHumidityPct": 90,
+            "avgHumidityPct": 79.4,
+            "minHumidityPct": 65,
+            "maxHumidityPct": 95,
             "rainLikely": false,
             "periods": {
               "am": {
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
-                "maxTempC": 8,
+                "minTempC": 4,
+                "maxTempC": 7,
                 "rainLikely": false
               },
               "pm": {
                 "weatherEn": "Mostly Cloudy",
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
-                "minTempC": 2,
-                "maxTempC": 9,
+                "minTempC": 1,
+                "maxTempC": 8,
                 "rainLikely": false
               }
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -2,
-        "maxTempC": 9,
-        "maxPopPct": 60,
+        "maxTempC": 10,
+        "maxPopPct": 30,
         "minHumidityPct": 50,
         "maxHumidityPct": 95,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Seongnam": {
@@ -1602,63 +1323,32 @@
       "ko": "경기도 성남시분당구 백현동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 경기도 성남시분당구 백현동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/4113565700",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 4,
-            "maxTempC": 6,
-            "maxPopPct": 60,
-            "avgHumidityPct": 88.3,
-            "minHumidityPct": 85,
-            "maxHumidityPct": 90,
-            "rainLikely": true,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
+            "minTempC": 3,
+            "maxTempC": 7,
+            "maxPopPct": 20,
+            "avgHumidityPct": 76.7,
+            "minHumidityPct": 65,
+            "maxHumidityPct": 80,
+            "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 4,
-                "maxTempC": 6,
-                "rainLikely": true
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 2,
-            "maxTempC": 8,
-            "maxPopPct": 60,
-            "avgHumidityPct": 80.4,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 95,
-            "rainLikely": true,
-            "periods": {
-              "am": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 60,
-                "minTempC": 3,
-                "maxTempC": 6,
-                "rainLikely": true
-              },
-              "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
-                "maxPopPct": 30,
-                "minTempC": 2,
-                "maxTempC": 8,
+                "maxPopPct": 20,
+                "minTempC": 3,
+                "maxTempC": 7,
                 "rainLikely": false
               }
             }
@@ -1671,7 +1361,7 @@
             "minTempC": -1,
             "maxTempC": 7,
             "maxPopPct": 30,
-            "avgHumidityPct": 71.9,
+            "avgHumidityPct": 70.8,
             "minHumidityPct": 45,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -1702,7 +1392,7 @@
             "minTempC": 1,
             "maxTempC": 9,
             "maxPopPct": 30,
-            "avgHumidityPct": 69.8,
+            "avgHumidityPct": 70.6,
             "minHumidityPct": 55,
             "maxHumidityPct": 80,
             "rainLikely": false,
@@ -1719,7 +1409,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 9,
                 "rainLikely": false
               }
@@ -1733,7 +1423,7 @@
             "minTempC": 3,
             "maxTempC": 8,
             "maxPopPct": 30,
-            "avgHumidityPct": 70,
+            "avgHumidityPct": 69.4,
             "minHumidityPct": 55,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -1742,7 +1432,7 @@
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 7,
                 "rainLikely": false
               },
@@ -1757,16 +1447,16 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -1,
         "maxTempC": 9,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 45,
-        "maxHumidityPct": 95,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "maxHumidityPct": 90,
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     },
     "Nationwide": {
@@ -1776,62 +1466,31 @@
       "ko": "서울특별시 중구 명동",
       "title": "기상청 1시간단위 동네예보 웹서비스 - 서울특별시 중구 명동",
       "sourceUrl": "https://www.weather.go.kr/w/weather/forecast/short-term.do#dong/1114055000",
-      "publishedAtText": "2026년 12월 10일 (목)요일 17:00",
-      "baseTime": "202612101700",
-      "generatedDate": "2026-12-10",
-      "rowCount": 102,
+      "publishedAtText": "2026년 12월 11일 (금)요일 14:00",
+      "baseTime": "202612111400",
+      "generatedDate": "2026-12-11",
+      "rowCount": 81,
       "summary": {
         "days": [
           {
-            "date": "2026-12-10",
-            "hourCount": 6,
-            "weatherEn": "Cloudy",
-            "weatherKo": "흐림",
-            "minTempC": 4,
-            "maxTempC": 5,
-            "maxPopPct": 30,
-            "avgHumidityPct": 90,
-            "minHumidityPct": 90,
-            "maxHumidityPct": 90,
+            "date": "2026-12-11",
+            "hourCount": 9,
+            "weatherEn": "Clear",
+            "weatherKo": "맑음",
+            "minTempC": 3,
+            "maxTempC": 7,
+            "maxPopPct": 20,
+            "avgHumidityPct": 78.3,
+            "minHumidityPct": 70,
+            "maxHumidityPct": 85,
             "rainLikely": false,
             "periods": {
               "am": null,
               "pm": {
-                "weatherEn": "Cloudy",
-                "weatherKo": "흐림",
-                "maxPopPct": 30,
-                "minTempC": 4,
-                "maxTempC": 5,
-                "rainLikely": false
-              }
-            }
-          },
-          {
-            "date": "2026-12-11",
-            "hourCount": 24,
-            "weatherEn": "Clear",
-            "weatherKo": "맑음",
-            "minTempC": 2,
-            "maxTempC": 7,
-            "maxPopPct": 60,
-            "avgHumidityPct": 81.5,
-            "minHumidityPct": 65,
-            "maxHumidityPct": 95,
-            "rainLikely": true,
-            "periods": {
-              "am": {
-                "weatherEn": "Clear",
-                "weatherKo": "맑음",
-                "maxPopPct": 60,
-                "minTempC": 3,
-                "maxTempC": 5,
-                "rainLikely": true
-              },
-              "pm": {
                 "weatherEn": "Clear",
                 "weatherKo": "맑음",
                 "maxPopPct": 20,
-                "minTempC": 2,
+                "minTempC": 3,
                 "maxTempC": 7,
                 "rainLikely": false
               }
@@ -1843,9 +1502,9 @@
             "weatherEn": "Clear",
             "weatherKo": "맑음",
             "minTempC": -1,
-            "maxTempC": 7,
+            "maxTempC": 6,
             "maxPopPct": 30,
-            "avgHumidityPct": 74.6,
+            "avgHumidityPct": 73.3,
             "minHumidityPct": 50,
             "maxHumidityPct": 90,
             "rainLikely": false,
@@ -1855,7 +1514,7 @@
                 "weatherKo": "맑음",
                 "maxPopPct": 0,
                 "minTempC": -1,
-                "maxTempC": 2,
+                "maxTempC": 3,
                 "rainLikely": false
               },
               "pm": {
@@ -1863,7 +1522,7 @@
                 "weatherKo": "구름 많음",
                 "maxPopPct": 30,
                 "minTempC": 1,
-                "maxTempC": 7,
+                "maxTempC": 6,
                 "rainLikely": false
               }
             }
@@ -1893,7 +1552,7 @@
                 "weatherEn": "Cloudy",
                 "weatherKo": "흐림",
                 "maxPopPct": 30,
-                "minTempC": 3,
+                "minTempC": 4,
                 "maxTempC": 8,
                 "rainLikely": false
               }
@@ -1907,7 +1566,7 @@
             "minTempC": 3,
             "maxTempC": 7,
             "maxPopPct": 30,
-            "avgHumidityPct": 71,
+            "avgHumidityPct": 70.4,
             "minHumidityPct": 55,
             "maxHumidityPct": 85,
             "rainLikely": false,
@@ -1931,16 +1590,16 @@
             }
           }
         ],
-        "firstDate": "2026-12-10",
+        "firstDate": "2026-12-11",
         "lastDate": "2026-12-14",
         "minTempC": -1,
         "maxTempC": 8,
-        "maxPopPct": 60,
+        "maxPopPct": 30,
         "minHumidityPct": 50,
-        "maxHumidityPct": 95,
-        "rainLikely": true,
-        "weatherEn": "Cloudy",
-        "weatherKo": "흐림"
+        "maxHumidityPct": 90,
+        "rainLikely": false,
+        "weatherEn": "Clear",
+        "weatherKo": "맑음"
       }
     }
   }

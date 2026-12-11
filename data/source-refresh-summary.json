@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-10T08:55:38.335Z",
+  "generatedAt": "2026-12-11T06:00:42.783Z",
   "files": {
-    "audit": "source-audit-2026-12-10.json",
-    "candidates": "official-page-candidates-2026-12-10.json",
-    "drafts": "draft-events-2026-12-10.json",
-    "reviewReport": "review-report-2026-12-10.md",
-    "reviewBoard": "review-board-2026-12-10.html",
-    "publicData": "public-data-import-2026-12-10.json",
+    "audit": "source-audit-2026-12-11.json",
+    "candidates": "official-page-candidates-2026-12-11.json",
+    "drafts": "draft-events-2026-12-11.json",
+    "reviewReport": "review-report-2026-12-11.md",
+    "reviewBoard": "review-board-2026-12-11.html",
+    "publicData": "public-data-import-2026-12-11.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 51,
-    "auditFailed": 5,
-    "fallbackSources": 5,
+    "auditOk": 52,
+    "auditFailed": 4,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 43,
-    "candidateFailed": 10,
-    "discoveredLinks": 498,
-    "dateSignals": 218,
-    "draftCandidates": 45,
-    "skippedCandidates": 506,
+    "candidateOk": 44,
+    "candidateFailed": 9,
+    "discoveredLinks": 506,
+    "dateSignals": 219,
+    "draftCandidates": 66,
+    "skippedCandidates": 493,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -71,29 +71,24 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": 423,
-      "error": ""
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
     {
       "key": "Visit Seoul",
       "count": 16
     },
     {
       "key": "NOL World Ticket",
-      "count": 14
+      "count": 13
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 7
-    },
-    {
-      "key": "Shinsegae Group Newsroom",
-      "count": 2
+      "count": 9
     },
     {
       "key": "Weverse Shop BTS Notices",
@@ -107,22 +102,22 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 23
+      "count": 41
     },
     {
       "key": "shopping",
-      "count": 6
-    },
-    {
-      "key": "department-store",
-      "count": 5
+      "count": 9
     },
     {
       "key": "kpop",
-      "count": 5
+      "count": 6
     },
     {
       "key": "beauty",
+      "count": 4
+    },
+    {
+      "key": "department-store",
       "count": 4
     },
     {
@@ -133,15 +128,15 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 470
+      "count": 456
     },
     {
       "key": "listing page is not a specific event",
-      "count": 15
+      "count": 16
     },
     {
       "key": "source fetch did not succeed",
-      "count": 10
+      "count": 9
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -152,8 +147,8 @@
       "count": 3
     },
     {
-      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
-      "count": 1
+      "key": "duplicate draft source URL",
+      "count": 2
     }
   ],
   "highSignalCandidates": [
@@ -198,12 +193,12 @@
       "score": 136
     },
     {
-      "sourceName": "SMTOWN andSTORE Notices",
-      "url": "https://www.smtownandstore.com/board/index.html",
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
       "links": 24,
       "dates": 18,
-      "keywords": 3,
-      "score": 136
+      "keywords": 4,
+      "score": 133
     },
     {
       "sourceName": "YES24 Ticket English",
@@ -217,9 +212,9 @@
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
       "links": 23,
-      "dates": 9,
+      "dates": 10,
       "keywords": 3,
-      "score": 111
+      "score": 113
     }
   ]
 }

@@ -68,6 +68,17 @@ test("empty narratives and unverified firsthand claims fail integrity checks", (
   assert.ok(briefIssues({...original, sections:[]}, todayString()).includes("missing narrative"));
   assert.ok(briefIssues({...original, answer:"We attended this event."}, todayString()).includes("unverified firsthand claim"));
 });
+test("guides may describe a visit only with a dated visit record", () => {
+  const base = guides.find(g => program.indexableGuides.includes(g.slug));
+  const sections = { en: [{ heading: "Lunch", paragraphs: ["We tried the soup at the counter and paid at the door."] }] };
+  assert.ok(guideIssues({ ...base, sections }, todayString()).includes("unverified firsthand claim"));
+  const visit = { by: "Flora Moon", url: "https://flora-moon.tistory.com", visits: [{ place: "Test (테스트)", month: "2025-11", post: "https://flora-moon.tistory.com/141" }] };
+  assert.ok(!guideIssues({ ...base, sections, visit }, todayString()).includes("unverified firsthand claim"));
+  const undated = { ...visit, visits: [{ place: "Test", month: "", post: "https://flora-moon.tistory.com/141" }] };
+  const issues = guideIssues({ ...base, sections, visit: undated }, todayString());
+  assert.ok(issues.includes("unverified firsthand claim"));
+  assert.ok(issues.includes("each visit needs a place, a YYYY-MM month and the original post URL"));
+});
 test("article text is escaped and source uncertainty remains visible", () => {
   const brief = {...Object.values(briefs.events)[0], question:'<script>alert("x")</script>'};
   const html = renderVisitorBrief(brief, {esc, publishedAt:"2026-08-06", method:"No field visit."});

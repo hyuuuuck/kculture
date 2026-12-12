@@ -10,7 +10,19 @@ function sources(items, errors) {
     if (!text(item.supports || item.note)) errors.push("source claim scope is missing");
   }
 }
-function narrative(sections, errors) {
+// A guide may describe a visit only when it carries a visit record: who went, when,
+// and the original post that documents it (data/guides.json "visit").
+function visitRecordIssues(visit) {
+  const errors = [];
+  if (!visit) return errors;
+  if (!text(visit.by) || !/^https:\/\//.test(visit.url || "")) errors.push("visit record needs a named visitor and an https profile link");
+  if (!Array.isArray(visit.visits) || !visit.visits.length) errors.push("visit record needs at least one dated visit");
+  for (const item of visit.visits || []) {
+    if (!text(item?.place) || !/^\d{4}-\d{2}$/.test(item?.month || "") || !/^https:\/\//.test(item?.post || "")) errors.push("each visit needs a place, a YYYY-MM month and the original post URL");
+  }
+  return errors;
+}
+function narrative(sections, errors, { recordedVisit = false } = {}) {
   if (!Array.isArray(sections) || !sections.length) { errors.push("missing narrative"); return; }
   for (const section of sections) {
     if (!text(section.heading) || !Array.isArray(section.paragraphs) || !section.paragraphs.length
@@ -18,7 +30,7 @@ function narrative(sections, errors) {
   }
   const paragraphs = sections.flatMap(s => s.paragraphs || []);
   if (new Set(paragraphs).size !== paragraphs.length) errors.push("exact duplicate paragraph");
-  if (firsthand.test(paragraphs.join(" "))) errors.push("unverified firsthand claim");
+  if (!recordedVisit && firsthand.test(paragraphs.join(" "))) errors.push("unverified firsthand claim");
 }
 // These are data-integrity checks, NOT an originality or AdSense approval score.
 export function briefIssues(brief, today) {
@@ -54,7 +66,9 @@ export function guideIssues(guide, today) {
   const errors = [];
   if (!guide) return ["missing guide"];
   if (!text(guide.quickAnswer) || !text(guide.audience) || !text(guide.method) || !text(guide.reviewedBy)) errors.push("missing answer, audience or method disclosure");
-  narrative(guide.sections?.en, errors);
+  const visitErrors = visitRecordIssues(guide.visit);
+  errors.push(...visitErrors);
+  narrative(guide.sections?.en, errors, { recordedVisit: Boolean(guide.visit) && !visitErrors.length });
   if (!date(guide.publishedAt) || !date(guide.updatedAt) || guide.publishedAt > guide.updatedAt || guide.updatedAt > today) errors.push("invalid publication history");
   sources(guide.sources, errors);
   // Library guides carry their original analysis in the narrative and tables, so

@@ -49,6 +49,9 @@ jobs:
         env:
           EVENT_RECHECK_TIMEOUT_MS: "12000"
           EVENT_RECHECK_CONCURRENCY: "5"
+          # An unreachable official page is recorded in the recheck report and the
+          # refresh summary; it must not stop scheduled guide publishing.
+          EVENT_RECHECK_REQUIRE_ALL: "0"
 
       - name: Check source availability
         run: npm run check:sources

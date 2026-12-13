@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:52:38.755Z",
+  "generatedAt": "2026-12-13T08:45:48.931Z",
   "files": {
     "audit": "source-audit-2026-12-13.json",
     "candidates": "official-page-candidates-2026-12-13.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 51,
-    "auditFailed": 5,
-    "fallbackSources": 5,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 43,
-    "candidateFailed": 10,
-    "discoveredLinks": 507,
-    "dateSignals": 214,
-    "draftCandidates": 42,
-    "skippedCandidates": 518,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 496,
+    "dateSignals": 212,
+    "draftCandidates": 40,
+    "skippedCandidates": 509,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -58,6 +58,16 @@
       "error": "blocked by robots.txt"
     },
     {
+      "sourceName": "Shinsegae Duty Free",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Shinsegae Duty Free English Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Shinsegae Department Store Events",
       "status": "ERR",
       "error": "fetch failed"
@@ -85,7 +95,7 @@
     },
     {
       "key": "NOL World Ticket",
-      "count": 13
+      "count": 12
     },
     {
       "key": "NOL World Seoul Pop-ups",
@@ -107,7 +117,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 22
+      "count": 21
     },
     {
       "key": "shopping",
@@ -126,14 +136,14 @@
       "count": 3
     },
     {
-      "key": "duty-free",
+      "key": "travel-benefits",
       "count": 1
     }
   ],
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 485
+      "count": 474
     },
     {
       "key": "listing page is not a specific event",
@@ -141,7 +151,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 10
+      "count": 12
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",

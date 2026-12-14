@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T03:53:19.359Z",
+  "generatedAt": "2026-12-14T21:13:36.341Z",
   "files": {
-    "audit": "source-audit-2026-12-14.json",
-    "candidates": "official-page-candidates-2026-12-14.json",
-    "drafts": "draft-events-2026-12-14.json",
-    "reviewReport": "review-report-2026-12-14.md",
-    "reviewBoard": "review-board-2026-12-14.html",
-    "publicData": "public-data-import-2026-12-14.json",
+    "audit": "source-audit-2026-12-15.json",
+    "candidates": "official-page-candidates-2026-12-15.json",
+    "drafts": "draft-events-2026-12-15.json",
+    "reviewReport": "review-report-2026-12-15.md",
+    "reviewBoard": "review-board-2026-12-15.html",
+    "publicData": "public-data-import-2026-12-15.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 44,
     "candidateFailed": 9,
-    "discoveredLinks": 527,
-    "dateSignals": 230,
+    "discoveredLinks": 528,
+    "dateSignals": 232,
     "draftCandidates": 59,
-    "skippedCandidates": 521,
+    "skippedCandidates": 522,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -102,11 +102,11 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 40
+      "count": 41
     },
     {
       "key": "kpop",
-      "count": 7
+      "count": 6
     },
     {
       "key": "shopping",
@@ -128,11 +128,11 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 486
+      "count": 491
     },
     {
       "key": "listing page is not a specific event",
-      "count": 12
+      "count": 11
     },
     {
       "key": "source fetch did not succeed",
@@ -147,8 +147,8 @@
       "count": 3
     },
     {
-      "key": "mojibake text detected",
-      "count": 3
+      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
+      "count": 1
     }
   ],
   "highSignalCandidates": [
@@ -205,8 +205,8 @@
       "url": "https://ticket.melon.com/main/index.htm",
       "links": 24,
       "dates": 18,
-      "keywords": 4,
-      "score": 134
+      "keywords": 5,
+      "score": 135
     },
     {
       "sourceName": "YES24 Ticket English",

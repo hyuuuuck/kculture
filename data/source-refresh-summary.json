@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:14:01.303Z",
+  "generatedAt": "2026-12-17T20:40:20.894Z",
   "files": {
     "audit": "source-audit-2026-12-18.json",
     "candidates": "official-page-candidates-2026-12-18.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 49,
-    "auditFailed": 7,
-    "fallbackSources": 5,
+    "auditOk": 48,
+    "auditFailed": 8,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 41,
-    "candidateFailed": 12,
-    "discoveredLinks": 518,
-    "dateSignals": 239,
-    "draftCandidates": 61,
-    "skippedCandidates": 510,
+    "candidateOk": 40,
+    "candidateFailed": 13,
+    "discoveredLinks": 494,
+    "dateSignals": 233,
+    "draftCandidates": 47,
+    "skippedCandidates": 500,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -85,14 +85,15 @@
     {
       "sourceName": "AK Plaza Events",
       "status": 400,
-      "error": "fetch failed"
+      "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -106,6 +107,10 @@
       "count": 9
     },
     {
+      "key": "Daegu Tourist Information Festival Schedule",
+      "count": 7
+    },
+    {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
     },
@@ -117,11 +122,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 41
-    },
-    {
-      "key": "kpop",
-      "count": 8
+      "count": 31
     },
     {
       "key": "shopping",
@@ -129,6 +130,10 @@
     },
     {
       "key": "beauty",
+      "count": 4
+    },
+    {
+      "key": "kpop",
       "count": 4
     },
     {
@@ -143,7 +148,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 472
+      "count": 462
     },
     {
       "key": "listing page is not a specific event",
@@ -151,11 +156,11 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 12
+      "count": 13
     },
     {
       "key": "curation root is not a specific event",
-      "count": 4
+      "count": 3
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -216,20 +221,20 @@
       "score": 135
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 135
-    },
-    {
       "sourceName": "YES24 Ticket English",
       "url": "https://ticket.yes24.com/english",
       "links": 24,
       "dates": 18,
       "keywords": 2,
       "score": 129
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "url": "https://www.daegu.go.kr/cts/index.do",
+      "links": 24,
+      "dates": 14,
+      "keywords": 4,
+      "score": 125
     }
   ]
 }

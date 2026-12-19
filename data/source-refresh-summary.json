@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:56:17.277Z",
+  "generatedAt": "2026-12-19T23:13:19.716Z",
   "files": {
     "audit": "source-audit-2026-12-20.json",
     "candidates": "official-page-candidates-2026-12-20.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 43,
-    "auditFailed": 13,
+    "auditOk": 48,
+    "auditFailed": 8,
     "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 35,
-    "candidateFailed": 18,
-    "discoveredLinks": 468,
-    "dateSignals": 181,
+    "candidateOk": 40,
+    "candidateFailed": 13,
+    "discoveredLinks": 490,
+    "dateSignals": 220,
     "draftCandidates": 40,
-    "skippedCandidates": 481,
+    "skippedCandidates": 503,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,29 +33,9 @@
   },
   "failedSources": [
     {
-      "sourceName": "Korea Sale FESTA",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Ministry of Culture, Sports and Tourism",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Policy Briefing",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
-    },
-    {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "status": "ERR",
-      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -109,18 +89,8 @@
     },
     {
       "sourceName": "Melon Ticket",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Tourism Organization TourAPI",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "KMA ASOS Daily Weather API",
-      "status": "ERR",
-      "error": "fetch failed"
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
@@ -170,26 +140,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 436
-    },
-    {
-      "key": "source fetch did not succeed",
-      "count": 18
+      "count": 462
     },
     {
       "key": "listing page is not a specific event",
       "count": 15
     },
     {
+      "key": "source fetch did not succeed",
+      "count": 13
+    },
+    {
       "key": "curation root is not a specific event",
       "count": 3
     },
     {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 2
+      "key": "mojibake text detected",
+      "count": 3
     },
     {
-      "key": "duplicate draft source URL",
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 2
     }
   ],

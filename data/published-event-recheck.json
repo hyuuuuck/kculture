@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T14:21:48.056Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T19:54:01.005Z",
+  "date": "2026-12-20",
   "approvedActiveEvents": 1,
-  "passed": 1,
-  "failed": 0,
+  "passed": 0,
+  "failed": 1,
   "sourceFailures": 0,
-  "manualReviewRequired": 0,
-  "liveChecks": 2,
-  "snapshotChecks": 0,
+  "manualReviewRequired": 1,
+  "liveChecks": 1,
+  "snapshotChecks": 1,
   "updated": 0,
   "timeoutMs": 12000,
   "concurrency": 5,
@@ -17,15 +17,15 @@
       "title": "Deoksugung Royal Guard Changing Ceremony 2026",
       "sourceName": "Visit Seoul",
       "ok": true,
-      "liveVerified": true,
+      "liveVerified": false,
       "checks": [
         {
           "sourceName": "Seoul Metropolitan Government",
           "url": "https://english.seoul.go.kr/city-hall/overview-city-hall/jeong-dong-observatory/",
           "finalUrl": "https://english.seoul.go.kr/city-hall/overview-city-hall/jeong-dong-observatory/",
           "status": 200,
-          "bytes": 122724,
-          "durationMs": 3497,
+          "bytes": 122721,
+          "durationMs": 2463,
           "mode": "live",
           "format": "html-text",
           "freshnessAuthority": false,
@@ -41,19 +41,23 @@
         {
           "sourceName": "Royal Palaces and Tombs Center",
           "url": "https://royal.khs.go.kr/ENG/contents/E104010000.do",
-          "finalUrl": "https://royal.khs.go.kr/ENG/contents/E104010000.do",
-          "status": 200,
-          "bytes": 33961,
-          "durationMs": 1473,
-          "mode": "live",
-          "format": "html-text",
+          "status": "ERROR",
+          "bytes": 0,
+          "durationMs": 10489,
+          "mode": "audited-snapshot",
           "freshnessAuthority": false,
+          "snapshotPath": "data/audit-snapshots/deoksugung-palace-history-royal-khs.txt",
           "matchedTokens": [
             "Deoksugung Palace",
             "Korean Empire",
             "Gyeongungung Palace"
           ],
           "missingTokens": [],
+          "liveMissingTokens": [
+            "Deoksugung Palace",
+            "Korean Empire",
+            "Gyeongungung Palace"
+          ],
           "ok": true
         }
       ]

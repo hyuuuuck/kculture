@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:12:58.715Z",
+  "generatedAt": "2026-12-20T23:44:41.867Z",
   "files": {
     "audit": "source-audit-2026-12-21.json",
     "candidates": "official-page-candidates-2026-12-21.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 49,
-    "auditFailed": 7,
-    "fallbackSources": 5,
+    "auditOk": 41,
+    "auditFailed": 15,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 41,
-    "candidateFailed": 12,
-    "discoveredLinks": 495,
-    "dateSignals": 220,
-    "draftCandidates": 58,
-    "skippedCandidates": 490,
+    "candidateOk": 33,
+    "candidateFailed": 20,
+    "discoveredLinks": 418,
+    "dateSignals": 151,
+    "draftCandidates": 37,
+    "skippedCandidates": 434,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,9 +33,29 @@
   },
   "failedSources": [
     {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Ministry of Culture, Sports and Tourism",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Policy Briefing",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "status": "ERR",
+      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -86,13 +106,34 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
+    },
+    {
+      "sourceName": "SMTOWN andSTORE Notices",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "sourceName": "YG SELECT Notices",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Tourism Organization TourAPI",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "KMA ASOS Daily Weather API",
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -113,11 +154,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 42
-    },
-    {
-      "key": "kpop",
-      "count": 6
+      "count": 24
     },
     {
       "key": "shopping",
@@ -125,6 +162,10 @@
     },
     {
       "key": "beauty",
+      "count": 3
+    },
+    {
+      "key": "kpop",
       "count": 3
     },
     {
@@ -139,26 +180,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 451
+      "count": 389
+    },
+    {
+      "key": "source fetch did not succeed",
+      "count": 20
     },
     {
       "key": "listing page is not a specific event",
       "count": 16
     },
     {
-      "key": "source fetch did not succeed",
-      "count": 12
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
     },
     {
       "key": "curation root is not a specific event",
-      "count": 3
+      "count": 2
     },
     {
       "key": "mojibake text detected",
-      "count": 3
-    },
-    {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 2
     }
   ],
@@ -204,14 +245,6 @@
       "score": 135
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 135
-    },
-    {
       "sourceName": "YES24 Ticket English",
       "url": "https://ticket.yes24.com/english",
       "links": 24,
@@ -220,12 +253,20 @@
       "score": 129
     },
     {
-      "sourceName": "YG SELECT Notices",
-      "url": "https://www.ygselect.com/board/index.html",
+      "sourceName": "Daegu Chimac Festival",
+      "url": "https://www.chimacfestival.com/",
       "links": 24,
-      "dates": 10,
-      "keywords": 3,
-      "score": 116
+      "dates": 2,
+      "keywords": 6,
+      "score": 107
+    },
+    {
+      "sourceName": "Hyundai Department Store",
+      "url": "https://www.ehyundai.com/newPortal/index.do",
+      "links": 24,
+      "dates": 4,
+      "keywords": 7,
+      "score": 104
     }
   ]
 }

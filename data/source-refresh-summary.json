@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:13:19.716Z",
+  "generatedAt": "2026-12-20T05:21:17.330Z",
   "files": {
     "audit": "source-audit-2026-12-20.json",
     "candidates": "official-page-candidates-2026-12-20.json",
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 48,
     "auditFailed": 8,
-    "fallbackSources": 4,
+    "fallbackSources": 5,
     "monitorSources": 53,
     "candidateOk": 40,
     "candidateFailed": 13,
-    "discoveredLinks": 490,
-    "dateSignals": 220,
-    "draftCandidates": 40,
-    "skippedCandidates": 503,
+    "discoveredLinks": 496,
+    "dateSignals": 234,
+    "draftCandidates": 47,
+    "skippedCandidates": 502,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -107,6 +107,10 @@
       "count": 10
     },
     {
+      "key": "Daegu Tourist Information Festival Schedule",
+      "count": 7
+    },
+    {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
     }
@@ -114,7 +118,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 25
+      "count": 32
     },
     {
       "key": "kpop",
@@ -140,7 +144,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 462
+      "count": 461
     },
     {
       "key": "listing page is not a specific event",
@@ -221,12 +225,12 @@
       "score": 129
     },
     {
-      "sourceName": "YG SELECT Notices",
-      "url": "https://www.ygselect.com/board/index.html",
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "url": "https://www.daegu.go.kr/cts/index.do",
       "links": 24,
-      "dates": 10,
+      "dates": 14,
       "keywords": 3,
-      "score": 116
+      "score": 124
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:21:17.330Z",
+  "generatedAt": "2026-12-20T14:42:52.244Z",
   "files": {
     "audit": "source-audit-2026-12-20.json",
     "candidates": "official-page-candidates-2026-12-20.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 48,
-    "auditFailed": 8,
-    "fallbackSources": 5,
+    "auditOk": 43,
+    "auditFailed": 13,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
-    "discoveredLinks": 496,
-    "dateSignals": 234,
-    "draftCandidates": 47,
-    "skippedCandidates": 502,
+    "candidateOk": 35,
+    "candidateFailed": 18,
+    "discoveredLinks": 442,
+    "dateSignals": 161,
+    "draftCandidates": 40,
+    "skippedCandidates": 455,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,9 +33,29 @@
   },
   "failedSources": [
     {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Ministry of Culture, Sports and Tourism",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Policy Briefing",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "status": "ERR",
+      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -89,8 +109,18 @@
     },
     {
       "sourceName": "Melon Ticket",
-      "status": 423,
-      "error": ""
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Tourism Organization TourAPI",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "KMA ASOS Daily Weather API",
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
@@ -107,10 +137,6 @@
       "count": 10
     },
     {
-      "key": "Daegu Tourist Information Festival Schedule",
-      "count": 7
-    },
-    {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
     }
@@ -118,7 +144,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 32
+      "count": 25
     },
     {
       "key": "kpop",
@@ -144,26 +170,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 461
+      "count": 411
+    },
+    {
+      "key": "source fetch did not succeed",
+      "count": 18
     },
     {
       "key": "listing page is not a specific event",
       "count": 15
     },
     {
-      "key": "source fetch did not succeed",
-      "count": 13
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
     },
     {
       "key": "curation root is not a specific event",
-      "count": 3
+      "count": 2
     },
     {
-      "key": "mojibake text detected",
-      "count": 3
-    },
-    {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "key": "duplicate draft source URL",
       "count": 2
     }
   ],
@@ -201,14 +227,6 @@
       "score": 138
     },
     {
-      "sourceName": "SMTOWN andSTORE Notices",
-      "url": "https://www.smtownandstore.com/board/index.html",
-      "links": 24,
-      "dates": 18,
-      "keywords": 3,
-      "score": 136
-    },
-    {
       "sourceName": "COEX Event Calendar",
       "url": "https://www.coex.co.kr/en/",
       "links": 24,
@@ -225,12 +243,20 @@
       "score": 129
     },
     {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "url": "https://www.daegu.go.kr/cts/index.do",
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
       "links": 24,
-      "dates": 14,
+      "dates": 10,
       "keywords": 3,
-      "score": 124
+      "score": 116
+    },
+    {
+      "sourceName": "Daegu Chimac Festival",
+      "url": "https://www.chimacfestival.com/",
+      "links": 24,
+      "dates": 2,
+      "keywords": 6,
+      "score": 107
     }
   ]
 }

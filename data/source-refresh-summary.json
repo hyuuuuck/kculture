@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:44:41.867Z",
+  "generatedAt": "2026-12-21T05:56:56.192Z",
   "files": {
     "audit": "source-audit-2026-12-21.json",
     "candidates": "official-page-candidates-2026-12-21.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 41,
-    "auditFailed": 15,
-    "fallbackSources": 4,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 5,
     "monitorSources": 53,
-    "candidateOk": 33,
-    "candidateFailed": 20,
-    "discoveredLinks": 418,
-    "dateSignals": 151,
-    "draftCandidates": 37,
-    "skippedCandidates": 434,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 498,
+    "dateSignals": 221,
+    "draftCandidates": 59,
+    "skippedCandidates": 492,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,29 +33,9 @@
   },
   "failedSources": [
     {
-      "sourceName": "Korea Sale FESTA",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Ministry of Culture, Sports and Tourism",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Policy Briefing",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
-    },
-    {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "status": "ERR",
-      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -104,36 +84,15 @@
     },
     {
       "sourceName": "AK Plaza Events",
-      "status": 400,
-      "error": ""
-    },
-    {
-      "sourceName": "SMTOWN andSTORE Notices",
-      "status": 403,
-      "error": ""
-    },
-    {
-      "sourceName": "YG SELECT Notices",
-      "status": 403,
-      "error": ""
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Tourism Organization TourAPI",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "KMA ASOS Daily Weather API",
       "status": "ERR",
       "error": "fetch failed"
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -149,12 +108,20 @@
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
+    },
+    {
+      "key": "Shinsegae Group Newsroom",
+      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 24
+      "count": 42
+    },
+    {
+      "key": "kpop",
+      "count": 6
     },
     {
       "key": "shopping",
@@ -165,12 +132,8 @@
       "count": 3
     },
     {
-      "key": "kpop",
-      "count": 3
-    },
-    {
       "key": "department-store",
-      "count": 2
+      "count": 3
     },
     {
       "key": "travel-benefits",
@@ -180,26 +143,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 389
-    },
-    {
-      "key": "source fetch did not succeed",
-      "count": 20
+      "count": 451
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 17
     },
     {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 2
-    },
-    {
-      "key": "curation root is not a specific event",
-      "count": 2
+      "key": "source fetch did not succeed",
+      "count": 12
     },
     {
       "key": "mojibake text detected",
+      "count": 4
+    },
+    {
+      "key": "curation root is not a specific event",
+      "count": 3
+    },
+    {
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
       "count": 2
     }
   ],
@@ -233,8 +196,8 @@
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
       "dates": 18,
-      "keywords": 4,
-      "score": 138
+      "keywords": 5,
+      "score": 139
     },
     {
       "sourceName": "COEX Event Calendar",
@@ -242,6 +205,14 @@
       "links": 24,
       "dates": 18,
       "keywords": 2,
+      "score": 135
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
       "score": 135
     },
     {
@@ -253,20 +224,12 @@
       "score": 129
     },
     {
-      "sourceName": "Daegu Chimac Festival",
-      "url": "https://www.chimacfestival.com/",
-      "links": 24,
-      "dates": 2,
-      "keywords": 6,
-      "score": 107
-    },
-    {
-      "sourceName": "Hyundai Department Store",
-      "url": "https://www.ehyundai.com/newPortal/index.do",
-      "links": 24,
-      "dates": 4,
-      "keywords": 7,
-      "score": 104
+      "sourceName": "Shinsegae Group Newsroom",
+      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
+      "links": 22,
+      "dates": 1,
+      "keywords": 9,
+      "score": 117
     }
   ]
 }

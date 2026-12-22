@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-22T11:50:12.508Z",
+  "generatedAt": "2026-12-22T19:30:50.902Z",
   "files": {
-    "audit": "source-audit-2026-12-22.json",
-    "candidates": "official-page-candidates-2026-12-22.json",
-    "drafts": "draft-events-2026-12-22.json",
-    "reviewReport": "review-report-2026-12-22.md",
-    "reviewBoard": "review-board-2026-12-22.html",
-    "publicData": "public-data-import-2026-12-22.json",
+    "audit": "source-audit-2026-12-23.json",
+    "candidates": "official-page-candidates-2026-12-23.json",
+    "drafts": "draft-events-2026-12-23.json",
+    "reviewReport": "review-report-2026-12-23.md",
+    "reviewBoard": "review-board-2026-12-23.html",
+    "publicData": "public-data-import-2026-12-23.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 49,
-    "auditFailed": 7,
+    "auditOk": 43,
+    "auditFailed": 13,
     "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 41,
-    "candidateFailed": 12,
-    "discoveredLinks": 509,
-    "dateSignals": 235,
-    "draftCandidates": 61,
-    "skippedCandidates": 501,
+    "candidateOk": 35,
+    "candidateFailed": 18,
+    "discoveredLinks": 461,
+    "dateSignals": 183,
+    "draftCandidates": 37,
+    "skippedCandidates": 477,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,9 +33,29 @@
   },
   "failedSources": [
     {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Ministry of Culture, Sports and Tourism",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Policy Briefing",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "status": "ERR",
+      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -85,14 +105,25 @@
     {
       "sourceName": "AK Plaza Events",
       "status": 400,
-      "error": ""
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Tourism Organization TourAPI",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "KMA ASOS Daily Weather API",
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 21
-    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -106,10 +137,6 @@
       "count": 7
     },
     {
-      "key": "Korea Policy Briefing",
-      "count": 2
-    },
-    {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
     }
@@ -117,23 +144,23 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 43
+      "count": 24
     },
     {
       "key": "shopping",
-      "count": 6
-    },
-    {
-      "key": "kpop",
-      "count": 5
+      "count": 4
     },
     {
       "key": "beauty",
       "count": 3
     },
     {
-      "key": "department-store",
+      "key": "kpop",
       "count": 3
+    },
+    {
+      "key": "department-store",
+      "count": 2
     },
     {
       "key": "travel-benefits",
@@ -143,26 +170,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 460
-    },
-    {
-      "key": "listing page is not a specific event",
-      "count": 17
+      "count": 433
     },
     {
       "key": "source fetch did not succeed",
-      "count": 12
+      "count": 18
+    },
+    {
+      "key": "listing page is not a specific event",
+      "count": 16
     },
     {
       "key": "curation root is not a specific event",
-      "count": 4
-    },
-    {
-      "key": "mojibake text detected",
       "count": 3
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
+    },
+    {
+      "key": "mojibake text detected",
       "count": 2
     }
   ],
@@ -200,14 +227,6 @@
       "score": 139
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 138
-    },
-    {
       "sourceName": "SMTOWN andSTORE Notices",
       "url": "https://www.smtownandstore.com/board/index.html",
       "links": 24,
@@ -230,6 +249,14 @@
       "dates": 18,
       "keywords": 2,
       "score": 129
+    },
+    {
+      "sourceName": "Shinsegae Group Newsroom",
+      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
+      "links": 22,
+      "dates": 2,
+      "keywords": 7,
+      "score": 113
     }
   ]
 }

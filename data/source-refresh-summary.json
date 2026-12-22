@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:15:10.710Z",
+  "generatedAt": "2026-12-22T11:50:12.508Z",
   "files": {
     "audit": "source-audit-2026-12-22.json",
     "candidates": "official-page-candidates-2026-12-22.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 48,
-    "auditFailed": 8,
-    "fallbackSources": 5,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
-    "discoveredLinks": 465,
-    "dateSignals": 205,
-    "draftCandidates": 39,
-    "skippedCandidates": 479,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 509,
+    "dateSignals": 235,
+    "draftCandidates": 61,
+    "skippedCandidates": 501,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -86,14 +86,13 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": "ERR",
-      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -107,25 +106,25 @@
       "count": 7
     },
     {
-      "key": "Korea Grand Sale / Visit Korea Committee",
-      "count": 1
-    },
-    {
       "key": "Korea Policy Briefing",
-      "count": 1
+      "count": 2
     },
     {
-      "key": "Shinsegae Group Newsroom",
+      "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 24
+      "count": 43
     },
     {
       "key": "shopping",
+      "count": 6
+    },
+    {
+      "key": "kpop",
       "count": 5
     },
     {
@@ -137,10 +136,6 @@
       "count": 3
     },
     {
-      "key": "kpop",
-      "count": 3
-    },
-    {
       "key": "travel-benefits",
       "count": 1
     }
@@ -148,7 +143,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 439
+      "count": 460
     },
     {
       "key": "listing page is not a specific event",
@@ -156,7 +151,11 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 13
+      "count": 12
+    },
+    {
+      "key": "curation root is not a specific event",
+      "count": 4
     },
     {
       "key": "mojibake text detected",
@@ -164,10 +163,6 @@
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 2
-    },
-    {
-      "key": "curation root is not a specific event",
       "count": 2
     }
   ],
@@ -177,8 +172,8 @@
       "url": "https://english.visitseoul.net/",
       "links": 24,
       "dates": 18,
-      "keywords": 6,
-      "score": 151
+      "keywords": 5,
+      "score": 150
     },
     {
       "sourceName": "NOL World Seoul Pop-ups",
@@ -205,6 +200,22 @@
       "score": 139
     },
     {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 138
+    },
+    {
+      "sourceName": "SMTOWN andSTORE Notices",
+      "url": "https://www.smtownandstore.com/board/index.html",
+      "links": 24,
+      "dates": 18,
+      "keywords": 3,
+      "score": 136
+    },
+    {
       "sourceName": "COEX Event Calendar",
       "url": "https://www.coex.co.kr/en/",
       "links": 24,
@@ -219,22 +230,6 @@
       "dates": 18,
       "keywords": 2,
       "score": 129
-    },
-    {
-      "sourceName": "YG SELECT Notices",
-      "url": "https://www.ygselect.com/board/index.html",
-      "links": 24,
-      "dates": 11,
-      "keywords": 3,
-      "score": 118
-    },
-    {
-      "sourceName": "Shinsegae Group Newsroom",
-      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
-      "links": 22,
-      "dates": 2,
-      "keywords": 7,
-      "score": 113
     }
   ]
 }

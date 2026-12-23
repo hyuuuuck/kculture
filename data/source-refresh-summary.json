@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:36:17.576Z",
+  "generatedAt": "2026-12-23T11:41:03.015Z",
   "files": {
     "audit": "source-audit-2026-12-23.json",
     "candidates": "official-page-candidates-2026-12-23.json",
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 41,
     "candidateFailed": 12,
-    "discoveredLinks": 514,
-    "dateSignals": 241,
-    "draftCandidates": 59,
-    "skippedCandidates": 508,
+    "discoveredLinks": 509,
+    "dateSignals": 240,
+    "draftCandidates": 60,
+    "skippedCandidates": 502,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -84,8 +84,8 @@
     },
     {
       "sourceName": "AK Plaza Events",
-      "status": "ERR",
-      "error": "fetch failed"
+      "status": 400,
+      "error": ""
     }
   ],
   "topDraftSources": [
@@ -110,7 +110,7 @@
       "count": 1
     },
     {
-      "key": "Shinsegae Group Newsroom",
+      "key": "Korea Policy Briefing",
       "count": 1
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "key": "shopping",
-      "count": 4
+      "count": 5
     },
     {
       "key": "beauty",
@@ -143,7 +143,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 467
+      "count": 461
     },
     {
       "key": "listing page is not a specific event",

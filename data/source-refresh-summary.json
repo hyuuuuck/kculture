@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:30:50.902Z",
+  "generatedAt": "2026-12-23T00:36:17.576Z",
   "files": {
     "audit": "source-audit-2026-12-23.json",
     "candidates": "official-page-candidates-2026-12-23.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 43,
-    "auditFailed": 13,
-    "fallbackSources": 4,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 5,
     "monitorSources": 53,
-    "candidateOk": 35,
-    "candidateFailed": 18,
-    "discoveredLinks": 461,
-    "dateSignals": 183,
-    "draftCandidates": 37,
-    "skippedCandidates": 477,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 514,
+    "dateSignals": 241,
+    "draftCandidates": 59,
+    "skippedCandidates": 508,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,29 +33,9 @@
   },
   "failedSources": [
     {
-      "sourceName": "Korea Sale FESTA",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Ministry of Culture, Sports and Tourism",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Policy Briefing",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
-    },
-    {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "status": "ERR",
-      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -104,26 +84,15 @@
     },
     {
       "sourceName": "AK Plaza Events",
-      "status": 400,
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Tourism Organization TourAPI",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "KMA ASOS Daily Weather API",
       "status": "ERR",
       "error": "fetch failed"
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 21
+    },
     {
       "key": "Visit Seoul",
       "count": 17
@@ -139,12 +108,20 @@
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
+    },
+    {
+      "key": "Shinsegae Group Newsroom",
+      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 24
+      "count": 42
+    },
+    {
+      "key": "kpop",
+      "count": 6
     },
     {
       "key": "shopping",
@@ -155,12 +132,8 @@
       "count": 3
     },
     {
-      "key": "kpop",
-      "count": 3
-    },
-    {
       "key": "department-store",
-      "count": 2
+      "count": 3
     },
     {
       "key": "travel-benefits",
@@ -170,26 +143,26 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 433
-    },
-    {
-      "key": "source fetch did not succeed",
-      "count": 18
+      "count": 467
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 17
+    },
+    {
+      "key": "source fetch did not succeed",
+      "count": 12
     },
     {
       "key": "curation root is not a specific event",
+      "count": 4
+    },
+    {
+      "key": "mojibake text detected",
       "count": 3
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
-      "count": 2
-    },
-    {
-      "key": "mojibake text detected",
       "count": 2
     }
   ],
@@ -227,6 +200,14 @@
       "score": 139
     },
     {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 138
+    },
+    {
       "sourceName": "SMTOWN andSTORE Notices",
       "url": "https://www.smtownandstore.com/board/index.html",
       "links": 24,
@@ -249,14 +230,6 @@
       "dates": 18,
       "keywords": 2,
       "score": 129
-    },
-    {
-      "sourceName": "Shinsegae Group Newsroom",
-      "url": "https://www.shinsegaegroupnewsroom.com/category/press/",
-      "links": 22,
-      "dates": 2,
-      "keywords": 7,
-      "score": 113
     }
   ]
 }

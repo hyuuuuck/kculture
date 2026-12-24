@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T11:44:51.276Z",
+  "generatedAt": "2026-12-24T18:59:24.223Z",
   "files": {
-    "audit": "source-audit-2026-12-24.json",
-    "candidates": "official-page-candidates-2026-12-24.json",
-    "drafts": "draft-events-2026-12-24.json",
-    "reviewReport": "review-report-2026-12-24.md",
-    "reviewBoard": "review-board-2026-12-24.html",
-    "publicData": "public-data-import-2026-12-24.json",
+    "audit": "source-audit-2026-12-25.json",
+    "candidates": "official-page-candidates-2026-12-25.json",
+    "drafts": "draft-events-2026-12-25.json",
+    "reviewReport": "review-report-2026-12-25.md",
+    "reviewBoard": "review-board-2026-12-25.html",
+    "publicData": "public-data-import-2026-12-25.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 40,
     "candidateFailed": 13,
-    "discoveredLinks": 485,
-    "dateSignals": 217,
-    "draftCandidates": 40,
-    "skippedCandidates": 498,
+    "discoveredLinks": 480,
+    "dateSignals": 218,
+    "draftCandidates": 39,
+    "skippedCandidates": 494,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -113,10 +113,6 @@
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
-    },
-    {
-      "key": "Korea Policy Briefing",
-      "count": 1
     }
   ],
   "topDraftCategories": [
@@ -126,7 +122,7 @@
     },
     {
       "key": "shopping",
-      "count": 6
+      "count": 5
     },
     {
       "key": "beauty",
@@ -148,7 +144,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 456
+      "count": 454
     },
     {
       "key": "listing page is not a specific event",
@@ -159,11 +155,11 @@
       "count": 13
     },
     {
-      "key": "curation root is not a specific event",
-      "count": 3
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
     },
     {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "key": "curation root is not a specific event",
       "count": 2
     },
     {
@@ -178,7 +174,7 @@
       "links": 24,
       "dates": 18,
       "keywords": 5,
-      "score": 146
+      "score": 150
     },
     {
       "sourceName": "NOL World Seoul Pop-ups",
@@ -229,12 +225,12 @@
       "score": 129
     },
     {
-      "sourceName": "Daegu Chimac Festival",
-      "url": "https://www.chimacfestival.com/",
-      "links": 24,
-      "dates": 2,
-      "keywords": 6,
-      "score": 107
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
+      "links": 22,
+      "dates": 9,
+      "keywords": 3,
+      "score": 108
     }
   ]
 }

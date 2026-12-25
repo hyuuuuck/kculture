@@ -8661,11 +8661,16 @@ function libraryCard(guide, lang, headingLevel = 3) {
   return `<article class="lib-card">
       <a class="lib-card-media" href="${guideHref(lang, guide)}" tabindex="-1"><img src="${esc(image.src)}" alt="${esc(guide.image?.alt || guideTitleText(guide, lang))}" width="${image.width}" height="${image.height}" loading="lazy"></a>
       <div class="lib-card-body">
-        <p class="lib-card-kicker">${esc(guideLibraryCategoryLabel(guide))}${guide.visit ? `<span class="lib-card-visited">Visited</span>` : ""}<span>${guideReadingMinutes(guide)} min read</span></p>
+        <p class="lib-card-kicker">${esc(guideLibraryCategoryLabel(guide))}${guide.visit ? `<span class="lib-card-visited">${isPartVisit(guide) ? "Visit notes" : "Visited"}</span>` : ""}<span>${guideReadingMinutes(guide)} min read</span></p>
         <h${headingLevel}><a href="${guideHref(lang, guide)}">${esc(guideTitleText(guide, lang))}</a></h${headingLevel}>
         <p>${esc(guideSummaryText(guide, lang))}</p>
       </div>
     </article>`;
+}
+
+// visit.scope "part": a desk-researched guide where only visit.section rests on a visit.
+function isPartVisit(guide) {
+  return guide.visit?.scope === "part";
 }
 
 function visitMonthText(month) {
@@ -8685,6 +8690,12 @@ function guideVisitPeriod(guide) {
 function renderGuideVisitRecord(guide) {
   const visit = guide.visit;
   if (!visit?.visits?.length) return "";
+  if (isPartVisit(guide)) {
+    return `<div class="guide-visit-record">
+                <p><strong>Visit record:</strong> Only the section “${esc(visit.section)}” and the photos credited to ${esc(visit.by)} draw on in-person visits, first written up in Korean on the <a href="${esc(visit.url)}" rel="noopener" target="_blank">${esc(visit.blogName || visit.url)}</a> blog. The rest of this guide is researched from the sources below.</p>
+                <ul>${visit.visits.map((item) => `<li>${esc(item.place)}, written up ${esc(dateText("en", item.posted))}: <a href="${esc(item.post)}" rel="noopener" target="_blank" lang="ko">original post</a></li>`).join("")}</ul>
+              </div>`;
+  }
   return `<div class="guide-visit-record">
                 <p><strong>Visit record:</strong> ${esc(visit.by)} visited the places below in person and wrote them up first in Korean on the <a href="${esc(visit.url)}" rel="noopener" target="_blank">${esc(visit.blogName || visit.url)}</a> blog. The photos are from those visits. Prices and menus are as seen on the visit unless a source below says otherwise.</p>
                 <ul>${visit.visits.map((item) => `<li>${esc(item.place)}, ${esc(visitMonthText(item.month))}: <a href="${esc(item.post)}" rel="noopener" target="_blank" lang="ko">original post</a></li>`).join("")}</ul>
@@ -8865,7 +8876,8 @@ function guideArticleSchema(guide, lang) {
     ...(guide.image?.src ? { image: absoluteUrl(guide.image.src) } : {}),
     articleSection: guideLibraryCategoryLabel(guide),
     wordCount: guideWordCount(guide),
-    author: guide.visit ? {
+    ...(isPartVisit(guide) ? { contributor: { "@type": "Person", name: guide.visit.by, url: guide.visit.url, sameAs: [guide.visit.url] } } : {}),
+    author: guide.visit && !isPartVisit(guide) ? {
       "@type": "Person",
       name: guide.visit.by,
       url: guide.visit.url,
@@ -9083,7 +9095,7 @@ function renderGuide(guide, lang) {
           <h1>${esc(guideTitleText(guide, lang))}</h1>
           <p class="lede">${esc(guideSummaryText(guide, lang))}</p>
           <div class="guide-byline">
-            ${guide.visit ? `<span>Visited by <a href="${esc(guide.visit.url)}" rel="author noopener" target="_blank">${esc(guide.visit.by)}</a>, ${esc(guideVisitPeriod(guide))}</span><span>Edited by <a href="/${lang}/about/">${esc(author)}</a></span>` : `<a href="/${lang}/about/">${esc(author)}</a>`}
+            ${isPartVisit(guide) ? `<a href="/${lang}/about/">${esc(author)}</a><span>Includes visit notes by <a href="${esc(guide.visit.url)}" rel="noopener" target="_blank">${esc(guide.visit.by)}</a></span>` : guide.visit ? `<span>Visited by <a href="${esc(guide.visit.url)}" rel="author noopener" target="_blank">${esc(guide.visit.by)}</a>, ${esc(guideVisitPeriod(guide))}</span><span>Edited by <a href="/${lang}/about/">${esc(author)}</a></span>` : `<a href="/${lang}/about/">${esc(author)}</a>`}
             <span>Published ${esc(dateText(lang, guide.publishedAt))}</span>
             <span>Updated ${esc(dateText(lang, guide.updatedAt))}</span>
           </div>
@@ -10477,7 +10489,7 @@ const aboutIdentityCopy = {
     accountability: [
       ["Why we exist", "Most English-language coverage of Seoul either lists attractions or repeats the official description. We explain what a palace, custom or dish means, who it suits, and how to do it properly: the Korean name to search, the day it closes, the booking rule that trips people up and the etiquette that matters."],
       ["Who we are", "K-Spot Now is a program by ArtSaurus that promotes Korean culture to international visitors. ArtSaurus is a Korean online platform where performing artists manage their concerts, seat bookings, profiles and audiences. The guides are produced by the K-Spot Now Editorial Desk, a small desk rather than a large newsroom. We are not affiliated with any palace, museum, tour operator, brand or government agency. Write to contact@kspotnow.com with corrections or questions."],
-      ["How we research", `Every guide is built from the official records it links to: heritage-agency, palace, museum, city and venue pages, plus reputable Korean news for changes such as new visiting rules. We use AI tools to help with research and drafting. Facts that can change are checked against a linked source and dated before publication, and our recommendations are labeled as judgment. We do not describe visits we have not made.${guides.some((guide) => guide.visit) ? " Guides marked Visited also draw on in-person visits by Flora Moon, who writes the Korean food and travel blog floramoon (flora-moon.tistory.com). Each of those guides dates the visits and links to the original Korean posts." : ""}`],
+      ["How we research", `Every guide is built from the official records it links to: heritage-agency, palace, museum, city and venue pages, plus reputable Korean news for changes such as new visiting rules. We use AI tools to help with research and drafting. Facts that can change are checked against a linked source and dated before publication, and our recommendations are labeled as judgment. We do not describe visits we have not made.${guides.some((guide) => guide.visit && !isPartVisit(guide)) ? " Guides marked Visited also draw on in-person visits by Flora Moon, who writes the Korean food and travel blog floramoon (flora-moon.tistory.com). Each of those guides dates the visits and links to the original Korean posts." : ""}${guides.some(isPartVisit) ? " Guides marked Visit notes are researched from sources in the usual way, with one section that draws on visits by Flora Moon, who writes the Korean blog floramoon (flora-moon.tistory.com). The visit record at the end names that section and links to the original posts." : ""}`],
       ["How we stay accurate", "Hours, fees and rules in Korea change, sometimes at short notice. Each guide shows when it was published and last checked, and links to the page with the final word. When a reader or a source tells us something has changed, we correct the guide and record substantive changes on our corrections page."]
     ],
     boundaryTitle: "How it works"

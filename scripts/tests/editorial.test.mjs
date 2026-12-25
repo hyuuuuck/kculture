@@ -79,6 +79,16 @@ test("guides may describe a visit only with a dated visit record", () => {
   assert.ok(issues.includes("unverified firsthand claim"));
   assert.ok(issues.includes("each visit needs a place, a YYYY-MM month and the original post URL"));
 });
+test("a part visit names the one section it covers and dates each original post", () => {
+  const base = guides.find(g => program.indexableGuides.includes(g.slug) && !g.visit);
+  const heading = base.sections.en[0].heading;
+  const visit = { by: "Flora Moon", url: "https://flora-moon.tistory.com", scope: "part", section: heading,
+    visits: [{ place: "Test (테스트)", month: "2025-11", posted: "2025-12-01", post: "https://flora-moon.tistory.com/141" }] };
+  assert.deepEqual(guideIssues({ ...base, visit }, todayString()), guideIssues(base, todayString()));
+  assert.ok(guideIssues({ ...base, visit: { ...visit, section: "No such heading" } }, todayString()).includes("a part visit must name the section it covers"));
+  assert.ok(guideIssues({ ...base, visit: { ...visit, visits: [{ ...visit.visits[0], posted: "" }] } }, todayString()).includes("a part visit needs the date of each original post"));
+  assert.ok(guideIssues({ ...base, visit: { ...visit, scope: "most" } }, todayString()).includes('visit scope must be "part" or left out'));
+});
 test("article text is escaped and source uncertainty remains visible", () => {
   const brief = {...Object.values(briefs.events)[0], question:'<script>alert("x")</script>'};
   const html = renderVisitorBrief(brief, {esc, publishedAt:"2026-08-06", method:"No field visit."});

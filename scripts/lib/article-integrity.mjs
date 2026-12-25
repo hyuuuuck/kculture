@@ -12,13 +12,19 @@ function sources(items, errors) {
 }
 // A guide may describe a visit only when it carries a visit record: who went, when,
 // and the original post that documents it (data/guides.json "visit").
-function visitRecordIssues(visit) {
+// scope "part" marks a desk-researched guide where only the named section rests on a visit.
+function visitRecordIssues(visit, sections) {
   const errors = [];
   if (!visit) return errors;
   if (!text(visit.by) || !/^https:\/\//.test(visit.url || "")) errors.push("visit record needs a named visitor and an https profile link");
   if (!Array.isArray(visit.visits) || !visit.visits.length) errors.push("visit record needs at least one dated visit");
   for (const item of visit.visits || []) {
     if (!text(item?.place) || !/^\d{4}-\d{2}$/.test(item?.month || "") || !/^https:\/\//.test(item?.post || "")) errors.push("each visit needs a place, a YYYY-MM month and the original post URL");
+  }
+  if (visit.scope !== undefined && visit.scope !== "part") errors.push("visit scope must be \"part\" or left out");
+  if (visit.scope === "part") {
+    if (!(sections || []).some(section => section.heading === visit.section)) errors.push("a part visit must name the section it covers");
+    if ((visit.visits || []).some(item => !date(item?.posted))) errors.push("a part visit needs the date of each original post");
   }
   return errors;
 }
@@ -66,7 +72,7 @@ export function guideIssues(guide, today) {
   const errors = [];
   if (!guide) return ["missing guide"];
   if (!text(guide.quickAnswer) || !text(guide.audience) || !text(guide.method) || !text(guide.reviewedBy)) errors.push("missing answer, audience or method disclosure");
-  const visitErrors = visitRecordIssues(guide.visit);
+  const visitErrors = visitRecordIssues(guide.visit, guide.sections?.en);
   errors.push(...visitErrors);
   narrative(guide.sections?.en, errors, { recordedVisit: Boolean(guide.visit) && !visitErrors.length });
   if (!date(guide.publishedAt) || !date(guide.updatedAt) || guide.publishedAt > guide.updatedAt || guide.updatedAt > today) errors.push("invalid publication history");

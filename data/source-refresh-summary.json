@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T11:41:56.371Z",
+  "generatedAt": "2026-12-25T18:53:34.148Z",
   "files": {
-    "audit": "source-audit-2026-12-25.json",
-    "candidates": "official-page-candidates-2026-12-25.json",
-    "drafts": "draft-events-2026-12-25.json",
-    "reviewReport": "review-report-2026-12-25.md",
-    "reviewBoard": "review-board-2026-12-25.html",
-    "publicData": "public-data-import-2026-12-25.json",
+    "audit": "source-audit-2026-12-26.json",
+    "candidates": "official-page-candidates-2026-12-26.json",
+    "drafts": "draft-events-2026-12-26.json",
+    "reviewReport": "review-report-2026-12-26.md",
+    "reviewBoard": "review-board-2026-12-26.html",
+    "publicData": "public-data-import-2026-12-26.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 35,
     "candidateFailed": 18,
-    "discoveredLinks": 460,
+    "discoveredLinks": 461,
     "dateSignals": 184,
     "draftCandidates": 38,
-    "skippedCandidates": 475,
+    "skippedCandidates": 476,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -174,7 +174,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 431
+      "count": 433
     },
     {
       "key": "source fetch did not succeed",
@@ -203,8 +203,8 @@
       "url": "https://english.visitseoul.net/",
       "links": 24,
       "dates": 18,
-      "keywords": 5,
-      "score": 150
+      "keywords": 4,
+      "score": 145
     },
     {
       "sourceName": "NOL World Seoul Pop-ups",
@@ -257,10 +257,10 @@
     {
       "sourceName": "YG SELECT Notices",
       "url": "https://www.ygselect.com/board/index.html",
-      "links": 22,
+      "links": 23,
       "dates": 9,
       "keywords": 3,
-      "score": 108
+      "score": 111
     }
   ]
 }

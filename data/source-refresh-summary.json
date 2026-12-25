@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:24:23.330Z",
+  "generatedAt": "2026-12-25T11:41:56.371Z",
   "files": {
     "audit": "source-audit-2026-12-25.json",
     "candidates": "official-page-candidates-2026-12-25.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 48,
-    "auditFailed": 8,
+    "auditOk": 43,
+    "auditFailed": 13,
     "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
-    "discoveredLinks": 477,
-    "dateSignals": 216,
-    "draftCandidates": 39,
-    "skippedCandidates": 491,
+    "candidateOk": 35,
+    "candidateFailed": 18,
+    "discoveredLinks": 460,
+    "dateSignals": 184,
+    "draftCandidates": 38,
+    "skippedCandidates": 475,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,9 +33,29 @@
   },
   "failedSources": [
     {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Ministry of Culture, Sports and Tourism",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Policy Briefing",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "status": "ERR",
+      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -89,8 +109,18 @@
     },
     {
       "sourceName": "Melon Ticket",
-      "status": 423,
-      "error": ""
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Tourism Organization TourAPI",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "KMA ASOS Daily Weather API",
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
@@ -100,7 +130,7 @@
     },
     {
       "key": "NOL World Ticket",
-      "count": 11
+      "count": 10
     },
     {
       "key": "NOL World Seoul Pop-ups",
@@ -118,7 +148,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 24
+      "count": 23
     },
     {
       "key": "shopping",
@@ -144,15 +174,15 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 451
-    },
-    {
-      "key": "listing page is not a specific event",
-      "count": 17
+      "count": 431
     },
     {
       "key": "source fetch did not succeed",
-      "count": 13
+      "count": 18
+    },
+    {
+      "key": "listing page is not a specific event",
+      "count": 16
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",

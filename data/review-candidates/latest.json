@@ -1,0 +1,2034 @@
+{
+  "generatedAt": "2026-12-26T20:14:21.427Z",
+  "policy": "Review candidates are not public content. Open the official source, verify facts, rewrite in original words, then publish through publish:reviewed.",
+  "files": {
+    "summary": "source-refresh-summary-2026-12-27.json",
+    "drafts": "draft-events-2026-12-27.json",
+    "issue": "source-refresh-issue.md"
+  },
+  "counts": {
+    "auditedSources": 56,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 5,
+    "monitorSources": 53,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 514,
+    "dateSignals": 237,
+    "draftCandidates": 58,
+    "skippedCandidates": 509,
+    "publicDataPassed": 0,
+    "publicDataFailed": 0,
+    "publicDataSkipped": 5,
+    "tourApiRows": 0,
+    "kmaObservationRecords": 0,
+    "seoulEventRows": 0,
+    "seoulPotentialMatches": 0
+  },
+  "failedSources": [
+    {
+      "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Dongdaemun Design Plaza",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "CJ Olive Young Newsroom",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Lotte Duty Free",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Lotte Duty Free Online Sale",
+      "status": "ROBOTS",
+      "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Lotte Department Store Global",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "sourceName": "Shinsegae Duty Free",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Shinsegae Duty Free English Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Shinsegae Department Store Events",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Galleria Department Store",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "AK Plaza Events",
+      "status": 400,
+      "error": ""
+    }
+  ],
+  "highSignalCandidates": [
+    {
+      "sourceName": "Visit Seoul",
+      "url": "https://english.visitseoul.net/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 4,
+      "score": 145
+    },
+    {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 24,
+      "dates": 18,
+      "keywords": 7,
+      "score": 142
+    },
+    {
+      "sourceName": "NOL World Ticket",
+      "url": "https://world.nol.com/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 8,
+      "score": 141
+    },
+    {
+      "sourceName": "Seoul Grand Park",
+      "url": "https://grandpark.seoul.go.kr/main.do",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 139
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 138
+    },
+    {
+      "sourceName": "SMTOWN andSTORE Notices",
+      "url": "https://www.smtownandstore.com/board/index.html",
+      "links": 24,
+      "dates": 18,
+      "keywords": 3,
+      "score": 136
+    },
+    {
+      "sourceName": "COEX Event Calendar",
+      "url": "https://www.coex.co.kr/en/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 2,
+      "score": 135
+    },
+    {
+      "sourceName": "YES24 Ticket English",
+      "url": "https://ticket.yes24.com/english",
+      "links": 24,
+      "dates": 18,
+      "keywords": 2,
+      "score": 130
+    }
+  ],
+  "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 20
+    },
+    {
+      "key": "Visit Seoul",
+      "count": 18
+    },
+    {
+      "key": "NOL World Seoul Pop-ups",
+      "count": 9
+    },
+    {
+      "key": "NOL World Ticket",
+      "count": 9
+    },
+    {
+      "key": "Hyundai Department Store",
+      "count": 1
+    },
+    {
+      "key": "Korea Grand Sale / Visit Korea Committee",
+      "count": 1
+    }
+  ],
+  "topDraftCategories": [
+    {
+      "key": "festival",
+      "count": 41
+    },
+    {
+      "key": "kpop",
+      "count": 5
+    },
+    {
+      "key": "shopping",
+      "count": 5
+    },
+    {
+      "key": "beauty",
+      "count": 3
+    },
+    {
+      "key": "department-store",
+      "count": 3
+    },
+    {
+      "key": "travel-benefits",
+      "count": 1
+    }
+  ],
+  "topSkippedReasons": [
+    {
+      "key": "no current or upcoming date range",
+      "count": 470
+    },
+    {
+      "key": "listing page is not a specific event",
+      "count": 17
+    },
+    {
+      "key": "source fetch did not succeed",
+      "count": 12
+    },
+    {
+      "key": "curation root is not a specific event",
+      "count": 3
+    },
+    {
+      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
+    },
+    {
+      "key": "duplicate draft source URL",
+      "count": 2
+    }
+  ],
+  "drafts": [
+    {
+      "slug": "nol-world-seoul-pop-ups-longtake-pop-up-store-olive-young-beauty-mansion-2026-10",
+      "category": "beauty",
+      "priority": 96,
+      "startDate": "2026-10-01",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a1a97d-d09c-7dd6-9d35-a8adb9d0e3f4",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu 10.01 – 12.31 Likes ( 53 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, olive young, k-pop, department store, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu 10.01 – 12.31 Likes ( 53 )",
+        "checkedAt": "2026-12-26T20:13:26.771Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-01",
+            "raw": "10.01 – 12.31"
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "10.01 – 12.31"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu 10.01 – 12.31 Likes ( 53 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "04px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam 11.19 – 1.03 Likes ( 127 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu 11.10 – 1.04 Likes ( 20 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "LONGTAKE POP-UP STORE OLIVE YOUNG BEAUTY MANSION Seongsu 10.01 – 12.31 Likes ( 53 )",
+        "linkScore": 24,
+        "linkReason": "2 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-2026-olive-young-awards-pop-up-olive-young-n-seo-2026-12",
+      "category": "beauty",
+      "priority": 96,
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-28",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a25860-fa91-7427-9539-8c539750719f",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: 2026 Olive Young Awards Pop-up Olive Young N Seongsu Seongsu 12.06 – 12.28 Likes ( 8 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, olive young, k-pop, department store, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 Olive Young Awards Pop-up Olive Young N Seongsu Seongsu 12.06 – 12.28 Likes ( 8 )",
+        "checkedAt": "2026-12-26T20:13:26.771Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-06",
+            "raw": "12.06 – 12.28"
+          },
+          {
+            "date": "2026-12-28",
+            "raw": "12.06 – 12.28"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> 2026 Olive Young Awards Pop-up Olive Young N Seongsu Seongsu 12.06 – 12.28 Likes ( 8 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "04px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam 11.19 – 1.03 Likes ( 127 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu 11.10 – 1.04 Likes ( 20 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "2026 Olive Young Awards Pop-up Olive Young N Seongsu Seongsu 12.06 – 12.28 Likes ( 8 )",
+        "linkScore": 27,
+        "linkReason": "2 keyword hits; 2 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-2026-byeonwooseok-asia-fanmeeting-tour-the-secret-library-e-2026-12",
+      "category": "kpop",
+      "priority": 94,
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214374",
+      "title": {
+        "en": "Melon Ticket: 2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 2026.12.30 - 2026.12.30 고려대학교..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 2026.12.30 - 2026.12.30 고려대학교 화정체육관",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-11",
+            "raw": "2026.12.11 "
+          },
+          {
+            "date": "2026-12-30",
+            "raw": "2026.12.30 "
+          },
+          {
+            "date": "2027-05-16",
+            "raw": "2027.05.16 "
+          }
+        ],
+        "snippets": [
+          "티보 에렘: 어느 마법 같은 하루 2026.12.11 - 2027.05.16 그라운드시소 한남 2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 2026.12.30 - 2026.12.30 고려대학교 화정체육관",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 2026.12.30 - 2026.12.30 고려대학교 화정체육관",
+        "linkScore": 22,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2026-boyfriend-fan-concert-in-seoul-encore-dec-31-2026--2026-12",
+      "category": "kpop",
+      "priority": 94,
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26016723",
+      "title": {
+        "en": "NOL World Ticket: 2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-31",
+            "raw": "Dec 31, 2026"
+          },
+          {
+            "date": "2027-01-10",
+            "raw": "Jan 10, 2027"
+          }
+        ],
+        "snippets": [
+          "Jan 10, 2027 KINTEX 2 Exhibition Hall 9 2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2026 BOYFRIEND FAN-CONCERT IN SEOUL ENCORE Dec 31, 2026 Cube Convention Center",
+        "linkScore": 19,
+        "linkReason": "2 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-forcebook-fanmeeting-in-seoul-fan-benefit-add-on-jan-09-2027-01",
+      "category": "kpop",
+      "priority": 94,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26017738",
+      "title": {
+        "en": "NOL World Ticket: ForceBook Fanmeeting in Seoul ［Fan Benefit Add-On］ Jan 09, 2027 GABIN ART HALL"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "ForceBook Fanmeeting in Seoul ［Fan Benefit Add-On］ Jan 09, 2027 GABIN ART HALL",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-09",
+            "raw": "Jan 09, 2027"
+          }
+        ],
+        "snippets": [
+          "teTime=\"2027-01-09\">Jan 09, 2027 GABIN ART HALL ForceBook Fanmeeting in Seoul ［Fan Benefit Add-On］ Jan 09, 2027 GABIN ART HALL Top Attractions in Seoul <p class",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "ForceBook Fanmeeting in Seoul ［Fan Benefit Add-On］ Jan 09, 2027 GABIN ART HALL",
+        "linkScore": 20,
+        "linkReason": "1 keyword hits; 1 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-forcebook-fanmeeting-in-seoul-entry-ticket-jan-09-2027--2027-01",
+      "category": "kpop",
+      "priority": 92,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26017737",
+      "title": {
+        "en": "NOL World Ticket: ForceBook Fanmeeting in Seoul ［Entry Ticket］ Jan 09, 2027 GABIN ART HALL"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "ForceBook Fanmeeting in Seoul ［Entry Ticket］ Jan 09, 2027 GABIN ART HALL",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-09",
+            "raw": "Jan 09, 2027"
+          }
+        ],
+        "snippets": [
+          "ime> NOL THEATER HAPJEONG TONGYANG LIFE INSURANCE HALL ForceBook Fanmeeting in Seoul ［Entry Ticket］ Jan 09, 2027 GABIN ART HALL <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "ForceBook Fanmeeting in Seoul ［Entry Ticket］ Jan 09, 2027 GABIN ART HALL",
+        "linkScore": 16,
+        "linkReason": "1 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-shinsegae-department-store-gangnam-branch-2026-10",
+      "category": "department-store",
+      "priority": 91,
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-28",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a18a16-ce57-7468-a987-17cbb2aca2c0",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: 𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential department store page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, olive young, k-pop, department store, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam 10.30 – 12.28 Likes ( 88 )",
+        "checkedAt": "2026-12-26T20:13:26.771Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-30",
+            "raw": "10.30 – 12.28"
+          },
+          {
+            "date": "2026-12-28",
+            "raw": "10.30 – 12.28"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> 𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam 10.30 – 12.28 Likes ( 88 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "04px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam 11.19 – 1.03 Likes ( 127 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu 11.10 – 1.04 Likes ( 20 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "𝟮𝟬𝟮𝟲 𝗦𝗛𝗜𝗡𝗦𝗘𝗚𝗔𝗘 𝗛𝗢𝗟𝗜𝗗𝗔𝗬 𝗠𝗔𝗥𝗞𝗘𝗧 🎅🏻 Shinsegae Department Store Gangnam Branch Gangnam 10.30 – 12.28 Likes ( 88 )",
+        "linkScore": 15,
+        "linkReason": "1 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-seoul-pop-ups-christmas-in-myeongdong-lotte-department-store-m-2026-10",
+      "category": "department-store",
+      "priority": 91,
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "NOL World Seoul Pop-ups",
+      "sourceName": "NOL World Seoul Pop-ups",
+      "sourceUrl": "https://world.nol.com/en/content/festas/01a18a05-fa78-7256-8413-c30226033bf4",
+      "title": {
+        "en": "NOL World Seoul Pop-ups: Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong 10.30 – 12.31 Likes ( 109 )"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Seoul Pop-ups. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential department store page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, olive young, k-pop, department store, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong 10.30 – 12.31 Likes ( 109 )",
+        "checkedAt": "2026-12-26T20:13:26.771Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "olive young",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-30",
+            "raw": "10.30 – 12.31"
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "10.30 – 12.31"
+          }
+        ],
+        "snippets": [
+          "t1_dropShadow_85682_21706\" result=\"effect2_dropShadow_85682_21706\"> Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong 10.30 – 12.31 Likes ( 109 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> <path fill=\"#000\" fill-opacity=\"0.3\" d=\"",
+          "04px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> 2026 LOTTE TOWN CHRISTMAS MARKET 🎄 Lotte World Tower Gangnam 11.19 – 1.03 Likes ( 127 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> Huxley X Monchhichi Holiday Collection",
+          "right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> KFC X AVENGERS: DOOMSDAY Dr. Doom Seongsu 11.10 – 1.04 Likes ( 20 ) _svg]:d_block pos_absolute z_1 top_4px right_calc(100%_-_104px)\" aria-label=\"Save\" aria-pressed=\"false\" aria-disabled=\"true\"> ongredients Strawberry House POP-UP LECT"
+        ],
+        "discoveredFrom": "https://world.nol.com/en/regions/seoul/festas",
+        "linkText": "Christmas in Myeongdong Lotte Department Store Main Branch Myeongdong 10.30 – 12.31 Likes ( 109 )",
+        "linkScore": 15,
+        "linkReason": "1 keyword hits; 2 date signals"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-idolish7-visiblive-tour-4ward-journey-in-seoul-2027-02-13-2-2027-02",
+      "category": "kpop",
+      "priority": 91,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214447",
+      "title": {
+        "en": "Melon Ticket: IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL 2027.02.13 - 2027.02.13 고려대학교 화정체육관"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential kpop page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL 2027.02.13 - 2027.02.13 고려대학교 화정체육관",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-02-13",
+            "raw": "2027.02.13 "
+          },
+          {
+            "date": "2027-05-22",
+            "raw": "2027.05.22 일"
+          }
+        ],
+        "snippets": [
+          "t\">ASIAN KUNG-FU GENERATION 30th Anniversary Extra Show in Korea 2027.05.22 - 2027.05.22 일산 킨텍스(KINTEX) HALL 10 IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL 2027.02.13 - 2027.02.13 고려대학교 화정체육관",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL 2027.02.13 - 2027.02.13 고려대학교 화정체육관",
+        "linkScore": 19,
+        "linkReason": "2 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-7th-event-world-tour-the-stage-in-seoul-2027-03-13-2027-03--2027-03",
+      "category": "festival",
+      "priority": 91,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-14",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214503",
+      "title": {
+        "en": "Melon Ticket: 우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 2027.03.13 - 2027.03.14 고려대학교 화정체육관"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 2027.03.13 - 2027.03.14 고려대학교 화정체육관",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          },
+          {
+            "date": "2027-01-01",
+            "raw": "2027.01.01 "
+          },
+          {
+            "date": "2027-03-13",
+            "raw": "2027.03.13 "
+          },
+          {
+            "date": "2027-03-14",
+            "raw": "2027.03.14 "
+          }
+        ],
+        "snippets": [
+          "Hey : Day 2027 COUNTDOWN PARTY 2026.12.31 - 2027.01.01 문화비축기지 T2 실내공연장 우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 2027.03.13 - 2027.03.14 고려대학교 화정체육관",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 2027.03.13 - 2027.03.14 고려대학교 화정체육관",
+        "linkScore": 25,
+        "linkReason": "1 keyword hits; 4 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-full-of-colors-regions-shaping-k-2026-06-04-2026-12-31-1st-f-2026-06",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-06-04",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Full-of-Colors/ENPij99b4",
+      "title": {
+        "en": "Visit Seoul: Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-06-04",
+            "raw": "2026.06.04 "
+          },
+          {
+            "date": "2026-07-23",
+            "raw": "2026.07.23 "
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "2026.12.27 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          }
+        ],
+        "snippets": [
+          "KAWS: FRIENDS AND NEIGHBORS 2026.07.23 ~ 2026.12.27 Space K Seoul The first solo museum exhibition in Korea by Brooklyn-based artist KAWS (Brian Donnelly, b. 1974) Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and unique regional cultural resources leading to today's K-content through regional content exhibitions and media art. You, As Yo",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Full of Colors : Regions Shaping K 2026.06.04 ~ 2026.12.31 1st Floor Exhibition Room and Lobby, Cheongwadae Sarangchae Introducing the flow of Korean history, culture and arts, and",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-equinox-autumnal-equinox-vernal-equinox-2026-09-22-2027-03-0-2026-09",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-09-22",
+      "endDate": "2027-03-07",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/EQUINOX/ENPq79in8",
+      "title": {
+        "en": "Visit Seoul: Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F,..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work o",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-09-22",
+            "raw": "2026.09.22 "
+          },
+          {
+            "date": "2026-10-21",
+            "raw": "2026.10.21 "
+          },
+          {
+            "date": "2027-02-21",
+            "raw": "2027.02.21 "
+          },
+          {
+            "date": "2027-03-07",
+            "raw": "2027.03.07 "
+          }
+        ],
+        "snippets": [
+          "> 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media artist and filmmaker Lynn Hershman Leeson Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work of Chang Eungbok, who has broadened the horizons of Korean craft culture by moving freely between design and craft <",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Equinox: Autumnal Equinox_Vernal Equinox 2026.09.22 ~ 2027.03.07 Special Exhibition Gallery, 3F, Exhibition Building 1, Seoul Museum of Craft Art An exhibition exploring the work o",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-beauty-in-layers-2026-10-01-2027-02-09-b-the-b-uptown-ddp-ma-2026-10",
+      "category": "beauty",
+      "priority": 90,
+      "startDate": "2026-10-01",
+      "endDate": "2027-02-09",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/BEAUTY-IN-LAYERS/ENPk8e0mk",
+      "title": {
+        "en": "Visit Seoul: BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential beauty page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-01",
+            "raw": "2026.10.01 "
+          },
+          {
+            "date": "2027-02-09",
+            "raw": "2027.02.09 "
+          }
+        ],
+        "snippets": [
+          "Seoul Plaza, Deoksugung Palace and Jeongdong-gil area A downtown Christmas festival that opens with the lighting of a giant Christmas tree at Seoul Plaza and continues with a street festival along Jeongdong-gil BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the deep hues of autumn and the cozy warmth of winter — an immersive exhibition at DDP B the B where you can discover new way 3r",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "BEAUTY IN LAYERS 2026.10.01 ~ 2027.02.09 B the B UPTOWN, DDP Market B2, 281, Eulji-ro, Jung-gu, Seoul Beauty routines, tech-driven experiences and soothing moments of rest amid the",
+        "linkScore": 19,
+        "linkReason": "1 keyword hits; 2 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-lynn-hershman-leeson-first-person-plural-2026-10-21-2027-02--2026-10",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-10-21",
+      "endDate": "2027-02-21",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/First-Person-Plural/ENPay5o6v",
+      "title": {
+        "en": "Visit Seoul: Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media art",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-10-21",
+            "raw": "2026.10.21 "
+          },
+          {
+            "date": "2026-12-11",
+            "raw": "2026.12.11 "
+          },
+          {
+            "date": "2027-01-31",
+            "raw": "2027.01.31 "
+          },
+          {
+            "date": "2027-02-21",
+            "raw": "2027.02.21 "
+          }
+        ],
+        "snippets": [
+          "2026.12.11 ~ 2027.01.31 Cheonggyecheon Stream (Cheonggye Plaza – Samilgyo Bridge) Light installations centered on traditional hanji lanterns and media art, plus hands-on programs Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media artist and filmmaker Lynn Hershman Leeson Equinox: Autumnal",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Lynn Hershman Leeson: First Person Plural 2026.10.21 ~ 2027.02.21 2F-3F, Seoul Museum of Art (Seosomun Main Building) The first museum solo exhibition in Asia by American media art",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-seoul-asean-hall-permanent-exhibition-gyeotda-modern-heritag-2026-11",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Modern-Heritage-Canvas/ENPyoz69m",
+      "title": {
+        "en": "Visit Seoul: Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts,",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-13",
+            "raw": "2026.11.13 "
+          },
+          {
+            "date": "2026-12-18",
+            "raw": "2026.12.18 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          },
+          {
+            "date": "2027-02-09",
+            "raw": "2027.02.09 "
+          }
+        ],
+        "snippets": [
+          "/strong> 2026.12.18 ~ 2027.02.09 Seoul Plaza A winter festival at Seoul Plaza, where Haechi welcomes visitors to enjoy downtown ice skating, cultural performances and winter treats Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts, and heritage of the 11 ASEAN Member States and Korea through digital interactive experiences Seong",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "Seoul ASEAN Hall Permanent Exhibition 「Gyeotda: Modern Heritage Canvas」 2026.11.13 ~ 2026.12.31 1F, Korea Press Center A permanent exhibition showcasing the diverse culture, arts, ",
+        "linkScore": 25,
+        "linkReason": "1 keyword hits; 4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-2026-dilkusha-5th-anniversary-small-exhibition-dilkusha-at-h-2026-12",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-12-01",
+      "endDate": "2027-06-27",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/exhibition/Dilkusha-at-Home/ENPsfav0r",
+      "title": {
+        "en": "Visit Seoul: 2026 Dilkusha 5th Anniversary Small Exhibition 'Dilkusha at Home' 2026.12.01 ~ 2027.06.27 Special..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 Dilkusha 5th Anniversary Small Exhibition 'Dilkusha at Home' 2026.12.01 ~ 2027.06.27 Special Exhibition Room, 2F, Dilkusha Marking Dilkusha's 5th anniversary, an exhibition in",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-12",
+            "raw": "2026.11.12 "
+          },
+          {
+            "date": "2026-12-01",
+            "raw": "2026.12.01 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          },
+          {
+            "date": "2027-06-27",
+            "raw": "2027.06.27 "
+          }
+        ],
+        "snippets": [
+          "2026.11.12 ~ 2026.12.31 ARTCUBE 2R2 Gallery An exhibition showing how familiar, ready-made images are transformed into new meanings and experiences through the intervention of the artists 2026 Dilkusha 5th Anniversary Small Exhibition 'Dilkusha at Home' 2026.12.01 ~ 2027.06.27 Special Exhibition Room, 2F, Dilkusha Marking Dilkusha's 5th anniversary, an exhibition introducing the social culture that unfolded in and around Dilkusha through artifacts and photographs donated by the Taylor family YOMOJOM",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "2026 Dilkusha 5th Anniversary Small Exhibition 'Dilkusha at Home' 2026.12.01 ~ 2027.06.27 Special Exhibition Room, 2F, Dilkusha Marking Dilkusha's 5th anniversary, an exhibition in",
+        "linkScore": 25,
+        "linkReason": "4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "visit-seoul-seoul-on-ice-2026-2027-seoul-plaza-ice-skating-rink-2026-12--2026-12",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-09",
+      "city": "Seoul",
+      "venue": "Visit Seoul",
+      "sourceName": "Visit Seoul",
+      "sourceUrl": "https://english.visitseoul.net/events/SEOUL-ON-ICE2026%E2%80%932027/ENPgq7ezz",
+      "title": {
+        "en": "Visit Seoul: SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink) 2026.12.18 ~ 2027.02.09 Seoul Plaza A winter..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Visit Seoul. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, event, k-pop, travel."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink) 2026.12.18 ~ 2027.02.09 Seoul Plaza A winter festival at Seoul Plaza, where Haechi welcomes visitors to enjoy downtown ice ska",
+        "checkedAt": "2026-12-26T20:13:23.510Z",
+        "keywordHits": [
+          "festival",
+          "event",
+          "k-pop",
+          "travel"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-09-05",
+            "raw": "2026.09.05 "
+          },
+          {
+            "date": "2026-12-18",
+            "raw": "2026.12.18 "
+          },
+          {
+            "date": "2026-12-27",
+            "raw": "2026.12.27 "
+          },
+          {
+            "date": "2027-02-09",
+            "raw": "2027.02.09 "
+          }
+        ],
+        "snippets": [
+          "Jeong A: OUSSSMOS 2026.09.05 ~ 2026.12.27 Leeum Museum of Art Koo Jeong A: OUSSSMOS, a fresh look at more than 30 years of the artist's work from the perspective of today SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink) 2026.12.18 ~ 2027.02.09 Seoul Plaza A winter festival at Seoul Plaza, where Haechi welcomes visitors to enjoy downtown ice skating, cultural performances and winter treats Se",
+          "sm Online Services (Seoul Tourism Organization Main Website, Visit Seoul Service, Seoul Danurim Tourism Service) [Validity Period]2023.08.16 - 2026.08.15 Ministry of Science and ICT WA (Web Accessibility) Quality Certification Mark, WebWatch (2026.08.05 –2027.08.04) Web Accessibility Quality Mark AA APP AWARD 2026 INNOV",
+          "o Bridge, Gwanggyo Gallery area Cheonggye Soul Ocean media art exhibition operated by the Seoul Tourism Organization THE PAINTERS 2025.01.01 ~ 2026.12.31 Kyunghyang Art Hill Premiered in 2008, 'THE PAINTERS' is a one-of-a-kind art performance combining live drawing with spectacular stage performance. There are no regist"
+        ],
+        "discoveredFrom": "https://english.visitseoul.net/",
+        "linkText": "SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink) 2026.12.18 ~ 2027.02.09 Seoul Plaza A winter festival at Seoul Plaza, where Haechi welcomes visitors to enjoy downtown ice ska",
+        "linkScore": 33,
+        "linkReason": "2 keyword hits; 4 date signals; year signal"
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2027-lapoem-concert-la-poem-symphony-jan-02-2027-jan-03-2027-01",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "city": "Busan",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/P0004954",
+      "title": {
+        "en": "NOL World Ticket: 2027 LAPOEM CONCERT 〈LA POEM SYMPHONY〉 Jan 02, 2027 - Jan 03, 2027 Sejong Center for the Performing Arts"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2027 LAPOEM CONCERT 〈LA POEM SYMPHONY〉 Jan 02, 2027 - Jan 03, 2027 Sejong Center for the Performing Arts",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-12-31",
+            "raw": "Dec 31, 2026"
+          },
+          {
+            "date": "2027-01-02",
+            "raw": "Jan 02, 2027"
+          },
+          {
+            "date": "2027-01-03",
+            "raw": "Jan 03, 2027"
+          }
+        ],
+        "snippets": [
+          "2026-12-31\">Dec 31, 2026 Cube Convention Center 2027 LAPOEM CONCERT 〈LA POEM SYMPHONY〉 Jan 02, 2027 - Jan 03, 2027 Sejong Center for the Performing Arts <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2027 LAPOEM CONCERT 〈LA POEM SYMPHONY〉 Jan 02, 2027 - Jan 03, 2027 Sejong Center for the Performing Arts",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-thornapple-concert-and-x27-diorama-and-x27-jan-09-2027--2027-01",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "city": "Goyang",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26016745",
+      "title": {
+        "en": "NOL World Ticket: THORNAPPLE Concert &#x27;DIORAMA&#x27; Jan 09, 2027 - Jan 10, 2027 KINTEX 2 Exhibition Hall 9"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "THORNAPPLE Concert &#x27;DIORAMA&#x27; Jan 09, 2027 - Jan 10, 2027 KINTEX 2 Exhibition Hall 9",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-09",
+            "raw": "Jan 09, 2027"
+          },
+          {
+            "date": "2027-01-10",
+            "raw": "Jan 10, 2027"
+          },
+          {
+            "date": "2027-02-03",
+            "raw": "Feb 03, 2027"
+          }
+        ],
+        "snippets": [
+          "teTime=\"2027-02-03\">Feb 03, 2027 Musinsa Garage THORNAPPLE Concert &#x27;DIORAMA&#x27; Jan 09, 2027 - Jan 10, 2027 KINTEX 2 Exhibition Hall 9 <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "THORNAPPLE Concert &#x27;DIORAMA&#x27; Jan 09, 2027 - Jan 10, 2027 KINTEX 2 Exhibition Hall 9",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-2027-can-t-be-blue-concert-blue-reel-jan-23-2027-jan-24-2027-01",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-24",
+      "city": "Busan",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26017348",
+      "title": {
+        "en": "NOL World Ticket: 2027 can’t be blue concert ［BLUE REEL］ Jan 23, 2027 - Jan 24, 2027 NOL THEATER HAPJEONG TONGYANG LIFE..."
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2027 can’t be blue concert ［BLUE REEL］ Jan 23, 2027 - Jan 24, 2027 NOL THEATER HAPJEONG TONGYANG LIFE INSURANCE HALL",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-23",
+            "raw": "Jan 23, 2027"
+          },
+          {
+            "date": "2027-01-24",
+            "raw": "Jan 24, 2027"
+          },
+          {
+            "date": "2027-01-31",
+            "raw": "Jan 31, 2027"
+          }
+        ],
+        "snippets": [
+          ">Jan 31, 2027 BLUESQUARE WOORI WON BANKING HALL 2027 can’t be blue concert ［BLUE REEL］ Jan 23, 2027 - Jan 24, 2027 NOL THEATER HAPJEONG TONGYANG LIFE INSURANCE HALL <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "2027 can’t be blue concert ［BLUE REEL］ Jan 23, 2027 - Jan 24, 2027 NOL THEATER HAPJEONG TONGYANG LIFE INSURANCE HALL",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-kimchikura-x-anisama-seoul-2027-jan-23-2027-jan-24-2027-2027-01",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-24",
+      "city": "Seoul",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26016535",
+      "title": {
+        "en": "NOL World Ticket: KIMCHIKURA x ANISAMA SEOUL 2027 Jan 23, 2027 - Jan 24, 2027 BLUESQUARE WOORI WON BANKING HALL"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "KIMCHIKURA x ANISAMA SEOUL 2027 Jan 23, 2027 - Jan 24, 2027 BLUESQUARE WOORI WON BANKING HALL",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-23",
+            "raw": "Jan 23, 2027"
+          },
+          {
+            "date": "2027-01-24",
+            "raw": "Jan 24, 2027"
+          },
+          {
+            "date": "2027-01-27",
+            "raw": "Jan 27, 2027"
+          }
+        ],
+        "snippets": [
+          "1-27\">Jan 27, 2027 Kintex 1 Exhibition Hall 4,5 KIMCHIKURA x ANISAMA SEOUL 2027 Jan 23, 2027 - Jan 24, 2027 BLUESQUARE WOORI WON BANKING HALL <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "KIMCHIKURA x ANISAMA SEOUL 2027 Jan 23, 2027 - Jan 24, 2027 BLUESQUARE WOORI WON BANKING HALL",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "nol-world-ticket-grand-sultan-night-jan-30-2027-jan-31-2027-bluesquare-w-2027-01",
+      "category": "festival",
+      "priority": 90,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "city": "Busan",
+      "venue": "NOL World Ticket",
+      "sourceName": "NOL World Ticket",
+      "sourceUrl": "https://world.nol.com/en/ticket/products/26016837",
+      "title": {
+        "en": "NOL World Ticket: Grand Sultan Night Jan 30, 2027 - Jan 31, 2027 BLUESQUARE WOORI WON BANKING HALL"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from NOL World Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: festival, pop-up, event, duty free, k-pop, department store."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "Grand Sultan Night Jan 30, 2027 - Jan 31, 2027 BLUESQUARE WOORI WON BANKING HALL",
+        "checkedAt": "2026-12-26T20:13:37.388Z",
+        "keywordHits": [
+          "festival",
+          "pop-up",
+          "event",
+          "duty free",
+          "k-pop",
+          "department store",
+          "travel",
+          "benefit"
+        ],
+        "dateSignals": [
+          {
+            "date": "2027-01-30",
+            "raw": "Jan 30, 2027"
+          },
+          {
+            "date": "2027-01-31",
+            "raw": "Jan 31, 2027"
+          },
+          {
+            "date": "2027-02-12",
+            "raw": "Feb 12, 2027"
+          }
+        ],
+        "snippets": [
+          "ime=\"2027-02-12\">Feb 12, 2027 VARIOUS JAZZ CLUB Grand Sultan Night Jan 30, 2027 - Jan 31, 2027 BLUESQUARE WOORI WON BANKING HALL <div class=\"pos_relative ov_hidden before:content_\"\" before:pos_absolute before:inset_0 before:d_",
+          "_41,_45,_0.15) large:z_1 large:d_flex large:flex-d_column large:rg_4px xlarge:left_120 xlarge:max-w_600px\"> Stray Kids World Tour Jan 1 (Fri) - 2 (Sat), 2027 _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _img]:w_100% [&_>_img]:h_100% [&_>_img]:obj-f_cover\"> _*_+_*]:mbs_8 large:pos_absolute large:left_95 lar",
+          "pbe_0\"> JEONGHAN X JOSHUA JOURNEY INTO［DREAMING] BUSAN Haeundae 1.30 – 1.31 2027 Seo Eun-kwang Concert in Seoul LIGHTS ON Gangnam 1.02 – 1.03 2027 Lee Changsub Solo Concert Onknown 1.30 – 1.31 2027 SUPER JUNIOR D&ESTIVAL: The 15/15 15th Anniversary Incheon 1.09 – 1.10 See more Merry Christmas 🎄 2026 Gwanghwamun Christm"
+        ],
+        "discoveredFrom": "https://world.nol.com/",
+        "linkText": "Grand Sultan Night Jan 30, 2027 - Jan 31, 2027 BLUESQUARE WOORI WON BANKING HALL",
+        "linkScore": 18,
+        "linkReason": "3 date signals; year signal",
+        "queueId": "kpop-nol-world-ticket-watch",
+        "queueLabel": "NOL World global K-pop and pop-up ticket watch",
+        "artistOrBrand": "NOL World",
+        "reviewNotes": "Use NOL World as a discovery root. Publish individual official ticket or event pages only after verifying identity checks, delivery or pickup rules, foreign-card support, and refund terms."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-2026-06-07-2026-2026-08-10-2026-12-31-2026-08",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-08-10",
+      "endDate": "2026-12-31",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/plan/index.htm?planId=100101",
+      "title": {
+        "en": "Melon Ticket: 2026 청년문화예술패스 06~07년생 덕질지원금 2026 청년문화예술패스 2026-08-10 - 2026-12-31"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "2026 청년문화예술패스 06~07년생 덕질지원금 2026 청년문화예술패스 2026-08-10 - 2026-12-31",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-08-10",
+            "raw": "2026-08-10 "
+          },
+          {
+            "date": "2026-11-11",
+            "raw": "2026.11.11 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026-12-31 "
+          },
+          {
+            "date": "2027-02-08",
+            "raw": "2027.02.08 "
+          }
+        ],
+        "snippets": [
+          "기〉 2026.11.11 - 2027.02.08 2026 청년문화예술패스 06~07년생 덕질지원금 2026 청년문화예술패스 2026-08-10 - 2026-12-31 <img src=\"https://cdnticket.melon.co.kr/resource/image",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "2026 청년문화예술패스 06~07년생 덕질지원금 2026 청년문화예술패스 2026-08-10 - 2026-12-31",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-2026-11-11-2027-02-08-2026-11",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-11-11",
+      "endDate": "2027-02-08",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=213865",
+      "title": {
+        "en": "Melon Ticket: 뮤지컬 〈두 도시 이야기〉 카이・신성록・고은성 뮤지컬 〈두 도시 이야기〉 2026.11.11 - 2027.02.08"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "뮤지컬 〈두 도시 이야기〉 카이・신성록・고은성 뮤지컬 〈두 도시 이야기〉 2026.11.11 - 2027.02.08",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-11",
+            "raw": "2026.11.11 "
+          },
+          {
+            "date": "2027-01-16",
+            "raw": "2027.01.16 "
+          },
+          {
+            "date": "2027-02-08",
+            "raw": "2027.02.08 "
+          },
+          {
+            "date": "2027-03-14",
+            "raw": "2027.03.14 "
+          }
+        ],
+        "snippets": [
+          "〈모차르트!〉 2027.01.16 - 2027.03.14 뮤지컬 〈두 도시 이야기〉 카이・신성록・고은성 뮤지컬 〈두 도시 이야기〉 2026.11.11 - 2027.02.08 <img src=\"https://cdnticket.melon.co.kr/reso",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "뮤지컬 〈두 도시 이야기〉 카이・신성록・고은성 뮤지컬 〈두 도시 이야기〉 2026.11.11 - 2027.02.08",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    },
+    {
+      "slug": "melon-ticket-2026-11-24-2027-03-14-2026-11",
+      "category": "festival",
+      "priority": 89,
+      "startDate": "2026-11-24",
+      "endDate": "2027-03-14",
+      "city": "Seoul",
+      "venue": "Melon Ticket",
+      "sourceName": "Melon Ticket",
+      "sourceUrl": "https://ticket.melon.com/performance/bridge.htm?brgId=100532",
+      "title": {
+        "en": "Melon Ticket: 뮤지컬 역대급 라인업 뮤지컬 2026.11.24 - 2027.03.14"
+      },
+      "summary": {
+        "en": "Official-source draft candidate detected from Melon Ticket. Review the page for exact title, venue, dates, eligibility, and visitor value before publishing."
+      },
+      "whyGo": {
+        "en": "Potential festival page for foreign visitors searching current Korea information. Detected signals: event, 행사, 할인, 쿠폰, 팝업."
+      },
+      "travelTips": [
+        "Open the official source and confirm that the date range is current before publishing.",
+        "Check eligibility, reservation flow, stock, ticketing, branch restrictions, and tax refund rules where relevant.",
+        "Rewrite the summary in original words and keep the official source link on the public page."
+      ],
+      "reviewChecklist": [
+        "Confirm exact event or offer title.",
+        "Confirm start date, end date, time zone, and whether the offer can end early.",
+        "Confirm city, venue, branch, reservation URL, visitor eligibility, and inventory or ticket rules.",
+        "Replace this draft summary with an original multilingual visitor summary before publishing.",
+        "Translate title, summary, and whyGo into English, Spanish, Chinese, Portuguese, and Russian.",
+        "Use only owned or generated thumbnails unless the official page explicitly permits reuse."
+      ],
+      "evidence": {
+        "leadKind": "discovered-link",
+        "pageTitle": "뮤지컬 역대급 라인업 뮤지컬 2026.11.24 - 2027.03.14",
+        "checkedAt": "2026-12-26T20:13:41.601Z",
+        "keywordHits": [
+          "event",
+          "행사",
+          "할인",
+          "쿠폰",
+          "팝업"
+        ],
+        "dateSignals": [
+          {
+            "date": "2026-11-24",
+            "raw": "2026.11.24 "
+          },
+          {
+            "date": "2026-12-31",
+            "raw": "2026.12.31 "
+          },
+          {
+            "date": "2027-01-01",
+            "raw": "2027.01.01 "
+          },
+          {
+            "date": "2027-03-14",
+            "raw": "2027.03.14 "
+          }
+        ],
+        "snippets": [
+          "NTDOWN PARTY 2026.12.31 - 2027.01.01 뮤지컬 역대급 라인업 뮤지컬 2026.11.24 - 2027.03.14 <img src=\"https://cdnticket.melon.co.kr/resour",
+          "V 애니메이션 방송 30주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화",
+          "주년 기념- 2026.12.18 - 2027.02.28 부산 삼정타워 8F DEEP 더보기 Wish 콘서트 Wish 원정대 모집중 이전 / 3 다음 럭키티켓 스페셜 VIP 석 100 매 마룬파이브 첫 내한공연 2015.11.13 ~ 2015.12.31 05 : 25 : 36 --> 멜론티켓 PICK! 추천공연 제19회 서울재즈페스티벌 2027 블라인드 2027.05.21 - 2027.05.23 올림픽공원 3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 2027.01.30 - 2027.01.31 이화여자대학교 대강당 202"
+        ],
+        "discoveredFrom": "https://ticket.melon.com/main/index.htm",
+        "linkText": "뮤지컬 역대급 라인업 뮤지컬 2026.11.24 - 2027.03.14",
+        "linkScore": 21,
+        "linkReason": "4 date signals; year signal",
+        "queueId": "kpop-melon-ticket-watch",
+        "queueLabel": "Melon Ticket K-pop opening watch",
+        "artistOrBrand": "Melon Ticket",
+        "reviewNotes": "Most pages are Korean-first. Confirm whether foreign visitors can buy through global channels before recommending a page."
+      },
+      "titleNeedsCleanup": false
+    }
+  ]
+}

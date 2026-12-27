@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:30:37.741Z",
+  "generatedAt": "2026-12-27T20:49:27.635Z",
   "files": {
     "audit": "source-audit-2026-12-28.json",
     "candidates": "official-page-candidates-2026-12-28.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 44,
-    "auditFailed": 12,
+    "auditOk": 48,
+    "auditFailed": 8,
     "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 36,
-    "candidateFailed": 17,
-    "discoveredLinks": 484,
-    "dateSignals": 202,
-    "draftCandidates": 56,
-    "skippedCandidates": 481,
+    "candidateOk": 40,
+    "candidateFailed": 13,
+    "discoveredLinks": 480,
+    "dateSignals": 219,
+    "draftCandidates": 36,
+    "skippedCandidates": 497,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,29 +33,9 @@
   },
   "failedSources": [
     {
-      "sourceName": "Korea Sale FESTA",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Ministry of Culture, Sports and Tourism",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "Korea Policy Briefing",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
-    },
-    {
-      "sourceName": "Daegu Tourist Information Festival Schedule",
-      "status": "ERR",
-      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -108,21 +88,12 @@
       "error": ""
     },
     {
-      "sourceName": "Korea Tourism Organization TourAPI",
-      "status": "ERR",
-      "error": "fetch failed"
-    },
-    {
-      "sourceName": "KMA ASOS Daily Weather API",
-      "status": "ERR",
-      "error": "fetch failed"
+      "sourceName": "Melon Ticket",
+      "status": 423,
+      "error": ""
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 20
-    },
     {
       "key": "Visit Seoul",
       "count": 18
@@ -147,11 +118,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 41
-    },
-    {
-      "key": "kpop",
-      "count": 5
+      "count": 23
     },
     {
       "key": "beauty",
@@ -159,6 +126,10 @@
     },
     {
       "key": "department-store",
+      "count": 3
+    },
+    {
+      "key": "kpop",
       "count": 3
     },
     {
@@ -173,22 +144,22 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 440
-    },
-    {
-      "key": "source fetch did not succeed",
-      "count": 17
+      "count": 459
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 17
     },
     {
-      "key": "curation root is not a specific event",
-      "count": 3
+      "key": "source fetch did not succeed",
+      "count": 13
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "count": 2
+    },
+    {
+      "key": "curation root is not a specific event",
       "count": 2
     },
     {
@@ -222,14 +193,6 @@
       "score": 140
     },
     {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 138
-    },
-    {
       "sourceName": "Seoul Grand Park",
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
@@ -260,6 +223,14 @@
       "dates": 18,
       "keywords": 2,
       "score": 130
+    },
+    {
+      "sourceName": "YG SELECT Notices",
+      "url": "https://www.ygselect.com/board/index.html",
+      "links": 23,
+      "dates": 10,
+      "keywords": 3,
+      "score": 113
     }
   ]
 }

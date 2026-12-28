@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T07:00:19.358Z",
+  "generatedAt": "2026-12-28T19:16:23.540Z",
   "files": {
-    "audit": "source-audit-2026-12-28.json",
-    "candidates": "official-page-candidates-2026-12-28.json",
-    "drafts": "draft-events-2026-12-28.json",
-    "reviewReport": "review-report-2026-12-28.md",
-    "reviewBoard": "review-board-2026-12-28.html",
-    "publicData": "public-data-import-2026-12-28.json",
+    "audit": "source-audit-2026-12-29.json",
+    "candidates": "official-page-candidates-2026-12-29.json",
+    "drafts": "draft-events-2026-12-29.json",
+    "reviewReport": "review-report-2026-12-29.md",
+    "reviewBoard": "review-board-2026-12-29.html",
+    "publicData": "public-data-import-2026-12-29.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 48,
     "auditFailed": 8,
-    "fallbackSources": 4,
+    "fallbackSources": 3,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
-    "discoveredLinks": 503,
-    "dateSignals": 231,
-    "draftCandidates": 42,
-    "skippedCandidates": 514,
+    "candidateOk": 39,
+    "candidateFailed": 14,
+    "discoveredLinks": 500,
+    "dateSignals": 221,
+    "draftCandidates": 37,
+    "skippedCandidates": 516,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -85,12 +85,17 @@
     {
       "sourceName": "AK Plaza Events",
       "status": 400,
-      "error": "fetch failed"
+      "error": ""
     },
     {
       "sourceName": "Melon Ticket",
       "status": 423,
       "error": ""
+    },
+    {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "timeout"
     }
   ],
   "topDraftSources": [
@@ -104,11 +109,7 @@
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 7
-    },
-    {
-      "key": "Weverse Shop BTS Notices",
-      "count": 3
+      "count": 5
     },
     {
       "key": "Hyundai Department Store",
@@ -116,6 +117,10 @@
     },
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
+      "count": 1
+    },
+    {
+      "key": "Korea Policy Briefing",
       "count": 1
     }
   ],
@@ -126,7 +131,7 @@
     },
     {
       "key": "kpop",
-      "count": 7
+      "count": 4
     },
     {
       "key": "shopping",
@@ -134,11 +139,11 @@
     },
     {
       "key": "beauty",
-      "count": 3
+      "count": 2
     },
     {
       "key": "department-store",
-      "count": 3
+      "count": 2
     },
     {
       "key": "travel-benefits",
@@ -148,7 +153,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 475
+      "count": 478
     },
     {
       "key": "listing page is not a specific event",
@@ -156,7 +161,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 13
+      "count": 14
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -173,14 +178,6 @@
   ],
   "highSignalCandidates": [
     {
-      "sourceName": "NOL World Seoul Pop-ups",
-      "url": "https://world.nol.com/en/regions/seoul/festas",
-      "links": 24,
-      "dates": 18,
-      "keywords": 7,
-      "score": 142
-    },
-    {
       "sourceName": "NOL World Ticket",
       "url": "https://world.nol.com/",
       "links": 24,
@@ -195,6 +192,14 @@
       "dates": 18,
       "keywords": 4,
       "score": 140
+    },
+    {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 24,
+      "dates": 18,
+      "keywords": 7,
+      "score": 139
     },
     {
       "sourceName": "Seoul Grand Park",

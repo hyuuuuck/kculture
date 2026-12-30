@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T06:52:55.257Z",
+  "generatedAt": "2026-12-30T16:19:31.783Z",
   "files": {
-    "audit": "source-audit-2026-12-30.json",
-    "candidates": "official-page-candidates-2026-12-30.json",
-    "drafts": "draft-events-2026-12-30.json",
-    "reviewReport": "review-report-2026-12-30.md",
-    "reviewBoard": "review-board-2026-12-30.html",
-    "publicData": "public-data-import-2026-12-30.json",
+    "audit": "source-audit-2026-12-31.json",
+    "candidates": "official-page-candidates-2026-12-31.json",
+    "drafts": "draft-events-2026-12-31.json",
+    "reviewReport": "review-report-2026-12-31.md",
+    "reviewBoard": "review-board-2026-12-31.html",
+    "publicData": "public-data-import-2026-12-31.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -15,14 +15,14 @@
     "auditedSources": 56,
     "auditOk": 48,
     "auditFailed": 8,
-    "fallbackSources": 3,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 39,
-    "candidateFailed": 14,
+    "candidateOk": 40,
+    "candidateFailed": 13,
     "discoveredLinks": 501,
-    "dateSignals": 223,
-    "draftCandidates": 39,
-    "skippedCandidates": 515,
+    "dateSignals": 235,
+    "draftCandidates": 36,
+    "skippedCandidates": 518,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -91,11 +91,6 @@
       "sourceName": "Melon Ticket",
       "status": 423,
       "error": ""
-    },
-    {
-      "sourceName": "Korea Sale FESTA",
-      "status": "ERR",
-      "error": "timeout"
     }
   ],
   "topDraftSources": [
@@ -109,7 +104,7 @@
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 5
+      "count": 4
     },
     {
       "key": "Hyundai Department Store",
@@ -117,10 +112,6 @@
     },
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
-      "count": 1
-    },
-    {
-      "key": "Korea Policy Briefing",
       "count": 1
     }
   ],
@@ -134,15 +125,15 @@
       "count": 4
     },
     {
-      "key": "shopping",
-      "count": 4
+      "key": "beauty",
+      "count": 2
     },
     {
       "key": "department-store",
-      "count": 3
+      "count": 2
     },
     {
-      "key": "beauty",
+      "key": "shopping",
       "count": 2
     },
     {
@@ -153,7 +144,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 477
+      "count": 481
     },
     {
       "key": "listing page is not a specific event",
@@ -161,7 +152,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 14
+      "count": 13
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -172,7 +163,7 @@
       "count": 2
     },
     {
-      "key": "already published similar event: dialogue-in-the-dark-bukchon-2026",
+      "key": "already published similar event: day6-decade-finale-seoul-2026",
       "count": 1
     }
   ],

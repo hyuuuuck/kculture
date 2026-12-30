@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:17:57.182Z",
+  "generatedAt": "2026-12-30T06:52:55.257Z",
   "files": {
     "audit": "source-audit-2026-12-30.json",
     "candidates": "official-page-candidates-2026-12-30.json",
@@ -17,12 +17,12 @@
     "auditFailed": 8,
     "fallbackSources": 3,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
+    "candidateOk": 39,
+    "candidateFailed": 14,
     "discoveredLinks": 501,
-    "dateSignals": 239,
-    "draftCandidates": 38,
-    "skippedCandidates": 516,
+    "dateSignals": 223,
+    "draftCandidates": 39,
+    "skippedCandidates": 515,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -91,6 +91,11 @@
       "sourceName": "Melon Ticket",
       "status": 423,
       "error": ""
+    },
+    {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "timeout"
     }
   ],
   "topDraftSources": [
@@ -100,7 +105,7 @@
     },
     {
       "key": "NOL World Ticket",
-      "count": 11
+      "count": 12
     },
     {
       "key": "NOL World Seoul Pop-ups",
@@ -122,7 +127,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 23
+      "count": 24
     },
     {
       "key": "kpop",
@@ -148,7 +153,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 478
+      "count": 477
     },
     {
       "key": "listing page is not a specific event",
@@ -156,7 +161,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 13
+      "count": 14
     },
     {
       "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
@@ -177,8 +182,8 @@
       "url": "https://world.nol.com/",
       "links": 24,
       "dates": 18,
-      "keywords": 8,
-      "score": 141
+      "keywords": 7,
+      "score": 140
     },
     {
       "sourceName": "Visit Seoul",
@@ -201,8 +206,8 @@
       "url": "https://grandpark.seoul.go.kr/main.do",
       "links": 24,
       "dates": 18,
-      "keywords": 4,
-      "score": 138
+      "keywords": 5,
+      "score": 139
     },
     {
       "sourceName": "SMTOWN andSTORE Notices",

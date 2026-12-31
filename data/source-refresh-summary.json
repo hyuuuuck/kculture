@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T06:54:50.642Z",
+  "generatedAt": "2026-12-31T16:33:44.442Z",
   "files": {
-    "audit": "source-audit-2026-12-31.json",
-    "candidates": "official-page-candidates-2026-12-31.json",
-    "drafts": "draft-events-2026-12-31.json",
-    "reviewReport": "review-report-2026-12-31.md",
-    "reviewBoard": "review-board-2026-12-31.html",
-    "publicData": "public-data-import-2026-12-31.json",
+    "audit": "source-audit-2027-01-01.json",
+    "candidates": "official-page-candidates-2027-01-01.json",
+    "drafts": "draft-events-2027-01-01.json",
+    "reviewReport": "review-report-2027-01-01.md",
+    "reviewBoard": "review-board-2027-01-01.html",
+    "publicData": "public-data-import-2027-01-01.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
@@ -19,10 +19,10 @@
     "monitorSources": 53,
     "candidateOk": 35,
     "candidateFailed": 18,
-    "discoveredLinks": 476,
-    "dateSignals": 192,
-    "draftCandidates": 37,
-    "skippedCandidates": 492,
+    "discoveredLinks": 426,
+    "dateSignals": 181,
+    "draftCandidates": 36,
+    "skippedCandidates": 443,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -126,7 +126,7 @@
   "topDraftSources": [
     {
       "key": "Visit Seoul",
-      "count": 18
+      "count": 15
     },
     {
       "key": "NOL World Ticket",
@@ -134,18 +134,14 @@
     },
     {
       "key": "NOL World Seoul Pop-ups",
-      "count": 4
+      "count": 7
     },
     {
-      "key": "Hyundai Department Store",
+      "key": "Daegu Chimac Festival",
       "count": 1
     },
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
-      "count": 1
-    },
-    {
-      "key": "Shinsegae Group Newsroom",
       "count": 1
     }
   ],
@@ -155,30 +151,30 @@
       "count": 24
     },
     {
-      "key": "kpop",
-      "count": 4
+      "key": "shopping",
+      "count": 6
     },
     {
-      "key": "department-store",
+      "key": "kpop",
       "count": 3
     },
     {
       "key": "beauty",
-      "count": 2
+      "count": 1
     },
     {
-      "key": "shopping",
-      "count": 2
+      "key": "department-store",
+      "count": 1
     },
     {
       "key": "travel-benefits",
-      "count": 2
+      "count": 1
     }
   ],
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 449
+      "count": 389
     },
     {
       "key": "source fetch did not succeed",
@@ -186,19 +182,19 @@
     },
     {
       "key": "listing page is not a specific event",
-      "count": 16
+      "count": 17
     },
     {
-      "key": "already published similar event: deoksugung-royal-guard-changing-ceremony-2026",
+      "key": "older-year page is not a current specific event",
+      "count": 14
+    },
+    {
+      "key": "already published source URL",
       "count": 2
     },
     {
       "key": "curation root is not a specific event",
       "count": 2
-    },
-    {
-      "key": "already published similar event: day6-decade-finale-seoul-2026",
-      "count": 1
     }
   ],
   "highSignalCandidates": [
@@ -207,24 +203,8 @@
       "url": "https://world.nol.com/",
       "links": 24,
       "dates": 18,
-      "keywords": 7,
-      "score": 140
-    },
-    {
-      "sourceName": "Visit Seoul",
-      "url": "https://english.visitseoul.net/",
-      "links": 24,
-      "dates": 18,
-      "keywords": 4,
-      "score": 140
-    },
-    {
-      "sourceName": "NOL World Seoul Pop-ups",
-      "url": "https://world.nol.com/en/regions/seoul/festas",
-      "links": 24,
-      "dates": 18,
-      "keywords": 7,
-      "score": 139
+      "keywords": 8,
+      "score": 141
     },
     {
       "sourceName": "Seoul Grand Park",
@@ -233,6 +213,14 @@
       "dates": 18,
       "keywords": 5,
       "score": 139
+    },
+    {
+      "sourceName": "Visit Seoul",
+      "url": "https://english.visitseoul.net/",
+      "links": 24,
+      "dates": 18,
+      "keywords": 4,
+      "score": 137
     },
     {
       "sourceName": "SMTOWN andSTORE Notices",
@@ -257,6 +245,14 @@
       "dates": 18,
       "keywords": 3,
       "score": 134
+    },
+    {
+      "sourceName": "NOL World Seoul Pop-ups",
+      "url": "https://world.nol.com/en/regions/seoul/festas",
+      "links": 22,
+      "dates": 18,
+      "keywords": 6,
+      "score": 127
     },
     {
       "sourceName": "Korea Grand Sale / Visit Korea Committee",

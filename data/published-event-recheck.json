@@ -1,66 +1,15 @@
 {
-  "generatedAt": "2026-12-31T06:52:34.885Z",
-  "date": "2026-12-31",
-  "approvedActiveEvents": 1,
+  "generatedAt": "2026-12-31T16:31:28.178Z",
+  "date": "2027-01-01",
+  "approvedActiveEvents": 0,
   "passed": 0,
-  "failed": 1,
+  "failed": 0,
   "sourceFailures": 0,
-  "manualReviewRequired": 1,
-  "liveChecks": 1,
-  "snapshotChecks": 1,
+  "manualReviewRequired": 0,
+  "liveChecks": 0,
+  "snapshotChecks": 0,
   "updated": 0,
   "timeoutMs": 12000,
   "concurrency": 5,
-  "results": [
-    {
-      "slug": "deoksugung-royal-guard-changing-ceremony-2026",
-      "title": "Deoksugung Royal Guard Changing Ceremony 2026",
-      "sourceName": "Visit Seoul",
-      "ok": true,
-      "liveVerified": false,
-      "checks": [
-        {
-          "sourceName": "Seoul Metropolitan Government",
-          "url": "https://english.seoul.go.kr/city-hall/overview-city-hall/jeong-dong-observatory/",
-          "finalUrl": "https://english.seoul.go.kr/city-hall/overview-city-hall/jeong-dong-observatory/",
-          "status": 200,
-          "bytes": 122672,
-          "durationMs": 768,
-          "mode": "live",
-          "format": "html-text",
-          "freshnessAuthority": false,
-          "matchedTokens": [
-            "11:00 AM",
-            "2:00 PM",
-            "closed on Mondays",
-            "Daehanmun Gate"
-          ],
-          "missingTokens": [],
-          "ok": true
-        },
-        {
-          "sourceName": "Royal Palaces and Tombs Center",
-          "url": "https://royal.khs.go.kr/ENG/contents/E104010000.do",
-          "status": "ERROR",
-          "bytes": 0,
-          "durationMs": 10249,
-          "mode": "audited-snapshot",
-          "freshnessAuthority": false,
-          "snapshotPath": "data/audit-snapshots/deoksugung-palace-history-royal-khs.txt",
-          "matchedTokens": [
-            "Deoksugung Palace",
-            "Korean Empire",
-            "Gyeongungung Palace"
-          ],
-          "missingTokens": [],
-          "liveMissingTokens": [
-            "Deoksugung Palace",
-            "Korean Empire",
-            "Gyeongungung Palace"
-          ],
-          "ok": true
-        }
-      ]
-    }
-  ]
+  "results": []
 }

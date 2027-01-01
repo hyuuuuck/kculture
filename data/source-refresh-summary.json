@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:29:46.050Z",
+  "generatedAt": "2027-01-01T12:59:25.661Z",
   "files": {
     "audit": "source-audit-2027-01-01.json",
     "candidates": "official-page-candidates-2027-01-01.json",
@@ -13,16 +13,16 @@
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 48,
-    "auditFailed": 8,
-    "fallbackSources": 3,
+    "auditOk": 49,
+    "auditFailed": 7,
+    "fallbackSources": 4,
     "monitorSources": 53,
-    "candidateOk": 40,
-    "candidateFailed": 13,
-    "discoveredLinks": 452,
-    "dateSignals": 216,
-    "draftCandidates": 39,
-    "skippedCandidates": 466,
+    "candidateOk": 41,
+    "candidateFailed": 12,
+    "discoveredLinks": 478,
+    "dateSignals": 231,
+    "draftCandidates": 59,
+    "skippedCandidates": 472,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -86,14 +86,13 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
-    },
-    {
-      "sourceName": "Melon Ticket",
-      "status": 423,
-      "error": ""
     }
   ],
   "topDraftSources": [
+    {
+      "key": "Melon Ticket",
+      "count": 20
+    },
     {
       "key": "Visit Seoul",
       "count": 15
@@ -113,16 +112,12 @@
     {
       "key": "Korea Grand Sale / Visit Korea Committee",
       "count": 1
-    },
-    {
-      "key": "Korea Sale FESTA",
-      "count": 1
     }
   ],
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 27
+      "count": 45
     },
     {
       "key": "shopping",
@@ -130,7 +125,7 @@
     },
     {
       "key": "kpop",
-      "count": 3
+      "count": 5
     },
     {
       "key": "beauty",
@@ -148,7 +143,7 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 417
+      "count": 423
     },
     {
       "key": "listing page is not a specific event",
@@ -156,7 +151,7 @@
     },
     {
       "key": "source fetch did not succeed",
-      "count": 13
+      "count": 12
     },
     {
       "key": "older-year page is not a current specific event",
@@ -164,7 +159,7 @@
     },
     {
       "key": "curation root is not a specific event",
-      "count": 3
+      "count": 4
     },
     {
       "key": "already published source URL",
@@ -179,6 +174,14 @@
       "dates": 18,
       "keywords": 5,
       "score": 139
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "url": "https://ticket.melon.com/main/index.htm",
+      "links": 24,
+      "dates": 18,
+      "keywords": 5,
+      "score": 138
     },
     {
       "sourceName": "Visit Seoul",
@@ -227,14 +230,6 @@
       "dates": 18,
       "keywords": 6,
       "score": 127
-    },
-    {
-      "sourceName": "Korea Grand Sale / Visit Korea Committee",
-      "url": "https://www.koreagrandsale.co.kr/kgs",
-      "links": 23,
-      "dates": 9,
-      "keywords": 9,
-      "score": 117
     }
   ]
 }

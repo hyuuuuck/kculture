@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2027-01-02T06:49:26.206Z",
+  "generatedAt": "2027-01-02T15:33:17.868Z",
   "files": {
-    "audit": "source-audit-2027-01-02.json",
-    "candidates": "official-page-candidates-2027-01-02.json",
-    "drafts": "draft-events-2027-01-02.json",
-    "reviewReport": "review-report-2027-01-02.md",
-    "reviewBoard": "review-board-2027-01-02.html",
-    "publicData": "public-data-import-2027-01-02.json",
+    "audit": "source-audit-2027-01-03.json",
+    "candidates": "official-page-candidates-2027-01-03.json",
+    "drafts": "draft-events-2027-01-03.json",
+    "reviewReport": "review-report-2027-01-03.md",
+    "reviewBoard": "review-board-2027-01-03.html",
+    "publicData": "public-data-import-2027-01-03.json",
     "tourApi": "missing",
     "kmaObservations": "missing",
     "seoulEvents": "missing"
   },
   "counts": {
     "auditedSources": 56,
-    "auditOk": 49,
-    "auditFailed": 7,
+    "auditOk": 43,
+    "auditFailed": 13,
     "fallbackSources": 3,
     "monitorSources": 53,
-    "candidateOk": 41,
-    "candidateFailed": 12,
-    "discoveredLinks": 474,
-    "dateSignals": 231,
-    "draftCandidates": 59,
-    "skippedCandidates": 468,
+    "candidateOk": 35,
+    "candidateFailed": 18,
+    "discoveredLinks": 429,
+    "dateSignals": 176,
+    "draftCandidates": 38,
+    "skippedCandidates": 444,
     "publicDataPassed": 0,
     "publicDataFailed": 0,
     "publicDataSkipped": 5,
@@ -33,9 +33,29 @@
   },
   "failedSources": [
     {
+      "sourceName": "Korea Sale FESTA",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Ministry of Culture, Sports and Tourism",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Policy Briefing",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
       "sourceName": "Seoul Metropolitan Government Monthly Event Calendar",
       "status": "ROBOTS",
       "error": "blocked by robots.txt"
+    },
+    {
+      "sourceName": "Daegu Tourist Information Festival Schedule",
+      "status": "ERR",
+      "error": "fetch failed"
     },
     {
       "sourceName": "Dongdaemun Design Plaza",
@@ -86,13 +106,24 @@
       "sourceName": "AK Plaza Events",
       "status": 400,
       "error": ""
+    },
+    {
+      "sourceName": "Melon Ticket",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "Korea Tourism Organization TourAPI",
+      "status": "ERR",
+      "error": "fetch failed"
+    },
+    {
+      "sourceName": "KMA ASOS Daily Weather API",
+      "status": "ERR",
+      "error": "fetch failed"
     }
   ],
   "topDraftSources": [
-    {
-      "key": "Melon Ticket",
-      "count": 20
-    },
     {
       "key": "Visit Seoul",
       "count": 15
@@ -117,7 +148,7 @@
   "topDraftCategories": [
     {
       "key": "festival",
-      "count": 45
+      "count": 26
     },
     {
       "key": "shopping",
@@ -125,7 +156,7 @@
     },
     {
       "key": "kpop",
-      "count": 5
+      "count": 3
     },
     {
       "key": "beauty",
@@ -143,38 +174,30 @@
   "topSkippedReasons": [
     {
       "key": "no current or upcoming date range",
-      "count": 419
-    },
-    {
-      "key": "listing page is not a specific event",
-      "count": 18
+      "count": 393
     },
     {
       "key": "source fetch did not succeed",
-      "count": 12
+      "count": 18
+    },
+    {
+      "key": "listing page is not a specific event",
+      "count": 17
     },
     {
       "key": "older-year page is not a current specific event",
       "count": 10
     },
     {
-      "key": "curation root is not a specific event",
-      "count": 4
+      "key": "already published source URL",
+      "count": 2
     },
     {
-      "key": "already published source URL",
+      "key": "curation root is not a specific event",
       "count": 2
     }
   ],
   "highSignalCandidates": [
-    {
-      "sourceName": "Melon Ticket",
-      "url": "https://ticket.melon.com/main/index.htm",
-      "links": 24,
-      "dates": 18,
-      "keywords": 5,
-      "score": 138
-    },
     {
       "sourceName": "Seoul Grand Park",
       "url": "https://grandpark.seoul.go.kr/main.do",
@@ -216,20 +239,28 @@
       "score": 134
     },
     {
-      "sourceName": "NOL World Ticket",
-      "url": "https://world.nol.com/",
-      "links": 24,
-      "dates": 13,
-      "keywords": 7,
-      "score": 130
-    },
-    {
       "sourceName": "NOL World Seoul Pop-ups",
       "url": "https://world.nol.com/en/regions/seoul/festas",
       "links": 23,
       "dates": 18,
       "keywords": 6,
       "score": 130
+    },
+    {
+      "sourceName": "NOL World Ticket",
+      "url": "https://world.nol.com/",
+      "links": 24,
+      "dates": 12,
+      "keywords": 6,
+      "score": 127
+    },
+    {
+      "sourceName": "Korea Grand Sale / Visit Korea Committee",
+      "url": "https://www.koreagrandsale.co.kr/kgs",
+      "links": 23,
+      "dates": 9,
+      "keywords": 9,
+      "score": 117
     }
   ]
 }
